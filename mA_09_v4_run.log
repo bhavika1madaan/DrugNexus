@@ -1,0 +1,47 @@
+=== FedNS-DDI STEP 9: EXPLAINABLE AI ===
+  seed=17 fold=0: 16623 candidates explained, additivity err=8.9e-16, rule mismatches=0
+  seed=17 fold=1: 17315 candidates explained, additivity err=1.3e-15, rule mismatches=0
+  seed=17 fold=2: 17236 candidates explained, additivity err=2.0e-15, rule mismatches=0
+  seed=17 fold=3: 17530 candidates explained, additivity err=1.3e-15, rule mismatches=0
+  seed=17 fold=4: 16918 candidates explained, additivity err=1.1e-15, rule mismatches=0
+  seed=29 fold=0: 16841 candidates explained, additivity err=1.8e-15, rule mismatches=0
+  seed=29 fold=1: 16622 candidates explained, additivity err=1.3e-15, rule mismatches=0
+  seed=29 fold=2: 16752 candidates explained, additivity err=8.9e-16, rule mismatches=0
+  seed=29 fold=3: 16742 candidates explained, additivity err=1.3e-15, rule mismatches=0
+  seed=29 fold=4: 17445 candidates explained, additivity err=8.9e-16, rule mismatches=0
+  seed=41 fold=0: 17179 candidates explained, additivity err=1.3e-15, rule mismatches=0
+  seed=41 fold=1: 17179 candidates explained, additivity err=2.2e-15, rule mismatches=0
+  seed=41 fold=2: 16697 candidates explained, additivity err=8.9e-16, rule mismatches=0
+  seed=41 fold=3: 17286 candidates explained, additivity err=8.9e-16, rule mismatches=0
+  seed=41 fold=4: 17215 candidates explained, additivity err=1.3e-15, rule mismatches=0
+  local explanations: kept 33677 of 255580 rows (given regimen + top 5 per decision point; --all-candidates keeps all)
+
+GLOBAL IMPORTANCE (top 10, mean |SHAP| in log-odds, ±SD over seed×fold models):
+ rank                            feature  mean_abs_shap  sd_abs_shap
+    1 Best prior response was a response       0.393842     0.030337
+    2   EGFR+ patient x EGFR-TKI regimen       0.183023     0.021815
+    3                             Gender       0.167747     0.017340
+    4                          Age group       0.156669     0.023794
+    5                 Stage at diagnosis       0.147592     0.023644
+    6     Number of distinct prior drugs       0.119504     0.023256
+    7                    Smoking history       0.116450     0.017148
+    8                        EGFR status       0.107558     0.020651
+    9                   Int class x line       0.090895     0.006993
+   10                  Drug: Vinorelbine       0.068005     0.010936
+
+FAITHFULNESS CHECKS:
+                               check        value  pass
+      additivity_max_abs_error_logit 2.220446e-15  True
+    fidelity_max_abs_prob_diff_vs_v3 1.110223e-16  True
+               fidelity_rows_matched 2.555800e+05  True
+               rule_trace_mismatches 0.000000e+00  True
+global_importance_stability_spearman 9.088583e-01  True
+
+Explanations describe model behaviour, not causal or clinical effects.
+OUTPUTS:
+C:\Users\bhavi\OneDrive\Desktop\CAPSTONE\mA_09_v4_out\xai_global_importance.csv
+C:\Users\bhavi\OneDrive\Desktop\CAPSTONE\mA_09_v4_out\xai_global_importance_by_model.csv
+C:\Users\bhavi\OneDrive\Desktop\CAPSTONE\mA_09_v4_out\xai_local_explanations.csv
+C:\Users\bhavi\OneDrive\Desktop\CAPSTONE\mA_09_v4_out\xai_eligibility_trace.csv
+C:\Users\bhavi\OneDrive\Desktop\CAPSTONE\mA_09_v4_out\xai_checks.csv
+C:\Users\bhavi\OneDrive\Desktop\CAPSTONE\figures\figure_f_xai_global_importance_v4.png

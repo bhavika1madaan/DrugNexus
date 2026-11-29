@@ -1,0 +1,61 @@
+=== FedNS-DDI NEXT-LINE RECOMMENDATION v4 ===
+DECISION-SUPPORT ONLY: no causal claim; positivity is violated.
+config: {'min_support': 5, 'interactions': True, 'rounds': 60, 'local_epochs': 5, 'lr': 0.1, 'l2': 'auto'}
+  seed=17 fold=0: l2=0.01, library=61 regimens, 16623 candidate rows
+  seed=17 fold=1: l2=0.001, library=63 regimens, 17315 candidate rows
+  seed=17 fold=2: l2=0.001, library=64 regimens, 17236 candidate rows
+  seed=17 fold=3: l2=0.001, library=66 regimens, 17530 candidate rows
+  seed=17 fold=4: l2=0.001, library=63 regimens, 16918 candidate rows
+  seed=29 fold=0: l2=0.001, library=63 regimens, 16841 candidate rows
+  seed=29 fold=1: l2=0.001, library=61 regimens, 16622 candidate rows
+  seed=29 fold=2: l2=0.001, library=62 regimens, 16752 candidate rows
+  seed=29 fold=3: l2=0.001, library=63 regimens, 16742 candidate rows
+  seed=29 fold=4: l2=0.001, library=64 regimens, 17445 candidate rows
+  seed=41 fold=0: l2=0.001, library=64 regimens, 17179 candidate rows
+  seed=41 fold=1: l2=0.001, library=62 regimens, 17179 candidate rows
+  seed=41 fold=2: l2=0.001, library=63 regimens, 16697 candidate rows
+  seed=41 fold=3: l2=0.001, library=62 regimens, 17286 candidate rows
+  seed=41 fold=4: l2=0.001, library=65 regimens, 17215 candidate rows
+M08 DDI heuristic threshold=4.641976; target_precision=0.90; sampled_calibration_precision=1.000; predicted_pairs_in_sample=1; target_met=True
+NOTE: sampled calibration precision is not clinical predictive precision.
+ stage                            metric          group  value  ci_low  ci_high  random_reference  n_decisions
+stage2                       top1_recall            all  0.036   0.029    0.043             0.024         4354
+stage2                       top1_recall     responders  0.052   0.039    0.065             0.024         2031
+stage2                       top1_recall non_responders  0.022   0.014    0.031             0.023         2323
+stage2                   itt_top1_recall            all  0.026   0.021    0.033             0.017         5985
+stage2                       top3_recall            all  0.098   0.086    0.112             0.071         4354
+stage2                       top3_recall     responders  0.141   0.119    0.165             0.072         2031
+stage2                       top3_recall non_responders  0.062   0.048    0.076             0.070         2323
+stage2                   itt_top3_recall            all  0.072   0.062    0.084             0.052         5985
+stage2                       top5_recall            all  0.137   0.122    0.154             0.118         4354
+stage2                       top5_recall     responders  0.184   0.160    0.212             0.120         2031
+stage2                       top5_recall non_responders  0.097   0.080    0.115             0.116         2323
+stage2                   itt_top5_recall            all  0.101   0.089    0.114             0.086         5985
+stage2    given_rank_percentile_from_top     responders  0.416   0.395    0.436               NaN         2031
+stage2    given_rank_percentile_from_top non_responders  0.494   0.476    0.512               NaN         2323
+stage2            given_in_candidate_set            all  0.727   0.710    0.746               NaN         5985
+stage2 top3_responder_minus_nonresponder            all  0.079     NaN      NaN             0.000         4354
+stage2          auroc_given_regimens_oof            all  0.713     NaN      NaN             0.500         4354
+stage2           distinct_rank1_regimens            all  6.000     NaN      NaN               NaN         5985
+stage2        share_of_most_common_rank1            all  0.642     NaN      NaN               NaN         5985
+stage3                       top1_recall            all  0.036   0.029    0.043             0.024         4354
+stage3                       top1_recall     responders  0.052   0.039    0.065             0.024         2031
+stage3                       top1_recall non_responders  0.022   0.014    0.031             0.023         2323
+stage3                   itt_top1_recall            all  0.026   0.021    0.033             0.017         5985
+stage3                       top3_recall            all  0.098   0.086    0.112             0.071         4354
+stage3                       top3_recall     responders  0.141   0.119    0.165             0.072         2031
+stage3                       top3_recall non_responders  0.062   0.048    0.076             0.070         2323
+stage3                   itt_top3_recall            all  0.072   0.062    0.084             0.052         5985
+stage3                       top5_recall            all  0.137   0.122    0.154             0.118         4354
+stage3                       top5_recall     responders  0.184   0.160    0.212             0.120         2031
+stage3                       top5_recall non_responders  0.097   0.080    0.115             0.116         2323
+stage3                   itt_top5_recall            all  0.101   0.089    0.114             0.086         5985
+stage3    given_rank_percentile_from_top     responders  0.416   0.395    0.436               NaN         2031
+stage3    given_rank_percentile_from_top non_responders  0.494   0.476    0.512               NaN         2323
+stage3            given_in_candidate_set            all  0.727   0.710    0.746               NaN         5985
+stage3 top3_responder_minus_nonresponder            all  0.079     NaN      NaN             0.000         4354
+stage3          auroc_given_regimens_oof            all  0.713     NaN      NaN             0.500         4354
+stage3           distinct_rank1_regimens            all  6.000     NaN      NaN               NaN         5985
+stage3        share_of_most_common_rank1            all  0.642     NaN      NaN               NaN         5985
+No causal claim is made; counterfactual outcomes are unobserved.
+OUTPUTS: C:\Users\bhavi\OneDrive\Desktop\CAPSTONE\mA_08_v4_out

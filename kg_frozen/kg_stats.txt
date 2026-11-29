@@ -1,0 +1,66 @@
+======================================================================
+FedNS-DDI  FROZEN KNOWLEDGE GRAPH
+======================================================================
+seed=17  min_relation_edges=8  min_copresc=2  min_class_support=2
+
+triples total        : 24825
+  role=target        : 493
+  role=context       : 24332
+entities total       : 4374
+  Patient            : 2137
+  Treatment          : 2137
+  Attribute          : 53
+  Drug               : 47
+
+TARGET RELATIONS
+  KEPT    ddi_metabolism                128 edges
+  KEPT    ddi_serum_concentration       126 edges
+  KEPT    ddi_excretion                  47 edges
+  DROPPED ddi_absorption                  0 edges
+  KEPT    ddi_other                     192 edges
+
+  DROPPED for support < 8:
+    ddi_absorption (0 edges)
+    ddi_absorption has ZERO rows in the artefact even though
+    'absorption' is in the interaction_type vocabulary. The
+    5-way target is therefore a 4-way target in practice.
+
+CONTEXT RELATIONS
+  includes_drug                 2844
+  has_stage                     2137
+  has_hist                      2137
+  has_egfr                      2137
+  has_alk                       2137
+  has_smoking                   2137
+  has_sex                       2137
+  has_treatment                 2137
+  at_line                       2137
+  of_class                      2137
+  has_response                  2137
+  co_prescribed                   82
+  has_drug_class                  36
+
+DERIVED RELATIONS
+  co_prescribed   : 82 edges (from 171 co-occurring pairs, threshold >= 2 regimens)
+  has_drug_class  : 36 edges (of 36 drugs seen in regimens, threshold >= 2 treatments)
+
+DRUG ID COVERAGE
+  drugs with DrugBank IDs (from DDI table) : 47
+  regimen agents with NO DrugBank row      : 0
+  These are real prescribed agents with zero DrugBank interactions.
+  They participate in context relations but can never be a target
+  head or tail, so they are unrankable in DDI link prediction.
+
+FEDERATED CLIENT ASSIGNMENT (patient-level, stage-skewed non-IID)
+  home_frac=0.7
+  K=2: hosp0=1086  hosp1=1051
+       modal-stage concentration: min=0.64 median=0.69 max=0.81
+  K=3: hosp0=720  hosp1=709  hosp2=708
+       modal-stage concentration: min=0.63 median=0.70 max=0.74
+  K=5: hosp0=539  hosp1=498  hosp2=361  hosp3=359  hosp4=380
+       modal-stage concentration: min=0.66 median=0.71 max=1.00
+
+LEAKAGE WARNING
+  has_response / Resp_* encode the treatment outcome. Safe while the
+  target is DDI link prediction. Any model predicting
+  label_objective_response must drop them from its view.

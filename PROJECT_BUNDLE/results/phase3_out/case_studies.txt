@@ -1,0 +1,20 @@
+ANONYMIZED CASE STUDIES (decision-support demonstration only;
+the top-ranked regimen is NOT claimed to be clinically superior).
+Each candidate shows its molecular eligibility/rationale tag where applicable.
+
+--- Observed success, ranked near top ---
+  context: line 2, Adenocarcinoma, EGFR=negative, ALK=negative (candidate scope: line+histology)
+  model-ranked candidate regimens (predicted objective-response prob):
+    1. Docetaxel                      p=0.471  <- ACTUALLY GIVEN; observed: partial response
+    2. Pemetrexed                     p=0.453
+    3. Nivolumab                      p=0.398
+    4. Carboplatin+Pemetrexed         p=0.390
+    5. Carboplatin+Paclitaxel         p=0.384
+
+--- Targeted therapy ranked high BUT flagged by eligibility tag ---
+  context: line 3, Adenocarcinoma, EGFR=negative, ALK=negative (candidate scope: line-only)
+  model-ranked candidate regimens (predicted objective-response prob):
+    1. Nivolumab                      p=0.760
+    2. Afatinib                       p=0.720  [marker-discordant (EGFR-negative)]
+    3. Docetaxel                      p=0.714  <- ACTUALLY GIVEN; observed: partial response
+    4. Erlotinib                      p=0.690  [marker-discordant (EGFR-negative)]

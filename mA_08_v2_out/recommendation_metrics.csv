@@ -1,0 +1,10 @@
+metric,value,random_reference
+top1_recall_stage2,0.0,0.007730896835780086
+top1_recall_stage3,0.0,0.007730896835780086
+top3_recall_stage2,0.00021800741225201656,0.023192690507340255
+top3_recall_stage3,0.00021800741225201656,0.023192690507340255
+top5_recall_stage2,0.0004360148245040331,0.03865448417890043
+auroc_given_regimens_oof,0.6754408463636764,0.5
+prior_auc_constraint,0.577,
+minimum_detectable_effect_80pct,0.018,
+given_regimen_candidate_coverage,0.7664160401002507,

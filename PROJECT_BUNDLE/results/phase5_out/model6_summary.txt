@@ -1,0 +1,44 @@
+
+=== label_objective_response ===
+  xgb:
+    M5 (locked)                AUROC=0.683+-0.04  AUPRC=0.658  Brier=0.228
+    M6a (+raw DDI counts)      AUROC=0.678+-0.04  AUPRC=0.649  Brier=0.230  (dAUROC -0.004)
+    M6b (+Horn rules)          AUROC=0.687+-0.04  AUPRC=0.662  Brier=0.227  (dAUROC +0.005)
+    M6c (+one-hop+Horn)        AUROC=0.684+-0.04  AUPRC=0.651  Brier=0.228  (dAUROC +0.002)
+    M6d (+two-hop KG paths)    AUROC=0.681+-0.04  AUPRC=0.646  Brier=0.229  (dAUROC -0.002)
+    M6e (+all symbolic)        AUROC=0.680+-0.04  AUPRC=0.638  Brier=0.230  (dAUROC -0.003)
+  logreg:
+    M5 (locked)                AUROC=0.634+-0.06  AUPRC=0.612  Brier=0.259
+    M6a (+raw DDI counts)      AUROC=0.626+-0.07  AUPRC=0.604  Brier=0.265  (dAUROC -0.008)
+    M6b (+Horn rules)          AUROC=0.635+-0.06  AUPRC=0.609  Brier=0.260  (dAUROC +0.001)
+    M6c (+one-hop+Horn)        AUROC=0.623+-0.06  AUPRC=0.598  Brier=0.268  (dAUROC -0.011)
+    M6d (+two-hop KG paths)    AUROC=0.636+-0.05  AUPRC=0.607  Brier=0.261  (dAUROC +0.002)
+    M6e (+all symbolic)        AUROC=0.623+-0.05  AUPRC=0.591  Brier=0.270  (dAUROC -0.011)
+
+=== label_disease_control ===
+  xgb:
+    M5 (locked)                AUROC=0.604+-0.04  AUPRC=0.805  Brier=0.238
+    M6a (+raw DDI counts)      AUROC=0.609+-0.04  AUPRC=0.808  Brier=0.236  (dAUROC +0.005)
+    M6b (+Horn rules)          AUROC=0.602+-0.04  AUPRC=0.806  Brier=0.237  (dAUROC -0.002)
+    M6c (+one-hop+Horn)        AUROC=0.607+-0.03  AUPRC=0.808  Brier=0.237  (dAUROC +0.003)
+    M6d (+two-hop KG paths)    AUROC=0.605+-0.04  AUPRC=0.807  Brier=0.237  (dAUROC +0.001)
+    M6e (+all symbolic)        AUROC=0.611+-0.03  AUPRC=0.810  Brier=0.235  (dAUROC +0.006)
+  logreg:
+    M5 (locked)                AUROC=0.598+-0.05  AUPRC=0.782  Brier=0.266
+    M6a (+raw DDI counts)      AUROC=0.593+-0.05  AUPRC=0.776  Brier=0.268  (dAUROC -0.005)
+    M6b (+Horn rules)          AUROC=0.583+-0.03  AUPRC=0.766  Brier=0.272  (dAUROC -0.015)
+    M6c (+one-hop+Horn)        AUROC=0.580+-0.03  AUPRC=0.764  Brier=0.273  (dAUROC -0.018)
+    M6d (+two-hop KG paths)    AUROC=0.596+-0.05  AUPRC=0.779  Brier=0.268  (dAUROC -0.002)
+    M6e (+all symbolic)        AUROC=0.580+-0.03  AUPRC=0.757  Brier=0.272  (dAUROC -0.018)
+
+=== Multi-seed Model6 - Model5 (objective response, xgb) ===
+  M6a (+raw DDI counts)      mean -0.006  (>0 in 1/7 seeds; min -0.010, max +0.001)
+  M6b (+Horn rules)          mean -0.001  (>0 in 2/7 seeds; min -0.006, max +0.005)
+  M6c (+one-hop+Horn)        mean -0.006  (>0 in 1/7 seeds; min -0.011, max +0.002)
+  M6d (+two-hop KG paths)    mean -0.006  (>0 in 0/7 seeds; min -0.014, max -0.001)
+  M6e (+all symbolic)        mean -0.008  (>0 in 0/7 seeds; min -0.022, max -0.003)
+
+=== VERDICT ===
+  NULL RESULT: symbolic/DDI enrichment does NOT improve objective-response
+  prediction over Model 5. This supports keeping DrugBank knowledge in the
+  safety/rationale channel (Phase 4) rather than the efficacy model.

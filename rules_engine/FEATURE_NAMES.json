@@ -1,0 +1,22 @@
+[
+  "s_paths",
+  "s_length",
+  "s_consistency",
+  "log_n_paths",
+  "log_deg_head",
+  "log_deg_tail",
+  "frac_rules",
+  "frac_types",
+  "co_prescribed",
+  "same_class",
+  "amie_std_conf",
+  "amie_pca_conf",
+  "fired_R1",
+  "fired_R2",
+  "fired_R3",
+  "fired_R4",
+  "rel_ddi_excretion",
+  "rel_ddi_metabolism",
+  "rel_ddi_other",
+  "rel_ddi_serum_concentration"
+]

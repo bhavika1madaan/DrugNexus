@@ -1,0 +1,11 @@
+feature,family,description
+n_twohop_paths_within_regimen,5D two-hop KG path-support,count of 2-hop KG paths between two drugs in the observed regimen
+n_twohop_paths_candidate_to_history,5D two-hop KG path-support,count of 2-hop KG paths from a regimen drug to a prior-line drug
+n_twohop_pk_paths,5D two-hop KG path-support,count of 2-hop paths where both hops are pharmacokinetic-typed
+n_twohop_safety_paths,5D two-hop KG path-support,count of 2-hop paths involving an adverse-effect-risk hop
+has_twohop_path,5D two-hop KG path-support,any 2-hop KG path present (0/1)
+has_twohop_candidate_history_path,5D two-hop KG path-support,any 2-hop path from regimen to history (0/1)
+has_twohop_serum_concentration_chain,5D two-hop KG path-support,a 2-hop path involving a serum-concentration hop
+has_twohop_metabolism_chain,5D two-hop KG path-support,a 2-hop path involving a metabolism hop
+has_twohop_excretion_chain,5D two-hop KG path-support,a 2-hop path involving an excretion hop
+has_twohop_adverse_effect_chain,5D two-hop KG path-support,a 2-hop path involving an adverse-effect-risk hop

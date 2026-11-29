@@ -1,0 +1,2 @@
+n_decision_points,n_patients,mean_candidates,median_candidates,share_decisions_with_3_candidates,stage2_auroc,stage2_top3,random_top3_same_sets,stage3_top3,random_top1_same_sets,prior_best_auc,prior_auc_ci_low,prior_auc_ci_high,mde_80pct_auc,safety_weight,causal_claim,symbolic_features_in_stage2,hard_eligibility_filter
+530,391,40.8,39.0,0.0,0.6418462597324386,0.007547169811320755,0.07425291665936246,0.007547169811320755,0.02475097221978748,0.577,0.509,0.644,0.018,0.15,NO,NO,YES

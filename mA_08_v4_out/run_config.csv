@@ -1,0 +1,2 @@
+min_support,interactions,rounds,local_epochs,lr,l2,seeds,folds,client_k,safety_weight,ddi_scorer,ddi_heldout_auroc,ddi_n_heldout_pos,ddi_n_neg,ddi_precision_target,ddi_min_flagged,ddi_target_met,ddi_threshold,ddi_heldout_precision,ddi_heldout_recall,ddi_n_flagged,causal_claim,symbolic_features_in_stage2,hard_eligibility_filter
+5,True,60,5,0.1,auto,"17,29,41",5,5,0.15,adamic_adar_train_graph,0.9436026936026936,99,588,0.9,20,True,4.942894844477141,0.9032258064516129,0.2828282828282828,31,NO,NO,YES

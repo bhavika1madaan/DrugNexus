@@ -1,0 +1,17 @@
+feature,family,description
+n_ddi_within_regimen,6a raw-count,DDIs among drugs in the observed regimen
+n_ddi_with_history,6a raw-count,DDIs between observed-regimen drugs and prior-line drugs
+n_pk_ddi_total,6a raw-count,total pharmacokinetic-typed DDIs (metab/serum/excr/absorp)
+n_metabolism_ddi,6a raw-count,metabolism-type DDIs
+n_serum_concentration_ddi,6a raw-count,serum-concentration-type DDIs
+n_excretion_ddi,6a raw-count,excretion-type DDIs
+n_absorption_ddi,6a raw-count,absorption-type DDIs
+n_adverse_effect_risk_ddi,6a raw-count,risk/severity (other) DDIs = monitoring flags
+has_pk_ddi,6a raw-count,any pharmacokinetic DDI present (0/1)
+has_adverse_effect_monitoring_ddi,6a raw-count,any adverse-effect-risk DDI present (0/1)
+rule_serum_concentration_increase,6b Horn-rule,a regimen drug serum conc increased by a prior/co-drug
+rule_serum_concentration_decrease,6b Horn-rule,a regimen drug serum conc decreased by a prior/co-drug
+rule_metabolism_decrease,6b Horn-rule,a regimen drug metabolism decreased (elevated exposure risk)
+rule_excretion_decrease,6b Horn-rule,a regimen drug excretion decreased (elevated exposure risk)
+rule_candidate_prior_pk_interaction,6b Horn-rule,observed regimen has any PK interaction with a prior-line drug
+rule_within_regimen_adverse_effect_risk,6b Horn-rule,observed regimen has within-regimen adverse-effect-risk DDI

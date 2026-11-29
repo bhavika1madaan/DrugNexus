@@ -1,0 +1,6 @@
+check,group,n_decision_points,n_eligible_TKI_candidates,eligible_fraction
+hard_EGFR_TKI_filter,EGFR_positive,98,896,0.6530612244897959
+hard_EGFR_TKI_filter,EGFR_negative,281,0,0.0
+hard_EGFR_TKI_filter,EGFR_untested,240,0,0.0
+hard_EGFR_TKI_post_progression_filter,prior_TKI_progressed,52,0,0.0
+FACE_VALIDITY_RESULT,PASS,0,0,

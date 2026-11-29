@@ -1,0 +1,16 @@
+metric,value
+n_decision_points_scored,279.0
+observed_regimen_in_candidate_set,279.0
+median_percentile_rank_success,0.667
+median_percentile_rank_failure,0.5
+separation_auc_success_vs_failure,0.577
+median_observed_rank_success,3.0
+median_observed_rank_failure,3.0
+topk_recall_success_top1,0.231
+topk_recall_success_top3,0.685
+topk_recall_success_top5,0.862
+doctor_top1_match_rate_DESCRIPTIVE,0.208
+median_candidate_set_size,7.0
+mean_candidate_set_size,5.96
+pct_points_using_line_histology_scope,0.62
+n_exploratory_points_excluded,17.0

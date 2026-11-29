@@ -1,0 +1,6 @@
+client,patients,treatments,drugs,train_ddi,inferred
+hosp0,107,164,32,132,220
+hosp1,108,184,26,107,202
+hosp2,61,107,24,83,101
+hosp3,58,95,21,87,147
+hosp4,57,87,19,60,93

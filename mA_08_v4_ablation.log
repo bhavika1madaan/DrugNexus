@@ -1,0 +1,79 @@
+=== FedNS-DDI NEXT-LINE RECOMMENDATION v4 ===
+DECISION-SUPPORT ONLY: no causal claim; positivity is violated.
+--- ablation: v3_config {'min_support': 1, 'interactions': False, 'rounds': 5, 'local_epochs': 2, 'lr': 0.03, 'l2': 0.0}
+  seed=17 fold=0: l2=0, library=182 regimens, 52890 candidate rows
+  seed=17 fold=1: l2=0, library=176 regimens, 50885 candidate rows
+  seed=17 fold=2: l2=0, library=185 regimens, 52343 candidate rows
+  seed=17 fold=3: l2=0, library=184 regimens, 53328 candidate rows
+  seed=17 fold=4: l2=0, library=181 regimens, 51645 candidate rows
+  seed=29 fold=0: l2=0, library=185 regimens, 54839 candidate rows
+  seed=29 fold=1: l2=0, library=174 regimens, 48204 candidate rows
+  seed=29 fold=2: l2=0, library=179 regimens, 52306 candidate rows
+  seed=29 fold=3: l2=0, library=184 regimens, 51664 candidate rows
+  seed=29 fold=4: l2=0, library=186 regimens, 54048 candidate rows
+  seed=41 fold=0: l2=0, library=187 regimens, 54768 candidate rows
+  seed=41 fold=1: l2=0, library=177 regimens, 49929 candidate rows
+  seed=41 fold=2: l2=0, library=180 regimens, 49912 candidate rows
+  seed=41 fold=3: l2=0, library=176 regimens, 50940 candidate rows
+  seed=41 fold=4: l2=0, library=180 regimens, 52300 candidate rows
+--- ablation: +support_filter {'min_support': 5, 'interactions': False, 'rounds': 5, 'local_epochs': 2, 'lr': 0.03, 'l2': 0.0}
+  seed=17 fold=0: l2=0, library=61 regimens, 16623 candidate rows
+  seed=17 fold=1: l2=0, library=63 regimens, 17315 candidate rows
+  seed=17 fold=2: l2=0, library=64 regimens, 17236 candidate rows
+  seed=17 fold=3: l2=0, library=66 regimens, 17530 candidate rows
+  seed=17 fold=4: l2=0, library=63 regimens, 16918 candidate rows
+  seed=29 fold=0: l2=0, library=63 regimens, 16841 candidate rows
+  seed=29 fold=1: l2=0, library=61 regimens, 16622 candidate rows
+  seed=29 fold=2: l2=0, library=62 regimens, 16752 candidate rows
+  seed=29 fold=3: l2=0, library=63 regimens, 16742 candidate rows
+  seed=29 fold=4: l2=0, library=64 regimens, 17445 candidate rows
+  seed=41 fold=0: l2=0, library=64 regimens, 17179 candidate rows
+  seed=41 fold=1: l2=0, library=62 regimens, 17179 candidate rows
+  seed=41 fold=2: l2=0, library=63 regimens, 16697 candidate rows
+  seed=41 fold=3: l2=0, library=62 regimens, 17286 candidate rows
+  seed=41 fold=4: l2=0, library=65 regimens, 17215 candidate rows
+--- ablation: +training {'min_support': 5, 'interactions': False, 'rounds': 60, 'local_epochs': 5, 'lr': 0.1, 'l2': 'auto'}
+  seed=17 fold=0: l2=0.01, library=61 regimens, 16623 candidate rows
+  seed=17 fold=1: l2=0.001, library=63 regimens, 17315 candidate rows
+  seed=17 fold=2: l2=0.001, library=64 regimens, 17236 candidate rows
+  seed=17 fold=3: l2=0.001, library=66 regimens, 17530 candidate rows
+  seed=17 fold=4: l2=0.01, library=63 regimens, 16918 candidate rows
+  seed=29 fold=0: l2=0.001, library=63 regimens, 16841 candidate rows
+  seed=29 fold=1: l2=0.01, library=61 regimens, 16622 candidate rows
+  seed=29 fold=2: l2=0.001, library=62 regimens, 16752 candidate rows
+  seed=29 fold=3: l2=0.001, library=63 regimens, 16742 candidate rows
+  seed=29 fold=4: l2=0.001, library=64 regimens, 17445 candidate rows
+  seed=41 fold=0: l2=0.001, library=64 regimens, 17179 candidate rows
+  seed=41 fold=1: l2=0.001, library=62 regimens, 17179 candidate rows
+  seed=41 fold=2: l2=0.001, library=63 regimens, 16697 candidate rows
+  seed=41 fold=3: l2=0.001, library=62 regimens, 17286 candidate rows
+  seed=41 fold=4: l2=0.001, library=65 regimens, 17215 candidate rows
+--- ablation: +interactions (v4) {'min_support': 5, 'interactions': True, 'rounds': 60, 'local_epochs': 5, 'lr': 0.1, 'l2': 'auto'}
+  seed=17 fold=0: l2=0.01, library=61 regimens, 16623 candidate rows
+  seed=17 fold=1: l2=0.001, library=63 regimens, 17315 candidate rows
+  seed=17 fold=2: l2=0.001, library=64 regimens, 17236 candidate rows
+  seed=17 fold=3: l2=0.001, library=66 regimens, 17530 candidate rows
+  seed=17 fold=4: l2=0.001, library=63 regimens, 16918 candidate rows
+  seed=29 fold=0: l2=0.001, library=63 regimens, 16841 candidate rows
+  seed=29 fold=1: l2=0.001, library=61 regimens, 16622 candidate rows
+  seed=29 fold=2: l2=0.001, library=62 regimens, 16752 candidate rows
+  seed=29 fold=3: l2=0.001, library=63 regimens, 16742 candidate rows
+  seed=29 fold=4: l2=0.001, library=64 regimens, 17445 candidate rows
+  seed=41 fold=0: l2=0.001, library=64 regimens, 17179 candidate rows
+  seed=41 fold=1: l2=0.001, library=62 regimens, 17179 candidate rows
+  seed=41 fold=2: l2=0.001, library=63 regimens, 16697 candidate rows
+  seed=41 fold=3: l2=0.001, library=62 regimens, 17286 candidate rows
+  seed=41 fold=4: l2=0.001, library=65 regimens, 17215 candidate rows
+config                                            v3_config  +support_filter  +training  +interactions (v4)
+metric                            group                                                                    
+top1_recall                       all                 0.000            0.046      0.045               0.036
+                                  responders          0.000            0.063      0.064               0.052
+                                  non_responders      0.000            0.031      0.028               0.022
+top3_recall                       all                 0.000            0.127      0.099               0.098
+                                  responders          0.000            0.165      0.141               0.141
+                                  non_responders      0.001            0.093      0.063               0.062
+itt_top3_recall                   all                 0.000            0.093      0.073               0.072
+top3_responder_minus_nonresponder all                -0.000            0.071      0.077               0.079
+auroc_given_regimens_oof          all                 0.689            0.687      0.707               0.713
+distinct_rank1_regimens           all                 6.000            2.000      3.000               6.000
+C:\Users\bhavi\OneDrive\Desktop\CAPSTONE\mA_08_v4_ablation\ablation_metrics.csv

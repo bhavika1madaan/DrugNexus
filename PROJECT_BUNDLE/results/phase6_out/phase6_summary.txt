@@ -1,0 +1,17 @@
+PHASE 6 - Rivas-style KG + clinical efficacy rules vs locked Model 5
+(objective response, XGBoost, patient-grouped CV)
+
+  M5 (locked)              AUROC=0.683+-0.04  AUPRC=0.658  Brier=0.228
+  M7A (+KG score)          AUROC=0.679+-0.04  AUPRC=0.654  Brier=0.234  (dAUROC -0.003)
+  M7B (+efficacy rules)    AUROC=0.681+-0.04  AUPRC=0.651  Brier=0.228  (dAUROC -0.002)
+  M7C (+KG+rules)          AUROC=0.677+-0.04  AUPRC=0.652  Brier=0.233  (dAUROC -0.005)
+
+Multi-seed dAUROC vs M5:
+  M7A (+KG score)          mean -0.011  (>0 in 0/7 seeds; min -0.026, max -0.003)
+  M7B (+efficacy rules)    mean -0.004  (>0 in 0/7 seeds; min -0.008, max -0.002)
+  M7C (+KG+rules)          mean -0.012  (>0 in 0/7 seeds; min -0.025, max -0.005)
+
+VERDICT:
+  NULL: neither the Rivas-style KG score nor clinical efficacy rules
+  improve objective-response prediction over Model 5. Combined with Phase 5,
+  the neurosymbolic layer contributes inspectability/rationale, not prediction.

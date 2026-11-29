@@ -1,0 +1,72 @@
+======================================================================
+FedNS-DDI  FROZEN KNOWLEDGE GRAPH
+======================================================================
+seed=17  min_relation_edges=8  min_copresc=2  min_class_support=2
+
+triples total        : 6290
+  role=target        : 493
+  role=context       : 5797
+entities total       : 1132
+  Treatment          : 637
+  Patient            : 391
+  Attribute          : 53
+  Drug               : 51
+
+TARGET RELATIONS
+  KEPT    ddi_metabolism                128 edges
+  KEPT    ddi_serum_concentration       126 edges
+  KEPT    ddi_excretion                  47 edges
+  DROPPED ddi_absorption                  0 edges
+  KEPT    ddi_other                     192 edges
+
+  DROPPED for support < 8:
+    ddi_absorption (0 edges)
+    ddi_absorption has ZERO rows in the artefact even though
+    'absorption' is in the interaction_type vocabulary. The
+    5-way target is therefore a 4-way target in practice.
+
+CONTEXT RELATIONS
+  includes_drug                  849
+  has_treatment                  637
+  at_line                        637
+  of_class                       637
+  has_response                   637
+  has_stage                      391
+  has_hist                       391
+  has_egfr                       391
+  has_alk                        391
+  has_smoking                    391
+  has_sex                        391
+  has_drug_class                  30
+  co_prescribed                   24
+
+DERIVED RELATIONS
+  co_prescribed   : 24 edges (from 40 co-occurring pairs, threshold >= 2 regimens)
+  has_drug_class  : 30 edges (of 40 drugs seen in regimens, threshold >= 2 treatments)
+
+DRUG ID COVERAGE
+  drugs with DrugBank IDs (from DDI table) : 47
+  regimen agents with NO DrugBank row      : 6
+    UNMAPPED__Custirsen_OGX_011   <- Custirsen(OGX-011)
+    UNMAPPED__Ganetespib   <- Ganetespib
+    UNMAPPED__Irvalec   <- Irvalec
+    UNMAPPED__PM060184   <- PM060184
+    UNMAPPED__Prexasertib_LY2606368   <- Prexasertib(LY2606368)
+    UNMAPPED__Veliparib_ABT_888   <- Veliparib(ABT-888)
+  These are real prescribed agents with zero DrugBank interactions.
+  They participate in context relations but can never be a target
+  head or tail, so they are unrankable in DDI link prediction.
+
+FEDERATED CLIENT ASSIGNMENT (patient-level, stage-skewed non-IID)
+  home_frac=0.7
+  K=2: hosp0=200  hosp1=191
+       modal-stage concentration: min=0.50 median=0.72 max=1.00
+  K=3: hosp0=139  hosp1=122  hosp2=130
+       modal-stage concentration: min=0.45 median=0.68 max=1.00
+  K=5: hosp0=107  hosp1=108  hosp2=61  hosp3=58  hosp4=57
+       modal-stage concentration: min=0.50 median=0.68 max=1.00
+
+LEAKAGE WARNING
+  has_response / Resp_* encode the treatment outcome. Safe while the
+  target is DDI link prediction. Any model predicting
+  label_objective_response must drop them from its view.

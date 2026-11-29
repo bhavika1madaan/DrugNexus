@@ -1,0 +1,27 @@
+# Secrets: the Groq API key lives here. Never commit it.
+.streamlit/secrets.toml
+.env
+
+# Python environments and caches
+.venv/
+.venv-1/
+.venv-wsl/
+__pycache__/
+*.pyc
+
+# Windows / OneDrive / editor clutter
+desktop.ini
+Thumbs.db
+.vscode/
+
+# Large generated results (over 5 MB). Recreate them by re-running the pipeline scripts.
+recommendation_rankings.csv
+mA_08_out/recommendation_rankings.csv
+mA_08_v2_out/recommendation_rankings.csv
+mA_08_v3_out/recommendation_rankings.csv
+mA_08_v4_out/recommendation_rankings.csv
+mA_08_v4_stage2/
+mA_09_out/xai_eligibility_trace.csv
+mA_09_out/xai_local_explanations.csv
+mA_09_v4_out/xai_eligibility_trace.csv
+mA_09_v4_out/xai_local_explanations.csv

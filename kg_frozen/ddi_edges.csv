@@ -1,0 +1,494 @@
+src,rel,dst,interaction_type,direction,drugA,drugB
+DB12001,ddi_excretion,DB12267,excretion,decrease,Abemaciclib,Brigatinib
+DB12001,ddi_serum_concentration,DB12130,serum_concentration,decrease,Abemaciclib,Lorlatinib
+DB08916,ddi_serum_concentration,DB12001,serum_concentration,increase,Afatinib,Abemaciclib
+DB08916,ddi_excretion,DB11363,excretion,decrease,Afatinib,Alectinib
+DB08916,ddi_excretion,DB12267,excretion,decrease,Afatinib,Brigatinib
+DB08916,ddi_serum_concentration,DB11791,serum_concentration,increase,Afatinib,Capmatinib
+DB08916,ddi_serum_concentration,DB09063,serum_concentration,increase,Afatinib,Ceritinib
+DB08916,ddi_serum_concentration,DB12130,serum_concentration,decrease,Afatinib,Lorlatinib
+DB08916,ddi_serum_concentration,DB09079,serum_concentration,increase,Afatinib,Nintedanib
+DB08916,ddi_serum_concentration,DB09330,serum_concentration,increase,Afatinib,Osimertinib
+DB11363,ddi_excretion,DB12001,excretion,decrease,Alectinib,Abemaciclib
+DB11363,ddi_excretion,DB12267,excretion,decrease,Alectinib,Brigatinib
+DB11363,ddi_metabolism,DB12130,metabolism,increase,Alectinib,Lorlatinib
+DB11595,ddi_other,DB12734,other/unknown,increase,Atezolizumab,Demcizumab
+DB11595,ddi_other,DB11714,other/unknown,increase,Atezolizumab,Durvalumab (MEDI4736)
+DB11595,ddi_other,DB11849,other/unknown,increase,Atezolizumab,Emibetuzumab (LY2875358)
+DB11595,ddi_other,DB11746,other/unknown,increase,Atezolizumab,Onartuzumab (MetMAb)
+DB05136,ddi_other,DB11595,other/unknown,increase,Bavituximab,Atezolizumab
+DB05136,ddi_other,DB09331,other/unknown,increase,Bavituximab,Daratumumab
+DB05136,ddi_other,DB12734,other/unknown,increase,Bavituximab,Demcizumab
+DB05136,ddi_other,DB11714,other/unknown,increase,Bavituximab,Durvalumab (MEDI4736)
+DB05136,ddi_other,DB11849,other/unknown,increase,Bavituximab,Emibetuzumab (LY2875358)
+DB05136,ddi_other,DB06186,other/unknown,increase,Bavituximab,Ipilimumab
+DB05136,ddi_other,DB09559,other/unknown,increase,Bavituximab,Necitumumab
+DB05136,ddi_other,DB09035,other/unknown,increase,Bavituximab,Nivolumab
+DB05136,ddi_other,DB11746,other/unknown,increase,Bavituximab,Onartuzumab (MetMAb)
+DB05136,ddi_other,DB09037,other/unknown,increase,Bavituximab,Pembrolizumab
+DB00112,ddi_other,DB11595,other/unknown,increase,Bevacizumab,Atezolizumab
+DB00112,ddi_other,DB05136,other/unknown,increase,Bevacizumab,Bavituximab
+DB00112,ddi_other,DB01101,other/unknown,increase,Bevacizumab,Capecitabine
+DB00112,ddi_other,DB00515,other/unknown,increase,Bevacizumab,Cisplatin
+DB00112,ddi_other,DB00531,other/unknown,increase,Bevacizumab,Cyclophosphamide
+DB00112,ddi_other,DB09331,other/unknown,increase,Bevacizumab,Daratumumab
+DB00112,ddi_other,DB12734,other/unknown,increase,Bevacizumab,Demcizumab
+DB00112,ddi_other,DB01248,other/unknown,increase,Bevacizumab,Docetaxel
+DB00112,ddi_other,DB00997,other/unknown,increase,Bevacizumab,Doxorubicin
+DB00112,ddi_other,DB11714,other/unknown,increase,Bevacizumab,Durvalumab (MEDI4736)
+DB00112,ddi_other,DB11849,other/unknown,increase,Bevacizumab,Emibetuzumab (LY2875358)
+DB00112,ddi_other,DB00773,other/unknown,increase,Bevacizumab,Etoposide VP16
+DB00112,ddi_other,DB06186,other/unknown,increase,Bevacizumab,Ipilimumab
+DB00112,ddi_other,DB09559,other/unknown,increase,Bevacizumab,Necitumumab
+DB00112,ddi_other,DB09035,other/unknown,increase,Bevacizumab,Nivolumab
+DB00112,ddi_other,DB11746,other/unknown,increase,Bevacizumab,Onartuzumab (MetMAb)
+DB00112,ddi_other,DB01229,other/unknown,increase,Bevacizumab,Paclitaxel
+DB00112,ddi_other,DB09037,other/unknown,increase,Bevacizumab,Pembrolizumab
+DB00112,ddi_other,DB00541,other/unknown,increase,Bevacizumab,Vincristine
+DB00112,ddi_other,DB00361,other/unknown,increase,Bevacizumab,Vinorelbine
+DB01101,ddi_metabolism,DB09063,metabolism,decrease,Capecitabine,Ceritinib
+DB01101,ddi_metabolism,DB08912,metabolism,decrease,Capecitabine,Dabrafenib
+DB01101,ddi_other,DB01248,other/unknown,increase,Capecitabine,Docetaxel
+DB01101,ddi_other,DB01590,other/unknown,increase,Capecitabine,Everolimus
+DB01101,ddi_excretion,DB06186,excretion,decrease,Capecitabine,Ipilimumab
+DB01101,ddi_other,DB09074,other/unknown,increase,Capecitabine,Olaparib
+DB01101,ddi_other,DB01229,other/unknown,increase,Capecitabine,Paclitaxel
+DB01101,ddi_serum_concentration,DB05109,serum_concentration,increase,Capecitabine,Trabectidina
+DB01101,ddi_excretion,DB08911,excretion,decrease,Capecitabine,Trametinib
+DB11791,ddi_serum_concentration,DB12001,serum_concentration,increase,Capmatinib,Abemaciclib
+DB11791,ddi_serum_concentration,DB12267,serum_concentration,decrease,Capmatinib,Brigatinib
+DB11791,ddi_serum_concentration,DB12130,serum_concentration,decrease,Capmatinib,Lorlatinib
+DB00958,ddi_other,DB01101,other/unknown,increase,Carboplatin,Capecitabine
+DB00958,ddi_other,DB01248,other/unknown,increase,Carboplatin,Docetaxel
+DB00958,ddi_other,DB00997,other/unknown,increase,Carboplatin,Doxorubicin
+DB00958,ddi_other,DB01590,other/unknown,increase,Carboplatin,Everolimus
+DB00958,ddi_excretion,DB06186,excretion,decrease,Carboplatin,Ipilimumab
+DB00958,ddi_other,DB09074,other/unknown,increase,Carboplatin,Olaparib
+DB00958,ddi_other,DB01229,other/unknown,increase,Carboplatin,Paclitaxel
+DB00958,ddi_other,DB01030,other/unknown,increase,Carboplatin,Topotecan
+DB00958,ddi_other,DB05109,other/unknown,increase,Carboplatin,Trabectidina
+DB00958,ddi_excretion,DB08911,excretion,decrease,Carboplatin,Trametinib
+DB09063,ddi_metabolism,DB12001,metabolism,decrease,Ceritinib,Abemaciclib
+DB09063,ddi_metabolism,DB11363,metabolism,decrease,Ceritinib,Alectinib
+DB09063,ddi_metabolism,DB12267,metabolism,decrease,Ceritinib,Brigatinib
+DB09063,ddi_serum_concentration,DB11791,serum_concentration,increase,Ceritinib,Capmatinib
+DB09063,ddi_serum_concentration,DB12130,serum_concentration,decrease,Ceritinib,Lorlatinib
+DB09063,ddi_metabolism,DB09079,metabolism,decrease,Ceritinib,Nintedanib
+DB09063,ddi_metabolism,DB09074,metabolism,decrease,Ceritinib,Olaparib
+DB09063,ddi_metabolism,DB09330,metabolism,decrease,Ceritinib,Osimertinib
+DB00002,ddi_other,DB11595,other/unknown,increase,Cetuximab,Atezolizumab
+DB00002,ddi_other,DB05136,other/unknown,increase,Cetuximab,Bavituximab
+DB00002,ddi_other,DB00112,other/unknown,increase,Cetuximab,Bevacizumab
+DB00002,ddi_other,DB09331,other/unknown,increase,Cetuximab,Daratumumab
+DB00002,ddi_other,DB12734,other/unknown,increase,Cetuximab,Demcizumab
+DB00002,ddi_other,DB11714,other/unknown,increase,Cetuximab,Durvalumab (MEDI4736)
+DB00002,ddi_other,DB11849,other/unknown,increase,Cetuximab,Emibetuzumab (LY2875358)
+DB00002,ddi_other,DB06186,other/unknown,increase,Cetuximab,Ipilimumab
+DB00002,ddi_other,DB09559,other/unknown,increase,Cetuximab,Necitumumab
+DB00002,ddi_other,DB09035,other/unknown,increase,Cetuximab,Nivolumab
+DB00002,ddi_other,DB11746,other/unknown,increase,Cetuximab,Onartuzumab (MetMAb)
+DB00002,ddi_other,DB09037,other/unknown,increase,Cetuximab,Pembrolizumab
+DB00515,ddi_other,DB01101,other/unknown,increase,Cisplatin,Capecitabine
+DB00515,ddi_other,DB00958,other/unknown,increase,Cisplatin,Carboplatin
+DB00515,ddi_serum_concentration,DB08865,serum_concentration,increase,Cisplatin,Crizotinib
+DB00515,ddi_metabolism,DB00531,metabolism,decrease,Cisplatin,Cyclophosphamide
+DB00515,ddi_serum_concentration,DB08912,serum_concentration,increase,Cisplatin,Dabrafenib
+DB00515,ddi_other,DB01248,other/unknown,increase,Cisplatin,Docetaxel
+DB00515,ddi_other,DB00997,other/unknown,increase,Cisplatin,Doxorubicin
+DB00515,ddi_other,DB00773,other/unknown,increase,Cisplatin,Etoposide VP16
+DB00515,ddi_other,DB01590,other/unknown,increase,Cisplatin,Everolimus
+DB00515,ddi_excretion,DB06186,excretion,decrease,Cisplatin,Ipilimumab
+DB00515,ddi_other,DB00762,other/unknown,increase,Cisplatin,Irinotecan
+DB00515,ddi_other,DB09074,other/unknown,increase,Cisplatin,Olaparib
+DB00515,ddi_other,DB01229,other/unknown,increase,Cisplatin,Paclitaxel
+DB00515,ddi_other,DB00642,other/unknown,increase,Cisplatin,Pemetrexed
+DB00515,ddi_other,DB00853,other/unknown,increase,Cisplatin,Temozolomide
+DB00515,ddi_other,DB01030,other/unknown,increase,Cisplatin,Topotecan
+DB00515,ddi_other,DB05109,other/unknown,increase,Cisplatin,Trabectidina
+DB00515,ddi_excretion,DB08911,excretion,decrease,Cisplatin,Trametinib
+DB00515,ddi_other,DB00541,other/unknown,increase,Cisplatin,Vincristine
+DB08865,ddi_metabolism,DB12001,metabolism,decrease,Crizotinib,Abemaciclib
+DB08865,ddi_serum_concentration,DB08916,serum_concentration,increase,Crizotinib,Afatinib
+DB08865,ddi_metabolism,DB11363,metabolism,decrease,Crizotinib,Alectinib
+DB08865,ddi_metabolism,DB12267,metabolism,decrease,Crizotinib,Brigatinib
+DB08865,ddi_serum_concentration,DB11791,serum_concentration,increase,Crizotinib,Capmatinib
+DB08865,ddi_other,DB09063,other/unknown,increase,Crizotinib,Ceritinib
+DB08865,ddi_metabolism,DB08912,metabolism,decrease,Crizotinib,Dabrafenib
+DB08865,ddi_serum_concentration,DB12130,serum_concentration,decrease,Crizotinib,Lorlatinib
+DB08865,ddi_metabolism,DB09079,metabolism,decrease,Crizotinib,Nintedanib
+DB08865,ddi_metabolism,DB09074,metabolism,decrease,Crizotinib,Olaparib
+DB08865,ddi_metabolism,DB09330,metabolism,decrease,Crizotinib,Osimertinib
+DB00531,ddi_metabolism,DB12001,metabolism,increase,Cyclophosphamide,Abemaciclib
+DB00531,ddi_metabolism,DB11363,metabolism,increase,Cyclophosphamide,Alectinib
+DB00531,ddi_metabolism,DB12267,metabolism,increase,Cyclophosphamide,Brigatinib
+DB00531,ddi_serum_concentration,DB01101,serum_concentration,increase,Cyclophosphamide,Capecitabine
+DB00531,ddi_serum_concentration,DB11791,serum_concentration,decrease,Cyclophosphamide,Capmatinib
+DB00531,ddi_other,DB00958,other/unknown,increase,Cyclophosphamide,Carboplatin
+DB00531,ddi_metabolism,DB09063,metabolism,increase,Cyclophosphamide,Ceritinib
+DB00531,ddi_metabolism,DB08865,metabolism,decrease,Cyclophosphamide,Crizotinib
+DB00531,ddi_serum_concentration,DB08912,serum_concentration,decrease,Cyclophosphamide,Dabrafenib
+DB00531,ddi_metabolism,DB01248,metabolism,increase,Cyclophosphamide,Docetaxel
+DB00531,ddi_serum_concentration,DB00997,serum_concentration,decrease,Cyclophosphamide,Doxorubicin
+DB00531,ddi_metabolism,DB00773,metabolism,increase,Cyclophosphamide,Etoposide VP16
+DB00531,ddi_metabolism,DB01590,metabolism,increase,Cyclophosphamide,Everolimus
+DB00531,ddi_metabolism,DB00762,metabolism,increase,Cyclophosphamide,Irinotecan
+DB00531,ddi_metabolism,DB12130,metabolism,increase,Cyclophosphamide,Lorlatinib
+DB00531,ddi_metabolism,DB09079,metabolism,decrease,Cyclophosphamide,Nintedanib
+DB00531,ddi_metabolism,DB09074,metabolism,increase,Cyclophosphamide,Olaparib
+DB00531,ddi_metabolism,DB09330,metabolism,increase,Cyclophosphamide,Osimertinib
+DB00531,ddi_metabolism,DB01229,metabolism,increase,Cyclophosphamide,Paclitaxel
+DB00531,ddi_other,DB00642,other/unknown,increase,Cyclophosphamide,Pemetrexed
+DB00531,ddi_other,DB00853,other/unknown,increase,Cyclophosphamide,Temozolomide
+DB00531,ddi_other,DB01030,other/unknown,increase,Cyclophosphamide,Topotecan
+DB00531,ddi_metabolism,DB05109,metabolism,increase,Cyclophosphamide,Trabectidina
+DB00531,ddi_metabolism,DB00541,metabolism,increase,Cyclophosphamide,Vincristine
+DB08912,ddi_serum_concentration,DB12001,serum_concentration,decrease,Dabrafenib,Abemaciclib
+DB08912,ddi_serum_concentration,DB08916,serum_concentration,increase,Dabrafenib,Afatinib
+DB08912,ddi_metabolism,DB11363,metabolism,increase,Dabrafenib,Alectinib
+DB08912,ddi_serum_concentration,DB12267,serum_concentration,decrease,Dabrafenib,Brigatinib
+DB08912,ddi_serum_concentration,DB11791,serum_concentration,decrease,Dabrafenib,Capmatinib
+DB08912,ddi_serum_concentration,DB09063,serum_concentration,decrease,Dabrafenib,Ceritinib
+DB08912,ddi_serum_concentration,DB12130,serum_concentration,decrease,Dabrafenib,Lorlatinib
+DB08912,ddi_serum_concentration,DB12674,serum_concentration,decrease,Dabrafenib,Lurbinectedin(PM1183)
+DB08912,ddi_serum_concentration,DB09079,serum_concentration,decrease,Dabrafenib,Nintedanib
+DB08912,ddi_serum_concentration,DB09074,serum_concentration,decrease,Dabrafenib,Olaparib
+DB08912,ddi_serum_concentration,DB09330,serum_concentration,decrease,Dabrafenib,Osimertinib
+DB09331,ddi_other,DB11595,other/unknown,increase,Daratumumab,Atezolizumab
+DB09331,ddi_other,DB12734,other/unknown,increase,Daratumumab,Demcizumab
+DB09331,ddi_other,DB11714,other/unknown,increase,Daratumumab,Durvalumab (MEDI4736)
+DB09331,ddi_other,DB11849,other/unknown,increase,Daratumumab,Emibetuzumab (LY2875358)
+DB09331,ddi_other,DB09559,other/unknown,increase,Daratumumab,Necitumumab
+DB09331,ddi_other,DB11746,other/unknown,increase,Daratumumab,Onartuzumab (MetMAb)
+DB01248,ddi_serum_concentration,DB12001,serum_concentration,increase,Docetaxel,Abemaciclib
+DB01248,ddi_serum_concentration,DB11363,serum_concentration,increase,Docetaxel,Alectinib
+DB01248,ddi_serum_concentration,DB12267,serum_concentration,increase,Docetaxel,Brigatinib
+DB01248,ddi_metabolism,DB09063,metabolism,decrease,Docetaxel,Ceritinib
+DB01248,ddi_metabolism,DB08865,metabolism,decrease,Docetaxel,Crizotinib
+DB01248,ddi_serum_concentration,DB08912,serum_concentration,decrease,Docetaxel,Dabrafenib
+DB01248,ddi_serum_concentration,DB01590,serum_concentration,increase,Docetaxel,Everolimus
+DB01248,ddi_metabolism,DB12130,metabolism,increase,Docetaxel,Lorlatinib
+DB01248,ddi_metabolism,DB09079,metabolism,decrease,Docetaxel,Nintedanib
+DB01248,ddi_metabolism,DB09074,metabolism,decrease,Docetaxel,Olaparib
+DB01248,ddi_serum_concentration,DB09330,serum_concentration,increase,Docetaxel,Osimertinib
+DB01248,ddi_serum_concentration,DB05109,serum_concentration,increase,Docetaxel,Trabectidina
+DB00997,ddi_serum_concentration,DB12001,serum_concentration,increase,Doxorubicin,Abemaciclib
+DB00997,ddi_serum_concentration,DB08916,serum_concentration,increase,Doxorubicin,Afatinib
+DB00997,ddi_serum_concentration,DB11363,serum_concentration,increase,Doxorubicin,Alectinib
+DB00997,ddi_serum_concentration,DB12267,serum_concentration,decrease,Doxorubicin,Brigatinib
+DB00997,ddi_other,DB01101,other/unknown,increase,Doxorubicin,Capecitabine
+DB00997,ddi_serum_concentration,DB11791,serum_concentration,increase,Doxorubicin,Capmatinib
+DB00997,ddi_serum_concentration,DB09063,serum_concentration,increase,Doxorubicin,Ceritinib
+DB00997,ddi_metabolism,DB08865,metabolism,decrease,Doxorubicin,Crizotinib
+DB00997,ddi_serum_concentration,DB08912,serum_concentration,decrease,Doxorubicin,Dabrafenib
+DB00997,ddi_serum_concentration,DB01248,serum_concentration,increase,Doxorubicin,Docetaxel
+DB00997,ddi_serum_concentration,DB01590,serum_concentration,increase,Doxorubicin,Everolimus
+DB00997,ddi_serum_concentration,DB12130,serum_concentration,decrease,Doxorubicin,Lorlatinib
+DB00997,ddi_metabolism,DB09079,metabolism,decrease,Doxorubicin,Nintedanib
+DB00997,ddi_serum_concentration,DB09074,serum_concentration,increase,Doxorubicin,Olaparib
+DB00997,ddi_serum_concentration,DB09330,serum_concentration,increase,Doxorubicin,Osimertinib
+DB00997,ddi_serum_concentration,DB01229,serum_concentration,increase,Doxorubicin,Paclitaxel
+DB00997,ddi_serum_concentration,DB01030,serum_concentration,increase,Doxorubicin,Topotecan
+DB00997,ddi_serum_concentration,DB05109,serum_concentration,increase,Doxorubicin,Trabectidina
+DB11714,ddi_other,DB12734,other/unknown,increase,Durvalumab (MEDI4736),Demcizumab
+DB11714,ddi_other,DB11849,other/unknown,increase,Durvalumab (MEDI4736),Emibetuzumab (LY2875358)
+DB11714,ddi_other,DB11746,other/unknown,increase,Durvalumab (MEDI4736),Onartuzumab (MetMAb)
+DB11849,ddi_other,DB12734,other/unknown,increase,Emibetuzumab (LY2875358),Demcizumab
+DB00530,ddi_serum_concentration,DB12001,serum_concentration,increase,Erlotinib,Abemaciclib
+DB00530,ddi_excretion,DB08916,excretion,decrease,Erlotinib,Afatinib
+DB00530,ddi_serum_concentration,DB11363,serum_concentration,increase,Erlotinib,Alectinib
+DB00530,ddi_serum_concentration,DB12267,serum_concentration,decrease,Erlotinib,Brigatinib
+DB00530,ddi_serum_concentration,DB01101,serum_concentration,increase,Erlotinib,Capecitabine
+DB00530,ddi_serum_concentration,DB11791,serum_concentration,increase,Erlotinib,Capmatinib
+DB00530,ddi_metabolism,DB09063,metabolism,decrease,Erlotinib,Ceritinib
+DB00530,ddi_metabolism,DB08865,metabolism,decrease,Erlotinib,Crizotinib
+DB00530,ddi_serum_concentration,DB00531,serum_concentration,decrease,Erlotinib,Cyclophosphamide
+DB00530,ddi_serum_concentration,DB08912,serum_concentration,decrease,Erlotinib,Dabrafenib
+DB00530,ddi_serum_concentration,DB01248,serum_concentration,increase,Erlotinib,Docetaxel
+DB00530,ddi_serum_concentration,DB00997,serum_concentration,increase,Erlotinib,Doxorubicin
+DB00530,ddi_serum_concentration,DB00773,serum_concentration,decrease,Erlotinib,Etoposide VP16
+DB00530,ddi_serum_concentration,DB01590,serum_concentration,increase,Erlotinib,Everolimus
+DB00530,ddi_other,DB00762,other/unknown,increase,Erlotinib,Irinotecan
+DB00530,ddi_serum_concentration,DB12130,serum_concentration,decrease,Erlotinib,Lorlatinib
+DB00530,ddi_metabolism,DB09079,metabolism,decrease,Erlotinib,Nintedanib
+DB00530,ddi_metabolism,DB09074,metabolism,decrease,Erlotinib,Olaparib
+DB00530,ddi_serum_concentration,DB09330,serum_concentration,decrease,Erlotinib,Osimertinib
+DB00530,ddi_serum_concentration,DB01229,serum_concentration,decrease,Erlotinib,Paclitaxel
+DB00530,ddi_metabolism,DB00642,metabolism,decrease,Erlotinib,Pemetrexed
+DB00530,ddi_excretion,DB01030,excretion,decrease,Erlotinib,Topotecan
+DB00530,ddi_serum_concentration,DB05109,serum_concentration,increase,Erlotinib,Trabectidina
+DB00530,ddi_metabolism,DB06235,metabolism,decrease,Erlotinib,Vadimezan (ASA404)
+DB00530,ddi_serum_concentration,DB00541,serum_concentration,increase,Erlotinib,Vincristine
+DB00773,ddi_excretion,DB12001,excretion,decrease,Etoposide VP16,Abemaciclib
+DB00773,ddi_serum_concentration,DB08916,serum_concentration,increase,Etoposide VP16,Afatinib
+DB00773,ddi_excretion,DB11363,excretion,decrease,Etoposide VP16,Alectinib
+DB00773,ddi_excretion,DB12267,excretion,decrease,Etoposide VP16,Brigatinib
+DB00773,ddi_other,DB01101,other/unknown,increase,Etoposide VP16,Capecitabine
+DB00773,ddi_serum_concentration,DB11791,serum_concentration,decrease,Etoposide VP16,Capmatinib
+DB00773,ddi_other,DB00958,other/unknown,increase,Etoposide VP16,Carboplatin
+DB00773,ddi_metabolism,DB09063,metabolism,decrease,Etoposide VP16,Ceritinib
+DB00773,ddi_metabolism,DB08865,metabolism,decrease,Etoposide VP16,Crizotinib
+DB00773,ddi_serum_concentration,DB08912,serum_concentration,decrease,Etoposide VP16,Dabrafenib
+DB00773,ddi_serum_concentration,DB01248,serum_concentration,increase,Etoposide VP16,Docetaxel
+DB00773,ddi_serum_concentration,DB00997,serum_concentration,increase,Etoposide VP16,Doxorubicin
+DB00773,ddi_serum_concentration,DB01590,serum_concentration,increase,Etoposide VP16,Everolimus
+DB00773,ddi_serum_concentration,DB12130,serum_concentration,decrease,Etoposide VP16,Lorlatinib
+DB00773,ddi_metabolism,DB09079,metabolism,decrease,Etoposide VP16,Nintedanib
+DB00773,ddi_metabolism,DB09074,metabolism,decrease,Etoposide VP16,Olaparib
+DB00773,ddi_serum_concentration,DB09330,serum_concentration,decrease,Etoposide VP16,Osimertinib
+DB00773,ddi_metabolism,DB01229,metabolism,increase,Etoposide VP16,Paclitaxel
+DB00773,ddi_other,DB00853,other/unknown,increase,Etoposide VP16,Temozolomide
+DB00773,ddi_other,DB01030,other/unknown,increase,Etoposide VP16,Topotecan
+DB00773,ddi_other,DB05109,other/unknown,increase,Etoposide VP16,Trabectidina
+DB00773,ddi_metabolism,DB06235,metabolism,decrease,Etoposide VP16,Vadimezan (ASA404)
+DB01590,ddi_serum_concentration,DB12001,serum_concentration,increase,Everolimus,Abemaciclib
+DB01590,ddi_serum_concentration,DB08916,serum_concentration,increase,Everolimus,Afatinib
+DB01590,ddi_serum_concentration,DB11791,serum_concentration,increase,Everolimus,Capmatinib
+DB01590,ddi_serum_concentration,DB09063,serum_concentration,increase,Everolimus,Ceritinib
+DB01590,ddi_metabolism,DB08865,metabolism,decrease,Everolimus,Crizotinib
+DB01590,ddi_serum_concentration,DB08912,serum_concentration,decrease,Everolimus,Dabrafenib
+DB01590,ddi_serum_concentration,DB12130,serum_concentration,decrease,Everolimus,Lorlatinib
+DB01590,ddi_metabolism,DB09079,metabolism,decrease,Everolimus,Nintedanib
+DB01590,ddi_metabolism,DB09074,metabolism,decrease,Everolimus,Olaparib
+DB01590,ddi_serum_concentration,DB09330,serum_concentration,increase,Everolimus,Osimertinib
+DB01590,ddi_metabolism,DB05109,metabolism,decrease,Everolimus,Trabectidina
+DB00317,ddi_excretion,DB12001,excretion,decrease,Gefitinib,Abemaciclib
+DB00317,ddi_excretion,DB08916,excretion,decrease,Gefitinib,Afatinib
+DB00317,ddi_excretion,DB11363,excretion,decrease,Gefitinib,Alectinib
+DB00317,ddi_excretion,DB12267,excretion,decrease,Gefitinib,Brigatinib
+DB00317,ddi_serum_concentration,DB11791,serum_concentration,increase,Gefitinib,Capmatinib
+DB00317,ddi_metabolism,DB08865,metabolism,decrease,Gefitinib,Crizotinib
+DB00317,ddi_metabolism,DB00531,metabolism,decrease,Gefitinib,Cyclophosphamide
+DB00317,ddi_serum_concentration,DB08912,serum_concentration,decrease,Gefitinib,Dabrafenib
+DB00317,ddi_metabolism,DB01248,metabolism,decrease,Gefitinib,Docetaxel
+DB00317,ddi_serum_concentration,DB00997,serum_concentration,increase,Gefitinib,Doxorubicin
+DB00317,ddi_metabolism,DB00530,metabolism,decrease,Gefitinib,Erlotinib
+DB00317,ddi_metabolism,DB00773,metabolism,decrease,Gefitinib,Etoposide VP16
+DB00317,ddi_metabolism,DB01590,metabolism,decrease,Gefitinib,Everolimus
+DB00317,ddi_excretion,DB00762,excretion,decrease,Gefitinib,Irinotecan
+DB00317,ddi_metabolism,DB12130,metabolism,decrease,Gefitinib,Lorlatinib
+DB00317,ddi_metabolism,DB09074,metabolism,decrease,Gefitinib,Olaparib
+DB00317,ddi_excretion,DB09330,excretion,decrease,Gefitinib,Osimertinib
+DB00317,ddi_metabolism,DB01229,metabolism,decrease,Gefitinib,Paclitaxel
+DB00317,ddi_excretion,DB01030,excretion,decrease,Gefitinib,Topotecan
+DB00317,ddi_metabolism,DB05109,metabolism,decrease,Gefitinib,Trabectidina
+DB00317,ddi_metabolism,DB00541,metabolism,decrease,Gefitinib,Vincristine
+DB00317,ddi_other,DB00361,other/unknown,increase,Gefitinib,Vinorelbine
+DB00441,ddi_serum_concentration,DB12001,serum_concentration,increase,Gemcitabine,Abemaciclib
+DB00441,ddi_serum_concentration,DB08916,serum_concentration,increase,Gemcitabine,Afatinib
+DB00441,ddi_serum_concentration,DB01101,serum_concentration,increase,Gemcitabine,Capecitabine
+DB00441,ddi_serum_concentration,DB11791,serum_concentration,increase,Gemcitabine,Capmatinib
+DB00441,ddi_other,DB00958,other/unknown,increase,Gemcitabine,Carboplatin
+DB00441,ddi_serum_concentration,DB09063,serum_concentration,increase,Gemcitabine,Ceritinib
+DB00441,ddi_other,DB00515,other/unknown,increase,Gemcitabine,Cisplatin
+DB00441,ddi_serum_concentration,DB08865,serum_concentration,increase,Gemcitabine,Crizotinib
+DB00441,ddi_other,DB00531,other/unknown,increase,Gemcitabine,Cyclophosphamide
+DB00441,ddi_serum_concentration,DB08912,serum_concentration,increase,Gemcitabine,Dabrafenib
+DB00441,ddi_other,DB01248,other/unknown,increase,Gemcitabine,Docetaxel
+DB00441,ddi_other,DB00997,other/unknown,increase,Gemcitabine,Doxorubicin
+DB00441,ddi_other,DB00773,other/unknown,increase,Gemcitabine,Etoposide VP16
+DB00441,ddi_serum_concentration,DB01590,serum_concentration,increase,Gemcitabine,Everolimus
+DB00441,ddi_excretion,DB06186,excretion,decrease,Gemcitabine,Ipilimumab
+DB00441,ddi_other,DB00762,other/unknown,increase,Gemcitabine,Irinotecan
+DB00441,ddi_serum_concentration,DB12130,serum_concentration,decrease,Gemcitabine,Lorlatinib
+DB00441,ddi_serum_concentration,DB09079,serum_concentration,increase,Gemcitabine,Nintedanib
+DB00441,ddi_other,DB09074,other/unknown,increase,Gemcitabine,Olaparib
+DB00441,ddi_serum_concentration,DB09330,serum_concentration,increase,Gemcitabine,Osimertinib
+DB00441,ddi_other,DB01229,other/unknown,increase,Gemcitabine,Paclitaxel
+DB00441,ddi_other,DB00642,other/unknown,increase,Gemcitabine,Pemetrexed
+DB00441,ddi_other,DB00853,other/unknown,increase,Gemcitabine,Temozolomide
+DB00441,ddi_other,DB01030,other/unknown,increase,Gemcitabine,Topotecan
+DB00441,ddi_other,DB05109,other/unknown,increase,Gemcitabine,Trabectidina
+DB00441,ddi_excretion,DB08911,excretion,decrease,Gemcitabine,Trametinib
+DB00441,ddi_other,DB00541,other/unknown,increase,Gemcitabine,Vincristine
+DB06186,ddi_other,DB11595,other/unknown,increase,Ipilimumab,Atezolizumab
+DB06186,ddi_other,DB09331,other/unknown,increase,Ipilimumab,Daratumumab
+DB06186,ddi_other,DB12734,other/unknown,increase,Ipilimumab,Demcizumab
+DB06186,ddi_other,DB11714,other/unknown,increase,Ipilimumab,Durvalumab (MEDI4736)
+DB06186,ddi_other,DB11849,other/unknown,increase,Ipilimumab,Emibetuzumab (LY2875358)
+DB06186,ddi_other,DB09559,other/unknown,increase,Ipilimumab,Necitumumab
+DB06186,ddi_other,DB09035,other/unknown,increase,Ipilimumab,Nivolumab
+DB06186,ddi_other,DB11746,other/unknown,increase,Ipilimumab,Onartuzumab (MetMAb)
+DB06186,ddi_other,DB09037,other/unknown,increase,Ipilimumab,Pembrolizumab
+DB06186,ddi_excretion,DB08911,excretion,decrease,Ipilimumab,Trametinib
+DB00762,ddi_excretion,DB12001,excretion,decrease,Irinotecan,Abemaciclib
+DB00762,ddi_excretion,DB08916,excretion,decrease,Irinotecan,Afatinib
+DB00762,ddi_excretion,DB11363,excretion,decrease,Irinotecan,Alectinib
+DB00762,ddi_excretion,DB12267,excretion,decrease,Irinotecan,Brigatinib
+DB00762,ddi_other,DB01101,other/unknown,increase,Irinotecan,Capecitabine
+DB00762,ddi_serum_concentration,DB11791,serum_concentration,increase,Irinotecan,Capmatinib
+DB00762,ddi_other,DB00958,other/unknown,increase,Irinotecan,Carboplatin
+DB00762,ddi_metabolism,DB09063,metabolism,decrease,Irinotecan,Ceritinib
+DB00762,ddi_metabolism,DB08865,metabolism,decrease,Irinotecan,Crizotinib
+DB00762,ddi_other,DB08912,other/unknown,increase,Irinotecan,Dabrafenib
+DB00762,ddi_serum_concentration,DB01248,serum_concentration,increase,Irinotecan,Docetaxel
+DB00762,ddi_serum_concentration,DB00997,serum_concentration,increase,Irinotecan,Doxorubicin
+DB00762,ddi_metabolism,DB00773,metabolism,decrease,Irinotecan,Etoposide VP16
+DB00762,ddi_other,DB01590,other/unknown,increase,Irinotecan,Everolimus
+DB00762,ddi_metabolism,DB12130,metabolism,increase,Irinotecan,Lorlatinib
+DB00762,ddi_metabolism,DB09079,metabolism,decrease,Irinotecan,Nintedanib
+DB00762,ddi_metabolism,DB09074,metabolism,decrease,Irinotecan,Olaparib
+DB00762,ddi_metabolism,DB09330,metabolism,decrease,Irinotecan,Osimertinib
+DB00762,ddi_metabolism,DB01229,metabolism,increase,Irinotecan,Paclitaxel
+DB00762,ddi_other,DB00853,other/unknown,increase,Irinotecan,Temozolomide
+DB00762,ddi_other,DB01030,other/unknown,increase,Irinotecan,Topotecan
+DB00762,ddi_other,DB05109,other/unknown,increase,Irinotecan,Trabectidina
+DB12130,ddi_metabolism,DB12267,metabolism,increase,Lorlatinib,Brigatinib
+DB09559,ddi_other,DB11595,other/unknown,increase,Necitumumab,Atezolizumab
+DB09559,ddi_other,DB12734,other/unknown,increase,Necitumumab,Demcizumab
+DB09559,ddi_other,DB11714,other/unknown,increase,Necitumumab,Durvalumab (MEDI4736)
+DB09559,ddi_other,DB11849,other/unknown,increase,Necitumumab,Emibetuzumab (LY2875358)
+DB09559,ddi_other,DB11746,other/unknown,increase,Necitumumab,Onartuzumab (MetMAb)
+DB09079,ddi_metabolism,DB12001,metabolism,decrease,Nintedanib,Abemaciclib
+DB09079,ddi_metabolism,DB11363,metabolism,decrease,Nintedanib,Alectinib
+DB09079,ddi_metabolism,DB12267,metabolism,decrease,Nintedanib,Brigatinib
+DB09079,ddi_serum_concentration,DB11791,serum_concentration,increase,Nintedanib,Capmatinib
+DB09079,ddi_metabolism,DB12130,metabolism,increase,Nintedanib,Lorlatinib
+DB09079,ddi_metabolism,DB09330,metabolism,decrease,Nintedanib,Osimertinib
+DB09035,ddi_other,DB11595,other/unknown,increase,Nivolumab,Atezolizumab
+DB09035,ddi_other,DB09331,other/unknown,increase,Nivolumab,Daratumumab
+DB09035,ddi_other,DB12734,other/unknown,increase,Nivolumab,Demcizumab
+DB09035,ddi_other,DB11714,other/unknown,increase,Nivolumab,Durvalumab (MEDI4736)
+DB09035,ddi_other,DB11849,other/unknown,increase,Nivolumab,Emibetuzumab (LY2875358)
+DB09035,ddi_other,DB09559,other/unknown,increase,Nivolumab,Necitumumab
+DB09035,ddi_other,DB11746,other/unknown,increase,Nivolumab,Onartuzumab (MetMAb)
+DB09035,ddi_other,DB09037,other/unknown,increase,Nivolumab,Pembrolizumab
+DB09074,ddi_metabolism,DB12001,metabolism,decrease,Olaparib,Abemaciclib
+DB09074,ddi_metabolism,DB11363,metabolism,decrease,Olaparib,Alectinib
+DB09074,ddi_metabolism,DB12267,metabolism,decrease,Olaparib,Brigatinib
+DB09074,ddi_metabolism,DB12130,metabolism,increase,Olaparib,Lorlatinib
+DB09074,ddi_metabolism,DB09079,metabolism,decrease,Olaparib,Nintedanib
+DB09074,ddi_metabolism,DB09330,metabolism,decrease,Olaparib,Osimertinib
+DB11746,ddi_other,DB12734,other/unknown,increase,Onartuzumab (MetMAb),Demcizumab
+DB11746,ddi_other,DB11849,other/unknown,increase,Onartuzumab (MetMAb),Emibetuzumab (LY2875358)
+DB09330,ddi_metabolism,DB12001,metabolism,decrease,Osimertinib,Abemaciclib
+DB09330,ddi_metabolism,DB11363,metabolism,decrease,Osimertinib,Alectinib
+DB09330,ddi_metabolism,DB12267,metabolism,decrease,Osimertinib,Brigatinib
+DB09330,ddi_serum_concentration,DB11791,serum_concentration,increase,Osimertinib,Capmatinib
+DB09330,ddi_serum_concentration,DB12130,serum_concentration,decrease,Osimertinib,Lorlatinib
+DB01229,ddi_metabolism,DB12001,metabolism,increase,Paclitaxel,Abemaciclib
+DB01229,ddi_metabolism,DB11363,metabolism,increase,Paclitaxel,Alectinib
+DB01229,ddi_metabolism,DB12267,metabolism,increase,Paclitaxel,Brigatinib
+DB01229,ddi_serum_concentration,DB11791,serum_concentration,decrease,Paclitaxel,Capmatinib
+DB01229,ddi_metabolism,DB09063,metabolism,increase,Paclitaxel,Ceritinib
+DB01229,ddi_metabolism,DB08865,metabolism,decrease,Paclitaxel,Crizotinib
+DB01229,ddi_serum_concentration,DB08912,serum_concentration,decrease,Paclitaxel,Dabrafenib
+DB01229,ddi_metabolism,DB01248,metabolism,increase,Paclitaxel,Docetaxel
+DB01229,ddi_metabolism,DB01590,metabolism,increase,Paclitaxel,Everolimus
+DB01229,ddi_metabolism,DB12130,metabolism,increase,Paclitaxel,Lorlatinib
+DB01229,ddi_metabolism,DB09079,metabolism,decrease,Paclitaxel,Nintedanib
+DB01229,ddi_metabolism,DB09074,metabolism,increase,Paclitaxel,Olaparib
+DB01229,ddi_metabolism,DB09330,metabolism,increase,Paclitaxel,Osimertinib
+DB01229,ddi_metabolism,DB05109,metabolism,increase,Paclitaxel,Trabectidina
+DB09037,ddi_other,DB11595,other/unknown,increase,Pembrolizumab,Atezolizumab
+DB09037,ddi_other,DB09331,other/unknown,increase,Pembrolizumab,Daratumumab
+DB09037,ddi_other,DB12734,other/unknown,increase,Pembrolizumab,Demcizumab
+DB09037,ddi_other,DB11714,other/unknown,increase,Pembrolizumab,Durvalumab (MEDI4736)
+DB09037,ddi_other,DB11849,other/unknown,increase,Pembrolizumab,Emibetuzumab (LY2875358)
+DB09037,ddi_other,DB09559,other/unknown,increase,Pembrolizumab,Necitumumab
+DB09037,ddi_other,DB11746,other/unknown,increase,Pembrolizumab,Onartuzumab (MetMAb)
+DB00642,ddi_other,DB01101,other/unknown,increase,Pemetrexed,Capecitabine
+DB00642,ddi_metabolism,DB11791,metabolism,decrease,Pemetrexed,Capmatinib
+DB00642,ddi_other,DB00958,other/unknown,increase,Pemetrexed,Carboplatin
+DB00642,ddi_excretion,DB08912,excretion,decrease,Pemetrexed,Dabrafenib
+DB00642,ddi_other,DB01248,other/unknown,increase,Pemetrexed,Docetaxel
+DB00642,ddi_other,DB00997,other/unknown,increase,Pemetrexed,Doxorubicin
+DB00642,ddi_other,DB00773,other/unknown,increase,Pemetrexed,Etoposide VP16
+DB00642,ddi_other,DB01590,other/unknown,increase,Pemetrexed,Everolimus
+DB00642,ddi_excretion,DB06186,excretion,decrease,Pemetrexed,Ipilimumab
+DB00642,ddi_other,DB00762,other/unknown,increase,Pemetrexed,Irinotecan
+DB00642,ddi_other,DB09074,other/unknown,increase,Pemetrexed,Olaparib
+DB00642,ddi_serum_concentration,DB09330,serum_concentration,decrease,Pemetrexed,Osimertinib
+DB00642,ddi_other,DB01229,other/unknown,increase,Pemetrexed,Paclitaxel
+DB00642,ddi_other,DB00853,other/unknown,increase,Pemetrexed,Temozolomide
+DB00642,ddi_other,DB01030,other/unknown,increase,Pemetrexed,Topotecan
+DB00642,ddi_other,DB05109,other/unknown,increase,Pemetrexed,Trabectidina
+DB00642,ddi_excretion,DB08911,excretion,decrease,Pemetrexed,Trametinib
+DB00642,ddi_metabolism,DB06235,metabolism,decrease,Pemetrexed,Vadimezan (ASA404)
+DB00853,ddi_other,DB01101,other/unknown,increase,Temozolomide,Capecitabine
+DB00853,ddi_other,DB00958,other/unknown,increase,Temozolomide,Carboplatin
+DB00853,ddi_other,DB01248,other/unknown,increase,Temozolomide,Docetaxel
+DB00853,ddi_other,DB00997,other/unknown,increase,Temozolomide,Doxorubicin
+DB00853,ddi_other,DB01590,other/unknown,increase,Temozolomide,Everolimus
+DB00853,ddi_excretion,DB06186,excretion,decrease,Temozolomide,Ipilimumab
+DB00853,ddi_other,DB09074,other/unknown,increase,Temozolomide,Olaparib
+DB00853,ddi_other,DB01229,other/unknown,increase,Temozolomide,Paclitaxel
+DB00853,ddi_other,DB01030,other/unknown,increase,Temozolomide,Topotecan
+DB00853,ddi_other,DB05109,other/unknown,increase,Temozolomide,Trabectidina
+DB00853,ddi_excretion,DB08911,excretion,decrease,Temozolomide,Trametinib
+DB01030,ddi_excretion,DB12001,excretion,decrease,Topotecan,Abemaciclib
+DB01030,ddi_serum_concentration,DB08916,serum_concentration,increase,Topotecan,Afatinib
+DB01030,ddi_excretion,DB11363,excretion,decrease,Topotecan,Alectinib
+DB01030,ddi_excretion,DB12267,excretion,decrease,Topotecan,Brigatinib
+DB01030,ddi_other,DB01101,other/unknown,increase,Topotecan,Capecitabine
+DB01030,ddi_serum_concentration,DB11791,serum_concentration,increase,Topotecan,Capmatinib
+DB01030,ddi_serum_concentration,DB09063,serum_concentration,increase,Topotecan,Ceritinib
+DB01030,ddi_serum_concentration,DB08865,serum_concentration,increase,Topotecan,Crizotinib
+DB01030,ddi_excretion,DB08912,excretion,decrease,Topotecan,Dabrafenib
+DB01030,ddi_other,DB01248,other/unknown,increase,Topotecan,Docetaxel
+DB01030,ddi_serum_concentration,DB01590,serum_concentration,increase,Topotecan,Everolimus
+DB01030,ddi_excretion,DB06186,excretion,decrease,Topotecan,Ipilimumab
+DB01030,ddi_serum_concentration,DB12130,serum_concentration,decrease,Topotecan,Lorlatinib
+DB01030,ddi_serum_concentration,DB09079,serum_concentration,increase,Topotecan,Nintedanib
+DB01030,ddi_other,DB09074,other/unknown,increase,Topotecan,Olaparib
+DB01030,ddi_excretion,DB09330,excretion,decrease,Topotecan,Osimertinib
+DB01030,ddi_other,DB01229,other/unknown,increase,Topotecan,Paclitaxel
+DB01030,ddi_other,DB05109,other/unknown,increase,Topotecan,Trabectidina
+DB01030,ddi_excretion,DB08911,excretion,decrease,Topotecan,Trametinib
+DB05109,ddi_metabolism,DB09063,metabolism,decrease,Trabectidina,Ceritinib
+DB05109,ddi_metabolism,DB08865,metabolism,decrease,Trabectidina,Crizotinib
+DB05109,ddi_serum_concentration,DB08912,serum_concentration,decrease,Trabectidina,Dabrafenib
+DB05109,ddi_metabolism,DB12130,metabolism,increase,Trabectidina,Lorlatinib
+DB05109,ddi_metabolism,DB09079,metabolism,decrease,Trabectidina,Nintedanib
+DB05109,ddi_metabolism,DB09074,metabolism,decrease,Trabectidina,Olaparib
+DB05109,ddi_metabolism,DB09330,metabolism,decrease,Trabectidina,Osimertinib
+DB08911,ddi_other,DB08912,other/unknown,increase,Trametinib,Dabrafenib
+DB06235,ddi_metabolism,DB11791,metabolism,decrease,Vadimezan (ASA404),Capmatinib
+DB06235,ddi_serum_concentration,DB09330,serum_concentration,decrease,Vadimezan (ASA404),Osimertinib
+DB00541,ddi_excretion,DB12001,excretion,decrease,Vincristine,Abemaciclib
+DB00541,ddi_excretion,DB08916,excretion,decrease,Vincristine,Afatinib
+DB00541,ddi_excretion,DB11363,excretion,decrease,Vincristine,Alectinib
+DB00541,ddi_excretion,DB12267,excretion,decrease,Vincristine,Brigatinib
+DB00541,ddi_other,DB01101,other/unknown,increase,Vincristine,Capecitabine
+DB00541,ddi_serum_concentration,DB11791,serum_concentration,increase,Vincristine,Capmatinib
+DB00541,ddi_other,DB00958,other/unknown,increase,Vincristine,Carboplatin
+DB00541,ddi_metabolism,DB09063,metabolism,decrease,Vincristine,Ceritinib
+DB00541,ddi_metabolism,DB08865,metabolism,decrease,Vincristine,Crizotinib
+DB00541,ddi_serum_concentration,DB08912,serum_concentration,decrease,Vincristine,Dabrafenib
+DB00541,ddi_serum_concentration,DB01248,serum_concentration,increase,Vincristine,Docetaxel
+DB00541,ddi_serum_concentration,DB00997,serum_concentration,increase,Vincristine,Doxorubicin
+DB00541,ddi_metabolism,DB00773,metabolism,decrease,Vincristine,Etoposide VP16
+DB00541,ddi_excretion,DB01590,excretion,decrease,Vincristine,Everolimus
+DB00541,ddi_metabolism,DB00762,metabolism,decrease,Vincristine,Irinotecan
+DB00541,ddi_serum_concentration,DB12130,serum_concentration,decrease,Vincristine,Lorlatinib
+DB00541,ddi_metabolism,DB09079,metabolism,decrease,Vincristine,Nintedanib
+DB00541,ddi_metabolism,DB09074,metabolism,decrease,Vincristine,Olaparib
+DB00541,ddi_metabolism,DB09330,metabolism,decrease,Vincristine,Osimertinib
+DB00541,ddi_metabolism,DB01229,metabolism,increase,Vincristine,Paclitaxel
+DB00541,ddi_other,DB00642,other/unknown,increase,Vincristine,Pemetrexed
+DB00541,ddi_other,DB00853,other/unknown,increase,Vincristine,Temozolomide
+DB00541,ddi_other,DB01030,other/unknown,increase,Vincristine,Topotecan
+DB00541,ddi_other,DB05109,other/unknown,increase,Vincristine,Trabectidina
+DB00361,ddi_other,DB01101,other/unknown,increase,Vinorelbine,Capecitabine
+DB00361,ddi_other,DB00958,other/unknown,increase,Vinorelbine,Carboplatin
+DB00361,ddi_metabolism,DB09063,metabolism,decrease,Vinorelbine,Ceritinib
+DB00361,ddi_other,DB00515,other/unknown,increase,Vinorelbine,Cisplatin
+DB00361,ddi_metabolism,DB08865,metabolism,decrease,Vinorelbine,Crizotinib
+DB00361,ddi_metabolism,DB00531,metabolism,increase,Vinorelbine,Cyclophosphamide
+DB00361,ddi_serum_concentration,DB08912,serum_concentration,decrease,Vinorelbine,Dabrafenib
+DB00361,ddi_serum_concentration,DB01248,serum_concentration,increase,Vinorelbine,Docetaxel
+DB00361,ddi_serum_concentration,DB00997,serum_concentration,increase,Vinorelbine,Doxorubicin
+DB00361,ddi_serum_concentration,DB00530,serum_concentration,increase,Vinorelbine,Erlotinib
+DB00361,ddi_other,DB00773,other/unknown,increase,Vinorelbine,Etoposide VP16
+DB00361,ddi_other,DB01590,other/unknown,increase,Vinorelbine,Everolimus
+DB00361,ddi_other,DB00441,other/unknown,increase,Vinorelbine,Gemcitabine
+DB00361,ddi_other,DB00762,other/unknown,increase,Vinorelbine,Irinotecan
+DB00361,ddi_metabolism,DB12130,metabolism,increase,Vinorelbine,Lorlatinib
+DB00361,ddi_metabolism,DB09079,metabolism,decrease,Vinorelbine,Nintedanib
+DB00361,ddi_metabolism,DB09074,metabolism,decrease,Vinorelbine,Olaparib
+DB00361,ddi_metabolism,DB09330,metabolism,decrease,Vinorelbine,Osimertinib
+DB00361,ddi_other,DB01229,other/unknown,increase,Vinorelbine,Paclitaxel
+DB00361,ddi_other,DB00642,other/unknown,increase,Vinorelbine,Pemetrexed
+DB00361,ddi_other,DB00853,other/unknown,increase,Vinorelbine,Temozolomide
+DB00361,ddi_other,DB01030,other/unknown,increase,Vinorelbine,Topotecan
+DB00361,ddi_metabolism,DB05109,metabolism,decrease,Vinorelbine,Trabectidina
+DB00361,ddi_other,DB00541,other/unknown,increase,Vinorelbine,Vincristine

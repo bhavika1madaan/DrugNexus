@@ -1,0 +1,76 @@
+PARTITION: K=5 (5 clients), fold 0/5
+ENTITY ROWS HELD BY EXACTLY ONE CLIENT: 1028/1132 = 0.9081 (90.81%)
+PRIVATE patient+treatment rows = 1028/1132; shared public drug backbone is replicated.
+MASKING JUSTIFICATION: high singleton ownership makes naive averaging of untouched random entity rows invalid.
+
+CLIENT-SIZE TABLE
+client  patients  treatments  drugs  train_ddi  inferred
+ hosp0       107         164     32        132       220
+ hosp1       108         184     26        107       202
+ hosp2        61         107     24         83       101
+ hosp3        58          95     21         87       147
+ hosp4        57          87     19         60        93
+
+LAMBDA SWEEP: [0.0, 0.1, 0.5, 1.0, 2.0]  (lambda=0 is the control)
+
+--- lambda = 0 ---
+  [lam=0] round 1: g=0.504000 entity_norm=7.933 KL=nan alpha_mu=0.1011 spread_across_clients=0.02103
+  [lam=0] round 2: g=0.507998 entity_norm=8.141 KL=nan alpha_mu=0.0878 spread_across_clients=0.00850
+  [lam=0] round 3: g=0.511996 entity_norm=8.407 KL=nan alpha_mu=0.0707 spread_across_clients=0.00065
+  [lam=0] round 4: g=0.515992 entity_norm=8.697 KL=nan alpha_mu=0.0593 spread_across_clients=0.00175
+  [lam=0] round 5: g=0.519974 entity_norm=8.946 KL=nan alpha_mu=0.0479 spread_across_clients=0.00065
+  [lam=0] MRR=0.2567 Hits@10=0.5303 (n=198)
+
+--- lambda = 0.1 ---
+  [lam=0.1] round 1: g=0.504000 entity_norm=7.933 KL=nan alpha_mu=0.1011 spread_across_clients=0.02103
+  [lam=0.1] round 2: g=0.507998 entity_norm=8.141 KL=0.00112 alpha_mu=0.0998 spread_across_clients=0.00813
+  [lam=0.1] round 3: g=0.511996 entity_norm=8.408 KL=0.00075 alpha_mu=0.0971 spread_across_clients=0.00432
+  [lam=0.1] round 4: g=0.515992 entity_norm=8.702 KL=0.00079 alpha_mu=0.0849 spread_across_clients=0.00509
+  [lam=0.1] round 5: g=0.519976 entity_norm=8.953 KL=0.00079 alpha_mu=0.0693 spread_across_clients=0.00155
+  [lam=0.1] MRR=0.2564 Hits@10=0.5303 (n=198)
+
+--- lambda = 0.5 ---
+  [lam=0.5] round 1: g=0.504000 entity_norm=7.933 KL=nan alpha_mu=0.1011 spread_across_clients=0.02103
+  [lam=0.5] round 2: g=0.507998 entity_norm=8.141 KL=0.00097 alpha_mu=0.1040 spread_across_clients=0.00133
+  [lam=0.5] round 3: g=0.511996 entity_norm=8.408 KL=0.00110 alpha_mu=0.1025 spread_across_clients=0.00287
+  [lam=0.5] round 4: g=0.515991 entity_norm=8.704 KL=0.00093 alpha_mu=0.0983 spread_across_clients=0.00187
+  [lam=0.5] round 5: g=0.519977 entity_norm=8.957 KL=0.00089 alpha_mu=0.0857 spread_across_clients=0.00437
+  [lam=0.5] MRR=0.2568 Hits@10=0.5354 (n=198)
+
+--- lambda = 1 ---
+  [lam=1] round 1: g=0.504000 entity_norm=7.933 KL=nan alpha_mu=0.1011 spread_across_clients=0.02103
+  [lam=1] round 2: g=0.507998 entity_norm=8.141 KL=0.00099 alpha_mu=0.1044 spread_across_clients=0.00093
+  [lam=1] round 3: g=0.511996 entity_norm=8.408 KL=0.00116 alpha_mu=0.1033 spread_across_clients=0.00300
+  [lam=1] round 4: g=0.515991 entity_norm=8.704 KL=0.00097 alpha_mu=0.1007 spread_across_clients=0.00201
+  [lam=1] round 5: g=0.519977 entity_norm=8.959 KL=0.00089 alpha_mu=0.0982 spread_across_clients=0.00239
+  [lam=1] MRR=0.2570 Hits@10=0.5354 (n=198)
+
+--- lambda = 2 ---
+  [lam=2] round 1: g=0.504000 entity_norm=7.933 KL=nan alpha_mu=0.1011 spread_across_clients=0.02103
+  [lam=2] round 2: g=0.507998 entity_norm=8.141 KL=0.00099 alpha_mu=0.1045 spread_across_clients=0.00077
+  [lam=2] round 3: g=0.511996 entity_norm=8.408 KL=0.00117 alpha_mu=0.1036 spread_across_clients=0.00295
+  [lam=2] round 4: g=0.515991 entity_norm=8.704 KL=0.00100 alpha_mu=0.1017 spread_across_clients=0.00220
+  [lam=2] round 5: g=0.519977 entity_norm=8.959 KL=0.00105 alpha_mu=0.1002 spread_across_clients=0.00269
+  [lam=2] MRR=0.2572 Hits@10=0.5354 (n=198)
+
+LAMBDA SWEEP RESULT
+ lam      MRR   Hits@1   Hits@3  Hits@10  n_queries  final_g  final_kl  alpha_mean  alpha_std_within  alpha_spread_across
+ 0.0 0.256704 0.151515 0.237374 0.530303        198 0.519974       NaN    0.047928          0.003218             0.000650
+ 0.1 0.256374 0.151515 0.232323 0.530303        198 0.519976  0.000789    0.069305          0.005988             0.001553
+ 0.5 0.256834 0.151515 0.232323 0.535354        198 0.519977  0.000888    0.085736          0.009716             0.004371
+ 1.0 0.256956 0.151515 0.232323 0.535354        198 0.519977  0.000891    0.098248          0.009948             0.002389
+ 2.0 0.257229 0.151515 0.232323 0.535354        198 0.519977  0.001047    0.100219          0.009983             0.002687
+
+Control (lambda=0): MRR=0.2567  Hits@10=0.5303
+Best arm (lambda=2): MRR=0.2572  Hits@10=0.5354
+Delta MRR vs control: +0.0005
+VERDICT: a nonzero KL weight leads on this fold. Treat as provisional: one fold, one seed, and no confidence interval. Run mA_06_experiment.py across seeds/folds before claiming it.
+NOTE: a single fold cannot separate a real effect from fold noise. These numbers select a model to save; they are not the result.
+
+OUTPUTS
+global model      : .\mA_05_global_fixed.pt (lambda=0)
+per-round trace   : .\mA_05_round_trace_fixed.csv
+client-size table : .\mA_05_client_sizes_fixed.csv
+lambda sweep      : .\mA_05_lambda_sweep_fixed.csv
+
+WIRE POLICY: parameter tensors are aggregated, and for lambda > 0 each client additionally sends a 10-bin histogram of its inferred-edge confidences so the server can form the consensus reference. No triples, no rules and no per-edge alphas are transmitted, but the histogram is an aggregate over alphas, so the stronger claim "no alphas are transmitted" holds only at lambda = 0.

@@ -1,0 +1,1186 @@
+seed,fold,raw_feature,feature,mean_abs_shap,mean_shap
+17,0,prior_best_was_response,Best prior response was a response,0.03948458181763221,5.495464846202216e-18
+17,0,n_prior_distinct_drugs,Number of distinct prior drugs,0.018860081742940793,1.2869126538574809e-18
+17,0,n_prior_lines,Number of prior lines,0.015519244749234537,-3.0607652307961707e-18
+17,0,decision_line,Treatment line,0.015519244749234537,-3.0607652307961707e-18
+17,0,prior_any_progression,Any prior progression,0.014123655758674383,4.7998363846576314e-18
+17,0,int_egfr_tki_match,EGFR+ patient x EGFR-TKI regimen,0.01328302734238534,1.5825547500139292e-18
+17,0,prior_last_code,Response on previous line,0.009456921108096141,2.521653173099118e-19
+17,0,cand_drug__Vinorelbine,Drug: Vinorelbine,0.007852461931552653,2.3999181923288157e-18
+17,0,gender,Gender,0.006137588459609913,-3.4781423077229213e-19
+17,0,age_group,Age group,0.005097895950733253,3.804218149071945e-19
+17,0,cand_drug__Bevacizumab,Drug: Bevacizumab,0.004854789423362399,-6.269351509670566e-18
+17,0,smoking,Smoking history,0.004835324201321928,3.130328076950629e-19
+17,0,candidate_regimen_class,Regimen class,0.004782500592743429,1.3912569230891685e-19
+17,0,cand_drug__Afatinib,Drug: Afatinib,0.004624192328777236,-1.982541115402065e-18
+17,0,pdl1_value,PD-L1 value,0.0045209341783308985,-4.278115038499193e-18
+17,0,egfr_status,EGFR status,0.0044660640109303665,1.3912569230891685e-19
+17,0,cand_drug__Carboplatin,Drug: Carboplatin,0.004152917441477526,2.9042488269486393e-18
+17,0,stage_initial,Stage at diagnosis,0.0033360529197903606,2.6738218990619957e-19
+17,0,cand_drug__Cisplatin,Drug: Cisplatin,0.003331670132003404,2.5042624615605033e-18
+17,0,int_prior_platinum,Prior platinum x platinum-doublet,0.0032742518737700686,-7.825820192376573e-19
+17,0,cand_drug__Necitumumab,Drug: Necitumumab,0.0030058845838695533,2.7999045577169516e-18
+17,0,cand_drug__Erlotinib,Drug: Erlotinib,0.002924727866972519,-7.391052403911208e-19
+17,0,cand_drug__Etoposide VP16,Drug: Etoposide VP16,0.002874324592129049,1.6695083077070022e-18
+17,0,prior_platinum_exposed,Prior platinum exposure,0.0028639836893260716,-2.1303621634802893e-19
+17,0,cand_drug__Pembrolizumab,Drug: Pembrolizumab,0.0026330471174081326,2.4173089038674303e-18
+17,0,cand_drug__Osimertinib,Drug: Osimertinib,0.0024074431305844126,-9.651844903931107e-19
+17,0,int_alk_inhibitor_match,ALK+ patient x ALK-inhibitor regimen,0.002367184594983691,-1.3564755000119393e-18
+17,0,cand_drug__Paclitaxel,Drug: Paclitaxel,0.002220261136916596,6.478040048133941e-19
+17,0,cand_drug__Ipilimumab,Drug: Ipilimumab,0.002101028931991348,-1.5651640384753146e-18
+17,0,cand_drug__Gemcitabine,Drug: Gemcitabine,0.0019863200993272077,-9.97792074528013e-19
+17,0,int_histology_regimen,Histology x regimen class,0.0019019843769024806,-1.847763100977802e-19
+17,0,cand_drug__Pemetrexed,Drug: Pemetrexed,0.0018995185467568206,-1.32169407693471e-18
+17,0,cand_drug__Nintedanib,Drug: Nintedanib,0.001542153549822523,-2.5651299519456545e-19
+17,0,int_prior_io,Prior immunotherapy x IO regimen,0.0013379535488128125,-1.2869126538574809e-18
+17,0,cand_drug__Nivolumab,Drug: Nivolumab,0.0012998833081907897,-1.3912569230891685e-18
+17,0,cand_drug__Capecitabine,Drug: Capecitabine,0.0011728330325093022,1.0260519807782618e-18
+17,0,cand_drug__Docetaxel,Drug: Docetaxel,0.00111390827564849,4.423762247635091e-19
+17,0,alk_status,ALK status,0.0010278593089945382,1.0434426923168764e-19
+17,0,prior_egfr_tki_exposed,Prior EGFR-TKI exposure,0.0009458675994287594,-5.4345973558170645e-21
+17,0,cand_drug__Daratumumab,Drug: Daratumumab,0.0009114365946604156,-9.260553894312279e-19
+17,0,cand_drug__Atezolizumab,Drug: Atezolizumab,0.000910492617787077,-4.956352788505163e-19
+17,0,cand_drug__Ceritinib,Drug: Ceritinib,0.0007973638573164354,7.130191730831989e-19
+17,0,candidate_exact_regimen,Exact regimen,0.0007812253120399315,4.130293990420969e-20
+17,0,histology,Histology,0.0006761129799671958,2.630345120215459e-19
+17,0,cand_drug__Vincristine,Drug: Vincristine,0.0006745676297745674,-1.173873028856486e-18
+17,0,cand_drug__Bavituximab,Drug: Bavituximab,0.0006726334793609498,-1.9999318269406797e-18
+17,0,cand_drug__Lurbinectedin(PM1183),Drug: Lurbinectedin(PM1183),0.0006531150194020856,-1.4956011923208562e-18
+17,0,cand_drug__Alectinib,Drug: Alectinib,0.0005820644950605587,-6.347609711594331e-19
+17,0,comorbidity_any,Any comorbidity,0.0005191387161410935,-4.945483593793529e-20
+17,0,cand_drug__Onartuzumab (MetMAb),Drug: Onartuzumab (MetMAb),0.000508219842973568,6.108487427938381e-19
+17,0,cand_drug__Cetuximab,Drug: Cetuximab,0.0004615651345491698,1.1695253509718324e-18
+17,0,cand_drug__Doxorubicin,Drug: Doxorubicin,0.00032882237301858373,-3.3803195553182144e-19
+17,0,cand_drug__Emibetuzumab (LY2875358),Drug: Emibetuzumab (LY2875358),0.00030132859182301276,-3.423796334164751e-19
+17,0,cand_drug__Abemaciclib,Drug: Abemaciclib,0.0002883651110445494,1.434733701935705e-19
+17,0,prior_io_exposed,Prior immunotherapy exposure,0.0002381318945301084,-1.68472518030329e-20
+17,0,cand_drug__Gefitinib,Drug: Gefitinib,0.00022166516832628505,-2.2281849158849965e-20
+17,0,cand_drug__Brigatinib,Drug: Brigatinib,0.00022007087418633977,-1.771678737996363e-19
+17,0,cand_drug__Durvalumab (MEDI4736),Drug: Durvalumab (MEDI4736),0.00020821483535233892,-7.391052403911208e-20
+17,0,cand_drug__Crizotinib,Drug: Crizotinib,0.00010670779676574307,1.2934341706844614e-19
+17,0,prior_alk_inhibitor_exposed,Prior ALK-inhibitor exposure,6.534325715213859e-05,3.790631655682403e-20
+17,0,cand_drug__Cyclophosphamide,Drug: Cyclophosphamide,4.2933838757909885e-05,6.358478906305966e-20
+17,0,cand_drug__Trabectidina,Drug: Trabectidina,1.2543182172074216e-05,4.823205153287645e-21
+17,0,cand_drug__Capmatinib,Drug: Capmatinib,0.0,0.0
+17,0,cand_drug__Demcizumab,Drug: Demcizumab,0.0,0.0
+17,0,cand_drug__Dabrafenib,Drug: Dabrafenib,0.0,0.0
+17,0,cand_drug__Custirsen(OGX-011),Drug: Custirsen(OGX-011),0.0,0.0
+17,0,cand_drug__Irvalec,Drug: Irvalec,0.0,0.0
+17,0,cand_drug__Ganetespib,Drug: Ganetespib,0.0,0.0
+17,0,cand_drug__Irinotecan,Drug: Irinotecan,0.0,0.0
+17,0,cand_drug__Lorlatinib,Drug: Lorlatinib,0.0,0.0
+17,0,cand_drug__Everolimus,Drug: Everolimus,0.0,0.0
+17,0,cand_drug__Prexasertib(LY2606368),Drug: Prexasertib(LY2606368),0.0,0.0
+17,0,cand_drug__PM060184,Drug: PM060184,0.0,0.0
+17,0,cand_drug__Olaparib,Drug: Olaparib,0.0,0.0
+17,0,cand_drug__Temozolomide,Drug: Temozolomide,0.0,0.0
+17,0,cand_drug__Trametinib,Drug: Trametinib,0.0,0.0
+17,0,cand_drug__Topotecan,Drug: Topotecan,0.0,0.0
+17,0,cand_drug__Veliparib(ABT-888),Drug: Veliparib(ABT-888),0.0,0.0
+17,0,cand_drug__Vadimezan (ASA404),Drug: Vadimezan (ASA404),0.0,0.0
+17,1,prior_best_was_response,Best prior response was a response,0.0370084988779864,3.4607515961843067e-18
+17,1,n_prior_distinct_drugs,Number of distinct prior drugs,0.01803652100806968,4.347677884653652e-18
+17,1,n_prior_lines,Number of prior lines,0.015895582833481144,1.0434426923168764e-19
+17,1,decision_line,Treatment line,0.01589558283348114,-7.651913076990427e-19
+17,1,prior_any_progression,Any prior progression,0.012527896144204683,-2.86946740387141e-18
+17,1,int_egfr_tki_match,EGFR+ patient x EGFR-TKI regimen,0.011010233962652273,-1.3912569230891685e-18
+17,1,prior_last_code,Response on previous line,0.008750466932068105,-1.1999590961644078e-18
+17,1,cand_drug__Vinorelbine,Drug: Vinorelbine,0.0070946742052995036,5.130259903891309e-19
+17,1,gender,Gender,0.0067249975773749525,5.391120576970528e-19
+17,1,age_group,Age group,0.006175759893409989,2.782513846178337e-19
+17,1,egfr_status,EGFR status,0.005165904712430739,-1.9999318269406797e-19
+17,1,cand_drug__Bevacizumab,Drug: Bevacizumab,0.004904617842017017,-2.260792500019899e-19
+17,1,int_prior_platinum,Prior platinum x platinum-doublet,0.004538773429033605,-1.0434426923168764e-18
+17,1,pdl1_value,PD-L1 value,0.004531634446689698,-5.425902000047757e-18
+17,1,cand_drug__Carboplatin,Drug: Carboplatin,0.0044337954568482215,6.782377500059697e-19
+17,1,smoking,Smoking history,0.00391124123514815,3.304235192336775e-19
+17,1,candidate_regimen_class,Regimen class,0.0038606646126392178,8.695355769307303e-21
+17,1,int_alk_inhibitor_match,ALK+ patient x ALK-inhibitor regimen,0.003219955002321914,2.8868581154100247e-18
+17,1,stage_initial,Stage at diagnosis,0.003204245396738711,1.1303962500099494e-19
+17,1,cand_drug__Etoposide VP16,Drug: Etoposide VP16,0.0028077087476229565,-3.5650958654159943e-19
+17,1,cand_drug__Trabectidina,Drug: Trabectidina,0.0026660292117678757,1.32169407693471e-18
+17,1,cand_drug__Nintedanib,Drug: Nintedanib,0.0025295464238504982,2.9998977404110196e-19
+17,1,cand_drug__Erlotinib,Drug: Erlotinib,0.0025241553538528174,5.217213461584382e-20
+17,1,cand_drug__Cisplatin,Drug: Cisplatin,0.0022722332559401907,-5.530246269279445e-18
+17,1,cand_drug__Pemetrexed,Drug: Pemetrexed,0.002190629380568171,6.782377500059697e-19
+17,1,int_prior_io,Prior immunotherapy x IO regimen,0.002121731843295993,-3.0955466538734e-18
+17,1,cand_drug__Necitumumab,Drug: Necitumumab,0.001985477723706194,-8.173634423148865e-19
+17,1,cand_drug__Pembrolizumab,Drug: Pembrolizumab,0.001872179202297802,-1.8781968461703775e-18
+17,1,cand_drug__Afatinib,Drug: Afatinib,0.0018569047770783359,-1.234740519241637e-18
+17,1,prior_platinum_exposed,Prior platinum exposure,0.001837156924611594,0.0
+17,1,alk_status,ALK status,0.0018119600715975372,2.260792500019899e-19
+17,1,cand_drug__Atezolizumab,Drug: Atezolizumab,0.0017732115929902491,2.956420961564483e-19
+17,1,int_histology_regimen,Histology x regimen class,0.0015669672335225874,-6.086749038515112e-20
+17,1,cand_drug__Capecitabine,Drug: Capecitabine,0.0015449955613341284,6.347609711594331e-19
+17,1,cand_drug__Gemcitabine,Drug: Gemcitabine,0.0010963374565232209,-2.9998977404110196e-19
+17,1,cand_drug__Nivolumab,Drug: Nivolumab,0.0010304121413955624,-3.7390029808021404e-19
+17,1,comorbidity_any,Any comorbidity,0.0008799735264061065,3.043374519257556e-20
+17,1,cand_drug__Ceritinib,Drug: Ceritinib,0.0007408505243988083,-3.9998636538813595e-19
+17,1,candidate_exact_regimen,Exact regimen,0.0007159851138424554,3.1520664663738974e-20
+17,1,cand_drug__Vincristine,Drug: Vincristine,0.0006419301263931885,1.0521380480861837e-18
+17,1,cand_drug__Paclitaxel,Drug: Paclitaxel,0.0006285289813088887,-2.0651469952104845e-19
+17,1,cand_drug__Docetaxel,Drug: Docetaxel,0.000584938326417891,1.6955943750149241e-19
+17,1,cand_drug__Brigatinib,Drug: Brigatinib,0.0005778289745836681,4.434631442346725e-19
+17,1,cand_drug__Abemaciclib,Drug: Abemaciclib,0.00048042013324500114,3.8433472500338284e-18
+17,1,histology,Histology,0.0004763130334882275,1.2010460156355714e-19
+17,1,cand_drug__Gefitinib,Drug: Gefitinib,0.00047573134406861265,2.1521005529035576e-19
+17,1,cand_drug__Lurbinectedin(PM1183),Drug: Lurbinectedin(PM1183),0.0004684465173638541,-1.8260247115545337e-18
+17,1,prior_io_exposed,Prior immunotherapy exposure,0.00041090807301146865,-2.8259906250248736e-20
+17,1,cand_drug__Durvalumab (MEDI4736),Drug: Durvalumab (MEDI4736),0.00038563404206876236,5.978057091398771e-20
+17,1,cand_drug__Daratumumab,Drug: Daratumumab,0.00037513720903471564,-1.3369109495309979e-19
+17,1,cand_drug__Ipilimumab,Drug: Ipilimumab,0.00036471495509009266,2.9020749880063127e-19
+17,1,cand_drug__Alectinib,Drug: Alectinib,0.00034882147050369826,-2.3912228365595084e-20
+17,1,prior_egfr_tki_exposed,Prior EGFR-TKI exposure,0.0003426244154680541,-4.347677884653652e-21
+17,1,cand_drug__Bavituximab,Drug: Bavituximab,0.0002818846078484355,-7.130191730831989e-19
+17,1,cand_drug__Emibetuzumab (LY2875358),Drug: Emibetuzumab (LY2875358),0.00027491561880258874,-6.347609711594331e-19
+17,1,cand_drug__Cyclophosphamide,Drug: Cyclophosphamide,0.00025936180733811563,-1.3043033653960955e-20
+17,1,cand_drug__Doxorubicin,Drug: Doxorubicin,0.00020284912126741848,-3.478142307722921e-20
+17,1,cand_drug__Onartuzumab (MetMAb),Drug: Onartuzumab (MetMAb),6.455001124992734e-05,-2.1738389423268258e-20
+17,1,cand_drug__Crizotinib,Drug: Crizotinib,6.230176367530124e-05,9.265988491668096e-20
+17,1,prior_alk_inhibitor_exposed,Prior ALK-inhibitor exposure,2.603423454503634e-05,-2.3504633563908804e-20
+17,1,cand_drug__Osimertinib,Drug: Osimertinib,2.4489208005461385e-05,-1.4673412860706074e-20
+17,1,cand_drug__Cetuximab,Drug: Cetuximab,1.9968875715482794e-05,5.760673197166088e-20
+17,1,cand_drug__Capmatinib,Drug: Capmatinib,0.0,0.0
+17,1,cand_drug__Demcizumab,Drug: Demcizumab,0.0,0.0
+17,1,cand_drug__Dabrafenib,Drug: Dabrafenib,0.0,0.0
+17,1,cand_drug__Custirsen(OGX-011),Drug: Custirsen(OGX-011),0.0,0.0
+17,1,cand_drug__Irvalec,Drug: Irvalec,0.0,0.0
+17,1,cand_drug__Ganetespib,Drug: Ganetespib,0.0,0.0
+17,1,cand_drug__Irinotecan,Drug: Irinotecan,0.0,0.0
+17,1,cand_drug__Lorlatinib,Drug: Lorlatinib,0.0,0.0
+17,1,cand_drug__Everolimus,Drug: Everolimus,0.0,0.0
+17,1,cand_drug__Prexasertib(LY2606368),Drug: Prexasertib(LY2606368),0.0,0.0
+17,1,cand_drug__PM060184,Drug: PM060184,0.0,0.0
+17,1,cand_drug__Olaparib,Drug: Olaparib,0.0,0.0
+17,1,cand_drug__Temozolomide,Drug: Temozolomide,0.0,0.0
+17,1,cand_drug__Trametinib,Drug: Trametinib,0.0,0.0
+17,1,cand_drug__Topotecan,Drug: Topotecan,0.0,0.0
+17,1,cand_drug__Veliparib(ABT-888),Drug: Veliparib(ABT-888),0.0,0.0
+17,1,cand_drug__Vadimezan (ASA404),Drug: Vadimezan (ASA404),0.0,0.0
+17,2,prior_best_was_response,Best prior response was a response,0.038879931963689704,-1.0782241153941056e-18
+17,2,n_prior_distinct_drugs,Number of distinct prior drugs,0.01751727023069944,-1.0782241153941056e-18
+17,2,n_prior_lines,Number of prior lines,0.01375553769068294,-2.069494673095138e-18
+17,2,decision_line,Treatment line,0.01375553769068294,-2.069494673095138e-18
+17,2,prior_any_progression,Any prior progression,0.012763538928676828,1.634726884629773e-18
+17,2,int_egfr_tki_match,EGFR+ patient x EGFR-TKI regimen,0.01271646524176952,6.60847038467355e-19
+17,2,prior_last_code,Response on previous line,0.009457950242694168,-1.1999590961644078e-18
+17,2,cand_drug__Vinorelbine,Drug: Vinorelbine,0.008492101149285095,2.7129510000238786e-18
+17,2,gender,Gender,0.0062566036386643336,-2.608606730792191e-19
+17,2,age_group,Age group,0.005007307323810869,-6.086749038515112e-20
+17,2,cand_drug__Pemetrexed,Drug: Pemetrexed,0.004925006949925473,-2.608606730792191e-20
+17,2,prior_platinum_exposed,Prior platinum exposure,0.0047896391026751375,4.347677884653652e-19
+17,2,cand_drug__Bevacizumab,Drug: Bevacizumab,0.004712062346577819,-3.4259701731070775e-18
+17,2,smoking,Smoking history,0.004697481971231017,6.956284615445843e-20
+17,2,int_alk_inhibitor_match,ALK+ patient x ALK-inhibitor regimen,0.004393610548119433,1.2173498077030225e-18
+17,2,egfr_status,EGFR status,0.004309796080003608,2.8259906250248736e-19
+17,2,candidate_regimen_class,Regimen class,0.004286739950847196,1.173873028856486e-19
+17,2,stage_initial,Stage at diagnosis,0.003960416766723971,4.7172305048492125e-19
+17,2,cand_drug__Carboplatin,Drug: Carboplatin,0.003453079212858925,-1.5999454615525438e-18
+17,2,cand_drug__Cisplatin,Drug: Cisplatin,0.0033548950889938623,2.1564482307882112e-18
+17,2,pdl1_value,PD-L1 value,0.003044291546870612,-9.599672769315263e-18
+17,2,cand_drug__Etoposide VP16,Drug: Etoposide VP16,0.003033403933661039,-2.173838942326826e-18
+17,2,cand_drug__Afatinib,Drug: Afatinib,0.0026420368449106527,-2.434699615406045e-19
+17,2,int_prior_io,Prior immunotherapy x IO regimen,0.0026288369731061203,3.660744778878375e-18
+17,2,cand_drug__Atezolizumab,Drug: Atezolizumab,0.0025127884435296394,-4.347677884653652e-19
+17,2,cand_drug__Nintedanib,Drug: Nintedanib,0.0024497982719150005,1.434733701935705e-18
+17,2,int_prior_platinum,Prior platinum x platinum-doublet,0.0024130454701944393,1.0086612692396472e-18
+17,2,cand_drug__Nivolumab,Drug: Nivolumab,0.00233876201649928,6.434563269287404e-19
+17,2,cand_drug__Osimertinib,Drug: Osimertinib,0.0021909796280028247,-3.043374519257556e-19
+17,2,cand_drug__Erlotinib,Drug: Erlotinib,0.0020197661893411006,5.565027692356674e-19
+17,2,cand_drug__Daratumumab,Drug: Daratumumab,0.001734686857372585,-1.0521380480861837e-18
+17,2,int_histology_regimen,Histology x regimen class,0.0016887166427383535,-1.521687259628778e-19
+17,2,cand_drug__Capecitabine,Drug: Capecitabine,0.001679580449091848,-2.382527480790201e-18
+17,2,cand_drug__Necitumumab,Drug: Necitumumab,0.0016651281673288065,-1.4434290577050123e-18
+17,2,cand_drug__Pembrolizumab,Drug: Pembrolizumab,0.0013082044402345418,-8.173634423148865e-19
+17,2,cand_drug__Paclitaxel,Drug: Paclitaxel,0.0012545043212926503,9.782275240470716e-20
+17,2,cand_drug__Brigatinib,Drug: Brigatinib,0.0011160530602435798,1.2521312307802517e-18
+17,2,cand_drug__Ceritinib,Drug: Ceritinib,0.000976579405373056,-2.4520903269446595e-18
+17,2,alk_status,ALK status,0.0009295902620904051,1.6303792067451194e-19
+17,2,cand_drug__Gefitinib,Drug: Gefitinib,0.000874631922865173,6.86933105775277e-19
+17,2,cand_drug__Gemcitabine,Drug: Gemcitabine,0.0008188635550550599,-2.2390541105966306e-19
+17,2,cand_drug__Trabectidina,Drug: Trabectidina,0.0007616174206735407,1.858632295689436e-19
+17,2,cand_drug__Alectinib,Drug: Alectinib,0.0007202743785232375,6.999761394292379e-19
+17,2,cand_drug__Lurbinectedin(PM1183),Drug: Lurbinectedin(PM1183),0.0006799550368563628,-1.7390711538614606e-18
+17,2,cand_drug__Ipilimumab,Drug: Ipilimumab,0.0006478915145978492,-2.5542607572340206e-19
+17,2,candidate_exact_regimen,Exact regimen,0.0006394964429146965,3.478142307722921e-20
+17,2,prior_io_exposed,Prior immunotherapy exposure,0.0005894000113982485,-8.043204086609256e-20
+17,2,histology,Histology,0.000583718812458175,8.912739663539986e-20
+17,2,comorbidity_any,Any comorbidity,0.0005184860082132492,-6.141095012073283e-20
+17,2,cand_drug__Emibetuzumab (LY2875358),Drug: Emibetuzumab (LY2875358),0.0004970694500715153,-2.6520835096387275e-19
+17,2,cand_drug__Vincristine,Drug: Vincristine,0.0004635481433792302,4.956352788505163e-19
+17,2,cand_drug__Docetaxel,Drug: Docetaxel,0.0003951209641612649,1.9129782692476067e-19
+17,2,cand_drug__Durvalumab (MEDI4736),Drug: Durvalumab (MEDI4736),0.00033921850499489087,-9.673583293354375e-20
+17,2,cand_drug__Onartuzumab (MetMAb),Drug: Onartuzumab (MetMAb),0.00031941652532302785,4.304201105807115e-19
+17,2,cand_drug__Bavituximab,Drug: Bavituximab,0.00031033826405369114,-6.956284615445843e-20
+17,2,cand_drug__Cetuximab,Drug: Cetuximab,0.00026217641566215653,-4.7172305048492125e-19
+17,2,cand_drug__Doxorubicin,Drug: Doxorubicin,0.00020796234669934828,1.6303792067451194e-19
+17,2,prior_egfr_tki_exposed,Prior EGFR-TKI exposure,0.00017924672692638862,-3.2607584134902387e-21
+17,2,cand_drug__Cyclophosphamide,Drug: Cyclophosphamide,0.0001293410042720347,-3.260758413490239e-20
+17,2,cand_drug__Abemaciclib,Drug: Abemaciclib,7.802406618746971e-05,2.402092031271143e-19
+17,2,cand_drug__Crizotinib,Drug: Crizotinib,4.601302563139019e-05,5.679154236828833e-20
+17,2,prior_alk_inhibitor_exposed,Prior ALK-inhibitor exposure,2.7554064283342217e-05,1.5692399864921775e-20
+17,2,cand_drug__Capmatinib,Drug: Capmatinib,0.0,0.0
+17,2,cand_drug__Demcizumab,Drug: Demcizumab,0.0,0.0
+17,2,cand_drug__Dabrafenib,Drug: Dabrafenib,0.0,0.0
+17,2,cand_drug__Custirsen(OGX-011),Drug: Custirsen(OGX-011),0.0,0.0
+17,2,cand_drug__Irvalec,Drug: Irvalec,0.0,0.0
+17,2,cand_drug__Ganetespib,Drug: Ganetespib,0.0,0.0
+17,2,cand_drug__Irinotecan,Drug: Irinotecan,0.0,0.0
+17,2,cand_drug__Lorlatinib,Drug: Lorlatinib,0.0,0.0
+17,2,cand_drug__Everolimus,Drug: Everolimus,0.0,0.0
+17,2,cand_drug__Prexasertib(LY2606368),Drug: Prexasertib(LY2606368),0.0,0.0
+17,2,cand_drug__PM060184,Drug: PM060184,0.0,0.0
+17,2,cand_drug__Olaparib,Drug: Olaparib,0.0,0.0
+17,2,cand_drug__Temozolomide,Drug: Temozolomide,0.0,0.0
+17,2,cand_drug__Trametinib,Drug: Trametinib,0.0,0.0
+17,2,cand_drug__Topotecan,Drug: Topotecan,0.0,0.0
+17,2,cand_drug__Veliparib(ABT-888),Drug: Veliparib(ABT-888),0.0,0.0
+17,2,cand_drug__Vadimezan (ASA404),Drug: Vadimezan (ASA404),0.0,0.0
+17,3,prior_best_was_response,Best prior response was a response,0.042735799860277035,1.2730000846265892e-17
+17,3,n_prior_distinct_drugs,Number of distinct prior drugs,0.017655267326898864,5.495464846202216e-18
+17,3,prior_any_progression,Any prior progression,0.015698329450020594,2.3999181923288157e-18
+17,3,decision_line,Treatment line,0.014323143545319234,-1.947759692324836e-18
+17,3,n_prior_lines,Number of prior lines,0.01432314354531923,1.0434426923168764e-19
+17,3,int_egfr_tki_match,EGFR+ patient x EGFR-TKI regimen,0.01284655591017974,-1.1130055384713348e-18
+17,3,prior_last_code,Response on previous line,0.010096667283012397,-3.217281634643702e-19
+17,3,cand_drug__Vinorelbine,Drug: Vinorelbine,0.007405077726010397,-1.2521312307802517e-18
+17,3,age_group,Age group,0.007025349199794358,5.130259903891309e-19
+17,3,gender,Gender,0.006547458582449463,9.043170000079595e-19
+17,3,smoking,Smoking history,0.005328549165817908,1.9564550480941432e-19
+17,3,cand_drug__Cisplatin,Drug: Cisplatin,0.004859837135606001,1.0295301230859847e-17
+17,3,candidate_regimen_class,Regimen class,0.004752257327700833,2.86946740387141e-19
+17,3,cand_drug__Bevacizumab,Drug: Bevacizumab,0.0044682638010320195,-1.434733701935705e-17
+17,3,stage_initial,Stage at diagnosis,0.004297207684470292,4.86939923081209e-19
+17,3,cand_drug__Atezolizumab,Drug: Atezolizumab,0.003954150418984602,-1.0956148269327202e-18
+17,3,prior_platinum_exposed,Prior platinum exposure,0.0032968267425806403,-2.86946740387141e-19
+17,3,cand_drug__Etoposide VP16,Drug: Etoposide VP16,0.00322245858007028,7.130191730831989e-19
+17,3,int_prior_platinum,Prior platinum x platinum-doublet,0.0031544684070604766,-2.64338815386942e-18
+17,3,cand_drug__Carboplatin,Drug: Carboplatin,0.0031206136411813055,1.3173463990500565e-18
+17,3,cand_drug__Pemetrexed,Drug: Pemetrexed,0.0029744975926835216,-9.73879846162418e-19
+17,3,cand_drug__Erlotinib,Drug: Erlotinib,0.0026721539719901854,1.0434426923168764e-19
+17,3,cand_drug__Necitumumab,Drug: Necitumumab,0.002669617527356494,-3.756393692340755e-18
+17,3,egfr_status,EGFR status,0.002669073721820415,2.347746057712972e-19
+17,3,int_alk_inhibitor_match,ALK+ patient x ALK-inhibitor regimen,0.002550649662821988,6.956284615445843e-19
+17,3,pdl1_value,PD-L1 value,0.0024649522087468174,9.390984230851888e-19
+17,3,int_histology_regimen,Histology x regimen class,0.002026905122238541,4.565061778886334e-19
+17,3,cand_drug__Osimertinib,Drug: Osimertinib,0.0018138531600646083,1.3651708557812466e-18
+17,3,cand_drug__Daratumumab,Drug: Daratumumab,0.0017679706369280559,1.7390711538614606e-20
+17,3,int_prior_io,Prior immunotherapy x IO regimen,0.00173006054420152,-2.747732423101108e-18
+17,3,cand_drug__Ipilimumab,Drug: Ipilimumab,0.0016817196407517923,-1.2173498077030225e-18
+17,3,cand_drug__Capecitabine,Drug: Capecitabine,0.0015790273172922367,1.3390847884733247e-18
+17,3,cand_drug__Afatinib,Drug: Afatinib,0.0012531884030267356,1.0912671490480667e-18
+17,3,cand_drug__Ceritinib,Drug: Ceritinib,0.0011236855371456714,-1.3912569230891685e-18
+17,3,alk_status,ALK status,0.0010440935702887252,-5.488943329375235e-20
+17,3,cand_drug__Nivolumab,Drug: Nivolumab,0.0010220484914427554,-4.2607243269605786e-19
+17,3,histology,Histology,0.0008060245921157984,8.804047716423645e-20
+17,3,cand_drug__Nintedanib,Drug: Nintedanib,0.0007047080919091314,2.173838942326826e-21
+17,3,candidate_exact_regimen,Exact regimen,0.0006746203013375626,9.564891346238034e-20
+17,3,cand_drug__Abemaciclib,Drug: Abemaciclib,0.000655305267397926,-1.6086408173218511e-18
+17,3,cand_drug__Vincristine,Drug: Vincristine,0.0006398866964462583,5.73893480774282e-19
+17,3,cand_drug__Trabectidina,Drug: Trabectidina,0.0006120549218162053,-3.8150873437835795e-19
+17,3,cand_drug__Lurbinectedin(PM1183),Drug: Lurbinectedin(PM1183),0.0004765092022995143,0.0
+17,3,comorbidity_any,Any comorbidity,0.0004595065328185372,3.3151043870484094e-20
+17,3,prior_io_exposed,Prior immunotherapy exposure,0.0004533628771046315,-2.3912228365595084e-20
+17,3,cand_drug__Cetuximab,Drug: Cetuximab,0.0004449987785766268,7.304098846218135e-19
+17,3,cand_drug__Gefitinib,Drug: Gefitinib,0.00044404084770458755,1.7390711538614606e-19
+17,3,cand_drug__Docetaxel,Drug: Docetaxel,0.0004166865003038744,-6.793246694771331e-20
+17,3,cand_drug__Brigatinib,Drug: Brigatinib,0.0003979525913611757,2.7933830408899714e-19
+17,3,cand_drug__Doxorubicin,Drug: Doxorubicin,0.0003921315967404566,4.934614399081895e-19
+17,3,prior_egfr_tki_exposed,Prior EGFR-TKI exposure,0.00035159604483237113,-2.4999147836758497e-20
+17,3,cand_drug__Emibetuzumab (LY2875358),Drug: Emibetuzumab (LY2875358),0.00028740476261479765,-4.73896889427248e-19
+17,3,cand_drug__Bavituximab,Drug: Bavituximab,0.00028247645233552216,-7.7388666346835e-19
+17,3,cand_drug__Crizotinib,Drug: Crizotinib,0.00027003926426202965,-7.478005961604281e-19
+17,3,cand_drug__Alectinib,Drug: Alectinib,0.00019553230832960712,-5.304167019277455e-19
+17,3,cand_drug__Cyclophosphamide,Drug: Cyclophosphamide,0.00013201477630405442,-1.510818064917144e-19
+17,3,cand_drug__Durvalumab (MEDI4736),Drug: Durvalumab (MEDI4736),9.791359391098508e-05,-8.369279927958279e-20
+17,3,prior_alk_inhibitor_exposed,Prior ALK-inhibitor exposure,7.095118778801167e-05,-3.8313911358510305e-20
+17,3,cand_drug__Onartuzumab (MetMAb),Drug: Onartuzumab (MetMAb),6.625437244458386e-05,2.282530889443167e-19
+17,3,cand_drug__Paclitaxel,Drug: Paclitaxel,4.837327382117652e-05,-1.7424677772088465e-20
+17,3,cand_drug__Pembrolizumab,Drug: Pembrolizumab,4.020990641133607e-05,2.0923199819895698e-20
+17,3,cand_drug__Gemcitabine,Drug: Gemcitabine,1.855700870645347e-05,-7.880166165934744e-21
+17,3,cand_drug__Capmatinib,Drug: Capmatinib,0.0,0.0
+17,3,cand_drug__Demcizumab,Drug: Demcizumab,0.0,0.0
+17,3,cand_drug__Dabrafenib,Drug: Dabrafenib,0.0,0.0
+17,3,cand_drug__Custirsen(OGX-011),Drug: Custirsen(OGX-011),0.0,0.0
+17,3,cand_drug__Irvalec,Drug: Irvalec,0.0,0.0
+17,3,cand_drug__Ganetespib,Drug: Ganetespib,0.0,0.0
+17,3,cand_drug__Irinotecan,Drug: Irinotecan,0.0,0.0
+17,3,cand_drug__Lorlatinib,Drug: Lorlatinib,0.0,0.0
+17,3,cand_drug__Everolimus,Drug: Everolimus,0.0,0.0
+17,3,cand_drug__Prexasertib(LY2606368),Drug: Prexasertib(LY2606368),0.0,0.0
+17,3,cand_drug__PM060184,Drug: PM060184,0.0,0.0
+17,3,cand_drug__Olaparib,Drug: Olaparib,0.0,0.0
+17,3,cand_drug__Temozolomide,Drug: Temozolomide,0.0,0.0
+17,3,cand_drug__Trametinib,Drug: Trametinib,0.0,0.0
+17,3,cand_drug__Topotecan,Drug: Topotecan,0.0,0.0
+17,3,cand_drug__Veliparib(ABT-888),Drug: Veliparib(ABT-888),0.0,0.0
+17,3,cand_drug__Vadimezan (ASA404),Drug: Vadimezan (ASA404),0.0,0.0
+17,4,prior_best_was_response,Best prior response was a response,0.03895159105212889,-4.1737707692675056e-19
+17,4,n_prior_distinct_drugs,Number of distinct prior drugs,0.01711600002546953,1.373866211550554e-17
+17,4,n_prior_lines,Number of prior lines,0.01582306278930269,1.7112460153996773e-17
+17,4,decision_line,Treatment line,0.01582306278930269,1.7112460153996773e-17
+17,4,prior_any_progression,Any prior progression,0.01305618430635696,5.73893480774282e-19
+17,4,int_egfr_tki_match,EGFR+ patient x EGFR-TKI regimen,0.01226210698215535,-7.338880269295365e-18
+17,4,prior_last_code,Response on previous line,0.009428436575941565,-3.043374519257556e-19
+17,4,age_group,Age group,0.0070308416625440165,6.60847038467355e-19
+17,4,cand_drug__Vinorelbine,Drug: Vinorelbine,0.006621927074405562,-2.295573923097128e-18
+17,4,gender,Gender,0.0063311868058561795,4.0868172115744325e-19
+17,4,cand_drug__Carboplatin,Drug: Carboplatin,0.004722037032767928,-1.2782172980881736e-18
+17,4,egfr_status,EGFR status,0.004715595560717836,-5.217213461584382e-19
+17,4,pdl1_value,PD-L1 value,0.004611073607558043,-1.0921366846249973e-17
+17,4,candidate_regimen_class,Regimen class,0.004516004886625903,-2.956420961564483e-19
+17,4,cand_drug__Bevacizumab,Drug: Bevacizumab,0.004369434877232959,4.86939923081209e-19
+17,4,smoking,Smoking history,0.004114241918723238,-7.086714951985452e-19
+17,4,int_prior_platinum,Prior platinum x platinum-doublet,0.004061482291137253,-2.64338815386942e-18
+17,4,int_alk_inhibitor_match,ALK+ patient x ALK-inhibitor regimen,0.003834042050263824,1.3043033653960955e-18
+17,4,stage_initial,Stage at diagnosis,0.0038059534712487934,3.282496802913507e-19
+17,4,cand_drug__Etoposide VP16,Drug: Etoposide VP16,0.003703587503240662,4.043340432727896e-19
+17,4,cand_drug__Afatinib,Drug: Afatinib,0.0029600425509414673,-1.0173566250089545e-18
+17,4,cand_drug__Cisplatin,Drug: Cisplatin,0.0023821414801111686,-3.9998636538813595e-18
+17,4,cand_drug__Erlotinib,Drug: Erlotinib,0.0022246018268736586,-4.825922451965553e-19
+17,4,prior_platinum_exposed,Prior platinum exposure,0.002162190306793739,-8.695355769307303e-21
+17,4,int_prior_io,Prior immunotherapy x IO regimen,0.0018759523038497621,4.3128964615764224e-18
+17,4,cand_drug__Nivolumab,Drug: Nivolumab,0.001835673092111633,-5.912841923128966e-19
+17,4,int_histology_regimen,Histology x regimen class,0.001832696168266174,2.1303621634802893e-19
+17,4,alk_status,ALK status,0.0018135192931318766,4.565061778886334e-20
+17,4,cand_drug__Atezolizumab,Drug: Atezolizumab,0.0017425984102037392,-8.260587980841938e-19
+17,4,cand_drug__Necitumumab,Drug: Necitumumab,0.0014294698368100855,4.956352788505163e-19
+17,4,cand_drug__Ipilimumab,Drug: Ipilimumab,0.001336092047230559,-6.782377500059697e-19
+17,4,cand_drug__Trabectidina,Drug: Trabectidina,0.0013250865371114207,-4.956352788505163e-19
+17,4,cand_drug__Nintedanib,Drug: Nintedanib,0.0011874170423611119,-1.3912569230891685e-19
+17,4,cand_drug__Durvalumab (MEDI4736),Drug: Durvalumab (MEDI4736),0.0011429222934299685,2.282530889443167e-20
+17,4,cand_drug__Osimertinib,Drug: Osimertinib,0.0010178626544291888,4.478108221193261e-19
+17,4,histology,Histology,0.0009956142814760084,-1.244522794482108e-19
+17,4,cand_drug__Capecitabine,Drug: Capecitabine,0.0009748368408364063,3.86943331734175e-19
+17,4,cand_drug__Daratumumab,Drug: Daratumumab,0.0009370929951309797,1.099962504817374e-18
+17,4,cand_drug__Alectinib,Drug: Alectinib,0.0009229601296045788,1.4173429903970904e-18
+17,4,cand_drug__Pembrolizumab,Drug: Pembrolizumab,0.0009137392204603186,1.4173429903970904e-18
+17,4,cand_drug__Gefitinib,Drug: Gefitinib,0.0009122415335792578,8.956216442386522e-19
+17,4,cand_drug__Docetaxel,Drug: Docetaxel,0.0008517190890887351,-4.782445673119017e-19
+17,4,candidate_exact_regimen,Exact regimen,0.0007900833824644901,-6.5215168269804774e-21
+17,4,cand_drug__Ceritinib,Drug: Ceritinib,0.0007262104299357484,2.9129441827179466e-19
+17,4,cand_drug__Cetuximab,Drug: Cetuximab,0.0006419342417446605,-1.1695253509718324e-18
+17,4,prior_io_exposed,Prior immunotherapy exposure,0.0006266361940265156,9.782275240470716e-21
+17,4,cand_drug__Brigatinib,Drug: Brigatinib,0.0005802624439302418,4.86939923081209e-19
+17,4,cand_drug__Onartuzumab (MetMAb),Drug: Onartuzumab (MetMAb),0.0005016851217058405,6.043272259668576e-19
+17,4,cand_drug__Emibetuzumab (LY2875358),Drug: Emibetuzumab (LY2875358),0.0004952902957330149,-6.586731995250283e-19
+17,4,cand_drug__Pemetrexed,Drug: Pemetrexed,0.0004618431463380303,1.9021090745359726e-20
+17,4,cand_drug__Lurbinectedin(PM1183),Drug: Lurbinectedin(PM1183),0.0004426598616115759,7.912773750069646e-19
+17,4,cand_drug__Gemcitabine,Drug: Gemcitabine,0.00043860149584979097,0.0
+17,4,comorbidity_any,Any comorbidity,0.00033749432667453424,1.68472518030329e-20
+17,4,cand_drug__Paclitaxel,Drug: Paclitaxel,0.0003316948545898084,-2.8259906250248736e-20
+17,4,cand_drug__Bavituximab,Drug: Bavituximab,0.0003006904741195259,-9.390984230851888e-19
+17,4,cand_drug__Crizotinib,Drug: Crizotinib,0.0002824039721860788,-4.108555600997701e-19
+17,4,cand_drug__Abemaciclib,Drug: Abemaciclib,0.0002767558901485089,3.478142307722921e-20
+17,4,cand_drug__Vincristine,Drug: Vincristine,0.0002654274560502319,-2.9129441827179466e-19
+17,4,cand_drug__Cyclophosphamide,Drug: Cyclophosphamide,0.00025686555119146774,5.217213461584382e-19
+17,4,cand_drug__Doxorubicin,Drug: Doxorubicin,0.00018128574993939774,1.1412654447215836e-19
+17,4,prior_egfr_tki_exposed,Prior EGFR-TKI exposure,0.0001046390936244727,-4.891137620235358e-21
+17,4,prior_alk_inhibitor_exposed,Prior ALK-inhibitor exposure,5.417805819378463e-05,2.4591553035072217e-20
+17,4,cand_drug__Capmatinib,Drug: Capmatinib,0.0,0.0
+17,4,cand_drug__Demcizumab,Drug: Demcizumab,0.0,0.0
+17,4,cand_drug__Dabrafenib,Drug: Dabrafenib,0.0,0.0
+17,4,cand_drug__Custirsen(OGX-011),Drug: Custirsen(OGX-011),0.0,0.0
+17,4,cand_drug__Irvalec,Drug: Irvalec,0.0,0.0
+17,4,cand_drug__Ganetespib,Drug: Ganetespib,0.0,0.0
+17,4,cand_drug__Irinotecan,Drug: Irinotecan,0.0,0.0
+17,4,cand_drug__Lorlatinib,Drug: Lorlatinib,0.0,0.0
+17,4,cand_drug__Everolimus,Drug: Everolimus,0.0,0.0
+17,4,cand_drug__Prexasertib(LY2606368),Drug: Prexasertib(LY2606368),0.0,0.0
+17,4,cand_drug__PM060184,Drug: PM060184,0.0,0.0
+17,4,cand_drug__Olaparib,Drug: Olaparib,0.0,0.0
+17,4,cand_drug__Temozolomide,Drug: Temozolomide,0.0,0.0
+17,4,cand_drug__Trametinib,Drug: Trametinib,0.0,0.0
+17,4,cand_drug__Topotecan,Drug: Topotecan,0.0,0.0
+17,4,cand_drug__Veliparib(ABT-888),Drug: Veliparib(ABT-888),0.0,0.0
+17,4,cand_drug__Vadimezan (ASA404),Drug: Vadimezan (ASA404),0.0,0.0
+29,0,prior_best_was_response,Best prior response was a response,0.03938060435615175,6.956284615445843e-19
+29,0,n_prior_distinct_drugs,Number of distinct prior drugs,0.0184377468496879,3.478142307722921e-20
+29,0,n_prior_lines,Number of prior lines,0.015048902846492893,1.3564755000119393e-18
+29,0,decision_line,Treatment line,0.015048902846492887,5.217213461584382e-20
+29,0,prior_any_progression,Any prior progression,0.012462867455497,9.217077115465741e-19
+29,0,int_egfr_tki_match,EGFR+ patient x EGFR-TKI regimen,0.012238758388827585,-1.7390711538614606e-18
+29,0,prior_last_code,Response on previous line,0.009235006481606715,-8.956216442386522e-19
+29,0,cand_drug__Vinorelbine,Drug: Vinorelbine,0.008109162297226946,1.2434358750109444e-18
+29,0,gender,Gender,0.005730007390731592,-4.347677884653652e-19
+29,0,age_group,Age group,0.005076286753009255,5.651981250049747e-20
+29,0,egfr_status,EGFR status,0.004980652064704442,8.695355769307303e-20
+29,0,cand_drug__Carboplatin,Drug: Carboplatin,0.004292676307556466,-1.2173498077030225e-18
+29,0,candidate_regimen_class,Regimen class,0.004264553382103969,-8.695355769307303e-20
+29,0,prior_platinum_exposed,Prior platinum exposure,0.004073457464432455,1.0434426923168764e-19
+29,0,smoking,Smoking history,0.004070564418225105,3.478142307722921e-20
+29,0,cand_drug__Etoposide VP16,Drug: Etoposide VP16,0.0038078922036420436,-1.8434154230931483e-18
+29,0,pdl1_value,PD-L1 value,0.0037122816818598737,-1.370388069242831e-17
+29,0,int_alk_inhibitor_match,ALK+ patient x ALK-inhibitor regimen,0.0036213867742879396,-1.747766509630768e-18
+29,0,cand_drug__Bevacizumab,Drug: Bevacizumab,0.0032084831528816273,-5.391120576970528e-19
+29,0,int_prior_platinum,Prior platinum x platinum-doublet,0.003128203997366833,1.77385257693869e-18
+29,0,stage_initial,Stage at diagnosis,0.0030330713238472455,1.7390711538614606e-20
+29,0,cand_drug__Atezolizumab,Drug: Atezolizumab,0.0025766847501542205,-1.3564755000119393e-18
+29,0,cand_drug__Ipilimumab,Drug: Ipilimumab,0.0024799111001880298,-1.9216736250169142e-18
+29,0,cand_drug__Necitumumab,Drug: Necitumumab,0.0023850577900350113,-1.1390916057792567e-18
+29,0,cand_drug__Cisplatin,Drug: Cisplatin,0.002322921304977085,6.347609711594332e-18
+29,0,int_prior_io,Prior immunotherapy x IO regimen,0.0022669230304675214,5.182432038507153e-18
+29,0,cand_drug__Erlotinib,Drug: Erlotinib,0.002081568004426567,6.260656153901258e-19
+29,0,cand_drug__Afatinib,Drug: Afatinib,0.0020491730735040883,3.443360884645692e-18
+29,0,cand_drug__Pembrolizumab,Drug: Pembrolizumab,0.002031763480450405,2.0868853846337528e-19
+29,0,cand_drug__Osimertinib,Drug: Osimertinib,0.0017805501199191739,-3.6737878125323356e-19
+29,0,cand_drug__Capecitabine,Drug: Capecitabine,0.0017216988880266709,-2.0868853846337528e-18
+29,0,int_histology_regimen,Histology x regimen class,0.0016269649690973402,9.999659134703399e-20
+29,0,alk_status,ALK status,0.0015570578226612234,-2.021670216363948e-19
+29,0,cand_drug__Pemetrexed,Drug: Pemetrexed,0.0014645655600080444,-2.4781763942525814e-19
+29,0,cand_drug__Nivolumab,Drug: Nivolumab,0.0014190780539164454,1.6521175961683876e-19
+29,0,cand_drug__Trabectidina,Drug: Trabectidina,0.0012901906746732527,5.956318701975503e-19
+29,0,cand_drug__Daratumumab,Drug: Daratumumab,0.0012020854912631722,-3.3911887500298483e-19
+29,0,cand_drug__Docetaxel,Drug: Docetaxel,0.001164538818209673,4.293331911095481e-19
+29,0,cand_drug__Ceritinib,Drug: Ceritinib,0.0011386486776729056,1.1086578605866813e-18
+29,0,cand_drug__Nintedanib,Drug: Nintedanib,0.0009646486501001168,3.130328076950629e-19
+29,0,cand_drug__Gefitinib,Drug: Gefitinib,0.0009420794589183202,-3.608572644262531e-19
+29,0,cand_drug__Vincristine,Drug: Vincristine,0.0008467397105996031,9.521414567391498e-19
+29,0,cand_drug__Alectinib,Drug: Alectinib,0.0007475875443489594,-9.564891346238034e-20
+29,0,candidate_exact_regimen,Exact regimen,0.0006614773741668463,5.978057091398771e-20
+29,0,cand_drug__Durvalumab (MEDI4736),Drug: Durvalumab (MEDI4736),0.0006468276348251894,7.478005961604281e-19
+29,0,cand_drug__Paclitaxel,Drug: Paclitaxel,0.0006120707695100477,-3.478142307722921e-20
+29,0,histology,Histology,0.0005615553682331716,3.9129100961882865e-20
+29,0,cand_drug__Brigatinib,Drug: Brigatinib,0.0005562235375063992,7.695389855836963e-19
+29,0,prior_io_exposed,Prior immunotherapy exposure,0.0005182398577236526,-6.73890072121316e-20
+29,0,cand_drug__Onartuzumab (MetMAb),Drug: Onartuzumab (MetMAb),0.0003242286364470821,9.999659134703399e-20
+29,0,comorbidity_any,Any comorbidity,0.00031510651470768126,2.3097038762222524e-20
+29,0,cand_drug__Bavituximab,Drug: Bavituximab,0.0002842230792399039,-5.956318701975503e-19
+29,0,cand_drug__Lurbinectedin(PM1183),Drug: Lurbinectedin(PM1183),0.0002663047694041227,-8.173634423148865e-19
+29,0,cand_drug__Cetuximab,Drug: Cetuximab,0.0002527753629178181,-4.999829567351699e-19
+29,0,cand_drug__Doxorubicin,Drug: Doxorubicin,0.00018588990279911867,5.651981250049747e-20
+29,0,prior_egfr_tki_exposed,Prior EGFR-TKI exposure,0.00018562855287021935,5.978057091398771e-21
+29,0,cand_drug__Emibetuzumab (LY2875358),Drug: Emibetuzumab (LY2875358),0.00011200417415220375,1.8368939062661678e-19
+29,0,cand_drug__Abemaciclib,Drug: Abemaciclib,9.921379577915782e-05,-2.0868853846337528e-19
+29,0,cand_drug__Crizotinib,Drug: Crizotinib,9.804409382266762e-05,1.3260417548193637e-19
+29,0,cand_drug__Cyclophosphamide,Drug: Cyclophosphamide,7.468752174154695e-05,-1.0380080949610593e-19
+29,0,cand_drug__Gemcitabine,Drug: Gemcitabine,3.401391322623469e-05,-6.793246694771331e-22
+29,0,prior_alk_inhibitor_exposed,Prior ALK-inhibitor exposure,1.201882660395206e-05,-3.2607584134902387e-21
+29,0,cand_drug__Capmatinib,Drug: Capmatinib,0.0,0.0
+29,0,cand_drug__Demcizumab,Drug: Demcizumab,0.0,0.0
+29,0,cand_drug__Dabrafenib,Drug: Dabrafenib,0.0,0.0
+29,0,cand_drug__Custirsen(OGX-011),Drug: Custirsen(OGX-011),0.0,0.0
+29,0,cand_drug__Irvalec,Drug: Irvalec,0.0,0.0
+29,0,cand_drug__Ganetespib,Drug: Ganetespib,0.0,0.0
+29,0,cand_drug__Irinotecan,Drug: Irinotecan,0.0,0.0
+29,0,cand_drug__Lorlatinib,Drug: Lorlatinib,0.0,0.0
+29,0,cand_drug__Everolimus,Drug: Everolimus,0.0,0.0
+29,0,cand_drug__Prexasertib(LY2606368),Drug: Prexasertib(LY2606368),0.0,0.0
+29,0,cand_drug__PM060184,Drug: PM060184,0.0,0.0
+29,0,cand_drug__Olaparib,Drug: Olaparib,0.0,0.0
+29,0,cand_drug__Temozolomide,Drug: Temozolomide,0.0,0.0
+29,0,cand_drug__Trametinib,Drug: Trametinib,0.0,0.0
+29,0,cand_drug__Topotecan,Drug: Topotecan,0.0,0.0
+29,0,cand_drug__Veliparib(ABT-888),Drug: Veliparib(ABT-888),0.0,0.0
+29,0,cand_drug__Vadimezan (ASA404),Drug: Vadimezan (ASA404),0.0,0.0
+29,1,prior_best_was_response,Best prior response was a response,0.04080993754423014,6.1910933077468e-18
+29,1,n_prior_distinct_drugs,Number of distinct prior drugs,0.01832392577628995,1.3564755000119393e-18
+29,1,n_prior_lines,Number of prior lines,0.016775547506569267,-5.843279076974508e-18
+29,1,decision_line,Treatment line,0.016775547506569267,-4.8346178077348606e-18
+29,1,int_egfr_tki_match,EGFR+ patient x EGFR-TKI regimen,0.013497564865195719,-1.0434426923168764e-18
+29,1,prior_any_progression,Any prior progression,0.011540217669309547,1.9129782692476067e-18
+29,1,prior_last_code,Response on previous line,0.009135296504922239,-5.565027692356674e-19
+29,1,gender,Gender,0.007236538488977715,-5.217213461584382e-20
+29,1,age_group,Age group,0.00690846883781978,-2.260792500019899e-19
+29,1,cand_drug__Vinorelbine,Drug: Vinorelbine,0.006319676630782589,1.895587557708992e-18
+29,1,smoking,Smoking history,0.005148430853126724,-2.3912228365595084e-19
+29,1,cand_drug__Carboplatin,Drug: Carboplatin,0.005082163235745411,2.956420961564483e-19
+29,1,pdl1_value,PD-L1 value,0.004850063420583108,1.2173498077030225e-17
+29,1,candidate_regimen_class,Regimen class,0.004843766263367161,1.6955943750149241e-19
+29,1,cand_drug__Bevacizumab,Drug: Bevacizumab,0.004246648523625815,-3.9172577740729404e-18
+29,1,cand_drug__Etoposide VP16,Drug: Etoposide VP16,0.004220625108654342,-1.982541115402065e-18
+29,1,egfr_status,EGFR status,0.0042041826938152005,8.695355769307303e-20
+29,1,cand_drug__Cisplatin,Drug: Cisplatin,0.004101810866219936,-4.6607106923487145e-18
+29,1,int_prior_platinum,Prior platinum x platinum-doublet,0.004057975357252993,-2.782513846178337e-19
+29,1,stage_initial,Stage at diagnosis,0.003940247609972274,-3.1520664663738974e-19
+29,1,prior_platinum_exposed,Prior platinum exposure,0.0036403666589361356,-3.478142307722921e-20
+29,1,cand_drug__Necitumumab,Drug: Necitumumab,0.0031477430455174008,-5.912841923128966e-19
+29,1,cand_drug__Erlotinib,Drug: Erlotinib,0.003008490487974384,-5.217213461584382e-20
+29,1,cand_drug__Capecitabine,Drug: Capecitabine,0.002861238841906894,-4.695492115425944e-18
+29,1,cand_drug__Pembrolizumab,Drug: Pembrolizumab,0.0028373935903607808,-3.912910096188287e-18
+29,1,cand_drug__Atezolizumab,Drug: Atezolizumab,0.0026306337554576173,-3.304235192336775e-19
+29,1,cand_drug__Pemetrexed,Drug: Pemetrexed,0.0024826874013518627,-5.391120576970528e-19
+29,1,cand_drug__Nintedanib,Drug: Nintedanib,0.002441560701917757,3.434665528876385e-19
+29,1,int_alk_inhibitor_match,ALK+ patient x ALK-inhibitor regimen,0.0024205628691190456,1.3129987211654028e-18
+29,1,cand_drug__Afatinib,Drug: Afatinib,0.0023722770663064177,-2.1042760961723674e-18
+29,1,int_histology_regimen,Histology x regimen class,0.002078140874937504,4.36941627407692e-19
+29,1,cand_drug__Osimertinib,Drug: Osimertinib,0.0020144938156270416,-1.4782104807822416e-18
+29,1,cand_drug__Nivolumab,Drug: Nivolumab,0.0019853898328976867,1.7042897307842314e-18
+29,1,int_prior_io,Prior immunotherapy x IO regimen,0.0017432208732389206,-3.1129373654120146e-18
+29,1,cand_drug__Paclitaxel,Drug: Paclitaxel,0.0008993982988433982,-4.1411631851326034e-19
+29,1,cand_drug__Gefitinib,Drug: Gefitinib,0.0008863300147577734,-3.217281634643702e-19
+29,1,cand_drug__Abemaciclib,Drug: Abemaciclib,0.0008568566982847189,5.130259903891309e-18
+29,1,histology,Histology,0.0008289291139950835,-3.9129100961882865e-20
+29,1,candidate_exact_regimen,Exact regimen,0.0008063527950873509,-5.434597355817065e-20
+29,1,alk_status,ALK status,0.0007761407132122875,-9.999659134703399e-20
+29,1,cand_drug__Brigatinib,Drug: Brigatinib,0.0007740998529291989,8.956216442386522e-19
+29,1,cand_drug__Vincristine,Drug: Vincristine,0.0006459249689637831,-5.304167019277455e-19
+29,1,cand_drug__Durvalumab (MEDI4736),Drug: Durvalumab (MEDI4736),0.0005934697116865161,2.173838942326826e-19
+29,1,cand_drug__Ipilimumab,Drug: Ipilimumab,0.0005351503446951208,3.043374519257556e-19
+29,1,prior_egfr_tki_exposed,Prior EGFR-TKI exposure,0.0005180074807759303,4.9998295673516994e-20
+29,1,cand_drug__Emibetuzumab (LY2875358),Drug: Emibetuzumab (LY2875358),0.00047966747938724163,1.2260451634723298e-18
+29,1,cand_drug__Crizotinib,Drug: Crizotinib,0.00046522255392327953,9.347507452005352e-19
+29,1,cand_drug__Gemcitabine,Drug: Gemcitabine,0.0004334714318460125,-5.978057091398771e-20
+29,1,cand_drug__Ceritinib,Drug: Ceritinib,0.00042345574797499324,1.2695219423188663e-18
+29,1,cand_drug__Alectinib,Drug: Alectinib,0.0003797943423628031,-6.978023004869111e-19
+29,1,prior_io_exposed,Prior immunotherapy exposure,0.0003441373429962076,9.673583293354375e-20
+29,1,cand_drug__Bavituximab,Drug: Bavituximab,0.00030776636550617606,-4.608538557732871e-19
+29,1,cand_drug__Lurbinectedin(PM1183),Drug: Lurbinectedin(PM1183),0.00026996271823403784,-7.651913076990427e-19
+29,1,cand_drug__Cetuximab,Drug: Cetuximab,0.00023606349470506953,4.0216020433046278e-19
+29,1,comorbidity_any,Any comorbidity,0.00016288463959173534,-2.173838942326826e-21
+29,1,cand_drug__Trabectidina,Drug: Trabectidina,0.0001372503797285412,7.173668509678525e-20
+29,1,cand_drug__Onartuzumab (MetMAb),Drug: Onartuzumab (MetMAb),0.00013569945075359575,3.9129100961882865e-20
+29,1,cand_drug__Cyclophosphamide,Drug: Cyclophosphamide,7.48804732655593e-05,-1.4401682992915222e-19
+29,1,prior_alk_inhibitor_exposed,Prior ALK-inhibitor exposure,6.467478599404487e-05,1.3858223257333515e-20
+29,1,cand_drug__Daratumumab,Drug: Daratumumab,5.679436403991475e-05,-2.486328290286307e-20
+29,1,cand_drug__Doxorubicin,Drug: Doxorubicin,2.4622499888248423e-05,-6.453584360032764e-20
+29,1,cand_drug__Docetaxel,Drug: Docetaxel,2.2412107751367167e-05,1.2635438852274675e-20
+29,1,cand_drug__Capmatinib,Drug: Capmatinib,0.0,0.0
+29,1,cand_drug__Demcizumab,Drug: Demcizumab,0.0,0.0
+29,1,cand_drug__Dabrafenib,Drug: Dabrafenib,0.0,0.0
+29,1,cand_drug__Custirsen(OGX-011),Drug: Custirsen(OGX-011),0.0,0.0
+29,1,cand_drug__Irvalec,Drug: Irvalec,0.0,0.0
+29,1,cand_drug__Ganetespib,Drug: Ganetespib,0.0,0.0
+29,1,cand_drug__Irinotecan,Drug: Irinotecan,0.0,0.0
+29,1,cand_drug__Lorlatinib,Drug: Lorlatinib,0.0,0.0
+29,1,cand_drug__Everolimus,Drug: Everolimus,0.0,0.0
+29,1,cand_drug__Prexasertib(LY2606368),Drug: Prexasertib(LY2606368),0.0,0.0
+29,1,cand_drug__PM060184,Drug: PM060184,0.0,0.0
+29,1,cand_drug__Olaparib,Drug: Olaparib,0.0,0.0
+29,1,cand_drug__Temozolomide,Drug: Temozolomide,0.0,0.0
+29,1,cand_drug__Trametinib,Drug: Trametinib,0.0,0.0
+29,1,cand_drug__Topotecan,Drug: Topotecan,0.0,0.0
+29,1,cand_drug__Veliparib(ABT-888),Drug: Veliparib(ABT-888),0.0,0.0
+29,1,cand_drug__Vadimezan (ASA404),Drug: Vadimezan (ASA404),0.0,0.0
+29,2,prior_best_was_response,Best prior response was a response,0.040169560123603475,-1.5303826153980854e-18
+29,2,n_prior_distinct_drugs,Number of distinct prior drugs,0.018167958187759188,2.782513846178337e-19
+29,2,n_prior_lines,Number of prior lines,0.016101266238751192,7.408443115449823e-18
+29,2,decision_line,Treatment line,0.016101266238751192,7.408443115449823e-18
+29,2,prior_any_progression,Any prior progression,0.014574548917900212,4.86939923081209e-19
+29,2,int_egfr_tki_match,EGFR+ patient x EGFR-TKI regimen,0.010417214291848814,-2.956420961564483e-19
+29,2,prior_last_code,Response on previous line,0.010000212849299053,-7.999727307762719e-19
+29,2,cand_drug__Vinorelbine,Drug: Vinorelbine,0.006557953816356468,9.390984230851888e-19
+29,2,gender,Gender,0.006543241088202491,9.825752019317253e-19
+29,2,age_group,Age group,0.005001411904942509,6.956284615445843e-20
+29,2,int_prior_platinum,Prior platinum x platinum-doublet,0.0049554947002342815,1.0782241153941056e-18
+29,2,candidate_regimen_class,Regimen class,0.004860927554788333,-3.304235192336775e-19
+29,2,cand_drug__Bevacizumab,Drug: Bevacizumab,0.004534347638418628,-7.408443115449823e-18
+29,2,smoking,Smoking history,0.004203399312137919,3.6520494231090674e-19
+29,2,cand_drug__Cisplatin,Drug: Cisplatin,0.003933860553235301,-3.6868308461862966e-18
+29,2,egfr_status,EGFR status,0.0038402217803038038,-2.2173157211733623e-19
+29,2,stage_initial,Stage at diagnosis,0.0037944892580931023,5.521550913510138e-19
+29,2,int_alk_inhibitor_match,ALK+ patient x ALK-inhibitor regimen,0.0034394176350299012,4.295505750037808e-18
+29,2,pdl1_value,PD-L1 value,0.0033178676972756825,-7.373661692372593e-18
+29,2,cand_drug__Afatinib,Drug: Afatinib,0.0031768155485724513,2.1912296538654404e-18
+29,2,cand_drug__Carboplatin,Drug: Carboplatin,0.0031220002555737885,-6.956284615445843e-20
+29,2,cand_drug__Pemetrexed,Drug: Pemetrexed,0.0030193549000017534,2.608606730792191e-19
+29,2,cand_drug__Erlotinib,Drug: Erlotinib,0.002810563670885928,-2.286878567327821e-18
+29,2,cand_drug__Atezolizumab,Drug: Atezolizumab,0.0025838531073735698,-9.173600336619206e-19
+29,2,cand_drug__Etoposide VP16,Drug: Etoposide VP16,0.002307926752583312,-4.847660841388822e-19
+29,2,cand_drug__Nintedanib,Drug: Nintedanib,0.002067876521541755,5.73893480774282e-19
+29,2,cand_drug__Nivolumab,Drug: Nivolumab,0.0020196542940836035,1.1130055384713348e-18
+29,2,cand_drug__Daratumumab,Drug: Daratumumab,0.002004030773746285,8.347541538535011e-19
+29,2,int_histology_regimen,Histology x regimen class,0.0019640495372666945,4.347677884653652e-21
+29,2,cand_drug__Osimertinib,Drug: Osimertinib,0.00192468537391856,3.782479759648677e-19
+29,2,cand_drug__Necitumumab,Drug: Necitumumab,0.001765539301878314,-9.173600336619206e-19
+29,2,prior_platinum_exposed,Prior platinum exposure,0.001729700129786622,7.391052403911208e-20
+29,2,int_prior_io,Prior immunotherapy x IO regimen,0.0017263378273978728,-1.3564755000119393e-18
+29,2,cand_drug__Gemcitabine,Drug: Gemcitabine,0.0014347773962423889,1.434733701935705e-19
+29,2,cand_drug__Capecitabine,Drug: Capecitabine,0.0013581541266703947,9.130123557772668e-20
+29,2,cand_drug__Ipilimumab,Drug: Ipilimumab,0.0013439113018115186,-9.73879846162418e-19
+29,2,cand_drug__Trabectidina,Drug: Trabectidina,0.001274559367732015,-3.695526201955604e-19
+29,2,alk_status,ALK status,0.0012445415547397644,-1.3043033653960955e-19
+29,2,cand_drug__Ceritinib,Drug: Ceritinib,0.0011264495298995954,-1.895587557708992e-18
+29,2,candidate_exact_regimen,Exact regimen,0.0008750063835069639,1.7390711538614606e-20
+29,2,cand_drug__Durvalumab (MEDI4736),Drug: Durvalumab (MEDI4736),0.000789214815752548,3.217281634643702e-19
+29,2,cand_drug__Paclitaxel,Drug: Paclitaxel,0.0007260076548820028,-3.771610564937043e-19
+29,2,histology,Histology,0.0007195736699743831,-3.1520664663738974e-20
+29,2,cand_drug__Lurbinectedin(PM1183),Drug: Lurbinectedin(PM1183),0.000683287894559953,-1.6955943750149241e-18
+29,2,cand_drug__Bavituximab,Drug: Bavituximab,0.0006732494290883012,-1.4956011923208562e-18
+29,2,cand_drug__Crizotinib,Drug: Crizotinib,0.000661913717875387,-1.2695219423188663e-18
+29,2,cand_drug__Docetaxel,Drug: Docetaxel,0.0005853827073366843,-1.6412484014567535e-19
+29,2,prior_io_exposed,Prior immunotherapy exposure,0.0005512200101022108,-5.1085215144680407e-20
+29,2,cand_drug__Alectinib,Drug: Alectinib,0.0005452967855436356,8.956216442386522e-19
+29,2,comorbidity_any,Any comorbidity,0.0005342307952123426,-3.36945036060658e-20
+29,2,cand_drug__Vincristine,Drug: Vincristine,0.00046767442628973686,1.086919471163413e-19
+29,2,cand_drug__Gefitinib,Drug: Gefitinib,0.0003906690642633408,-8.043204086609256e-20
+29,2,cand_drug__Cyclophosphamide,Drug: Cyclophosphamide,0.0003370023225688002,-5.304167019277455e-19
+29,2,cand_drug__Onartuzumab (MetMAb),Drug: Onartuzumab (MetMAb),0.00032570733063575305,-8.391018317381548e-19
+29,2,cand_drug__Abemaciclib,Drug: Abemaciclib,0.0002862554605987416,-4.521585000039798e-19
+29,2,cand_drug__Pembrolizumab,Drug: Pembrolizumab,0.0002469351977120873,2.847729014448142e-19
+29,2,cand_drug__Cetuximab,Drug: Cetuximab,0.0002449210988976282,7.760605024106769e-19
+29,2,prior_egfr_tki_exposed,Prior EGFR-TKI exposure,0.00013968660842874318,-1.1684384315006689e-20
+29,2,cand_drug__Emibetuzumab (LY2875358),Drug: Emibetuzumab (LY2875358),0.00011148213419944484,-1.0706156790959617e-19
+29,2,prior_alk_inhibitor_exposed,Prior ALK-inhibitor exposure,1.1957982119807226e-05,-4.823205153287645e-21
+29,2,cand_drug__Doxorubicin,Drug: Doxorubicin,1.0121931019820761e-05,1.399408819122894e-20
+29,2,cand_drug__Brigatinib,Drug: Brigatinib,6.008611617873985e-06,4.823205153287645e-21
+29,2,cand_drug__Capmatinib,Drug: Capmatinib,0.0,0.0
+29,2,cand_drug__Demcizumab,Drug: Demcizumab,0.0,0.0
+29,2,cand_drug__Dabrafenib,Drug: Dabrafenib,0.0,0.0
+29,2,cand_drug__Custirsen(OGX-011),Drug: Custirsen(OGX-011),0.0,0.0
+29,2,cand_drug__Irvalec,Drug: Irvalec,0.0,0.0
+29,2,cand_drug__Ganetespib,Drug: Ganetespib,0.0,0.0
+29,2,cand_drug__Irinotecan,Drug: Irinotecan,0.0,0.0
+29,2,cand_drug__Lorlatinib,Drug: Lorlatinib,0.0,0.0
+29,2,cand_drug__Everolimus,Drug: Everolimus,0.0,0.0
+29,2,cand_drug__Prexasertib(LY2606368),Drug: Prexasertib(LY2606368),0.0,0.0
+29,2,cand_drug__PM060184,Drug: PM060184,0.0,0.0
+29,2,cand_drug__Olaparib,Drug: Olaparib,0.0,0.0
+29,2,cand_drug__Temozolomide,Drug: Temozolomide,0.0,0.0
+29,2,cand_drug__Trametinib,Drug: Trametinib,0.0,0.0
+29,2,cand_drug__Topotecan,Drug: Topotecan,0.0,0.0
+29,2,cand_drug__Veliparib(ABT-888),Drug: Veliparib(ABT-888),0.0,0.0
+29,2,cand_drug__Vadimezan (ASA404),Drug: Vadimezan (ASA404),0.0,0.0
+29,3,prior_best_was_response,Best prior response was a response,0.03931148674614291,3.4607515961843067e-18
+29,3,n_prior_distinct_drugs,Number of distinct prior drugs,0.0188719003928578,9.530109923160804e-18
+29,3,n_prior_lines,Number of prior lines,0.01626626763830374,-2.3303553461743573e-18
+29,3,decision_line,Treatment line,0.016266267638303734,1.373866211550554e-18
+29,3,prior_any_progression,Any prior progression,0.014063070614704699,-2.434699615406045e-19
+29,3,int_egfr_tki_match,EGFR+ patient x EGFR-TKI regimen,0.012896893888849499,-6.017186192360654e-18
+29,3,prior_last_code,Response on previous line,0.009337661798336451,-1.4173429903970904e-18
+29,3,cand_drug__Vinorelbine,Drug: Vinorelbine,0.00887996158059946,2.634692798100113e-18
+29,3,age_group,Age group,0.006988196522058756,1.7390711538614606e-19
+29,3,gender,Gender,0.00570731922048501,2.956420961564483e-19
+29,3,egfr_status,EGFR status,0.005105885033487773,1.1303962500099494e-19
+29,3,cand_drug__Bevacizumab,Drug: Bevacizumab,0.004907843494886376,-3.2172816346437022e-18
+29,3,cand_drug__Carboplatin,Drug: Carboplatin,0.004495975551140701,-5.217213461584382e-19
+29,3,stage_initial,Stage at diagnosis,0.004412556691715682,-3.478142307722921e-20
+29,3,pdl1_value,PD-L1 value,0.004090240947028244,1.2103935230875766e-17
+29,3,smoking,Smoking history,0.0039018649949502104,1.3912569230891685e-19
+29,3,cand_drug__Cisplatin,Drug: Cisplatin,0.0034580275673343403,-4.41724073080811e-18
+29,3,candidate_regimen_class,Regimen class,0.003454571695855581,8.477971875074621e-20
+29,3,cand_drug__Etoposide VP16,Drug: Etoposide VP16,0.002983033720168749,6.521516826980477e-19
+29,3,int_alk_inhibitor_match,ALK+ patient x ALK-inhibitor regimen,0.002904977468011377,-2.5912160192535764e-18
+29,3,cand_drug__Afatinib,Drug: Afatinib,0.0027124735764054685,-3.930300807726901e-18
+29,3,cand_drug__Gefitinib,Drug: Gefitinib,0.002381973730033501,1.4434290577050123e-18
+29,3,prior_platinum_exposed,Prior platinum exposure,0.0021596195960035727,-1.5651640384753146e-19
+29,3,cand_drug__Necitumumab,Drug: Necitumumab,0.002129609129312812,-7.7388666346835e-19
+29,3,int_prior_io,Prior immunotherapy x IO regimen,0.0020586495953158817,-1.1564823173178713e-18
+29,3,cand_drug__Erlotinib,Drug: Erlotinib,0.0018919965970007344,-8.695355769307303e-21
+29,3,int_prior_platinum,Prior platinum x platinum-doublet,0.0017942419637755897,5.217213461584382e-19
+29,3,alk_status,ALK status,0.0016795677745321143,-9.130123557772668e-20
+29,3,cand_drug__Nintedanib,Drug: Nintedanib,0.0016189430706714774,-4.652015336579407e-19
+29,3,cand_drug__Atezolizumab,Drug: Atezolizumab,0.0014767389984040307,3.304235192336775e-19
+29,3,cand_drug__Durvalumab (MEDI4736),Drug: Durvalumab (MEDI4736),0.0014610597111199808,-2.9129441827179466e-19
+29,3,int_histology_regimen,Histology x regimen class,0.0014406742069756032,-1.608640817321851e-19
+29,3,cand_drug__Pemetrexed,Drug: Pemetrexed,0.001421660496550762,-2.347746057712972e-19
+29,3,cand_drug__Docetaxel,Drug: Docetaxel,0.0013843819543544378,4.217247548114042e-19
+29,3,cand_drug__Nivolumab,Drug: Nivolumab,0.0013685748187587485,-6.391086490440868e-19
+29,3,cand_drug__Paclitaxel,Drug: Paclitaxel,0.0012235744827347253,3.2390200240669705e-19
+29,3,cand_drug__Daratumumab,Drug: Daratumumab,0.0009429899276010435,8.173634423148865e-19
+29,3,cand_drug__Ceritinib,Drug: Ceritinib,0.0009153681317135242,-1.3043033653960955e-18
+29,3,cand_drug__Pembrolizumab,Drug: Pembrolizumab,0.0008731816522592764,-9.304030673158814e-19
+29,3,cand_drug__Capecitabine,Drug: Capecitabine,0.0008579459240411632,-1.1303962500099494e-19
+29,3,cand_drug__Osimertinib,Drug: Osimertinib,0.000853383870393089,-4.217247548114042e-19
+29,3,cand_drug__Trabectidina,Drug: Trabectidina,0.0008189042261319243,-7.304098846218135e-19
+29,3,cand_drug__Abemaciclib,Drug: Abemaciclib,0.0006655457022019844,2.434699615406045e-18
+29,3,cand_drug__Cetuximab,Drug: Cetuximab,0.0006363287264973873,-1.9129782692476067e-18
+29,3,candidate_exact_regimen,Exact regimen,0.0006318331355060574,-8.695355769307303e-21
+29,3,comorbidity_any,Any comorbidity,0.0005373724366074525,-5.162867488026211e-21
+29,3,prior_io_exposed,Prior immunotherapy exposure,0.0005044261391352242,2.3912228365595084e-20
+29,3,cand_drug__Emibetuzumab (LY2875358),Drug: Emibetuzumab (LY2875358),0.0004971408440591183,-9.151861947195938e-19
+29,3,cand_drug__Vincristine,Drug: Vincristine,0.0004715766879425896,2.4781763942525814e-19
+29,3,cand_drug__Lurbinectedin(PM1183),Drug: Lurbinectedin(PM1183),0.0004698949753797254,3.3911887500298483e-19
+29,3,histology,Histology,0.0004561414964419668,1.3151725601077296e-19
+29,3,cand_drug__Brigatinib,Drug: Brigatinib,0.00042451554580655277,1.1303962500099494e-19
+29,3,cand_drug__Ipilimumab,Drug: Ipilimumab,0.0003747822652820283,9.130123557772668e-20
+29,3,cand_drug__Alectinib,Drug: Alectinib,0.0003744534937753476,3.097720492815727e-19
+29,3,prior_egfr_tki_exposed,Prior EGFR-TKI exposure,0.00034828212154517323,-1.5760332331869487e-20
+29,3,cand_drug__Gemcitabine,Drug: Gemcitabine,0.0003346518144347214,1.1195270552983153e-19
+29,3,cand_drug__Bavituximab,Drug: Bavituximab,0.0003047262194984761,-7.912773750069646e-19
+29,3,cand_drug__Onartuzumab (MetMAb),Drug: Onartuzumab (MetMAb),0.00029558546078004125,-6.304132932747795e-19
+29,3,cand_drug__Doxorubicin,Drug: Doxorubicin,0.00015361476617305463,-1.8042863221312654e-19
+29,3,cand_drug__Crizotinib,Drug: Crizotinib,0.00011904470676653735,-2.847729014448142e-19
+29,3,cand_drug__Cyclophosphamide,Drug: Cyclophosphamide,5.073600695747204e-05,5.1085215144680407e-20
+29,3,prior_alk_inhibitor_exposed,Prior ALK-inhibitor exposure,3.758640107202457e-05,-1.48092777946015e-20
+29,3,cand_drug__Capmatinib,Drug: Capmatinib,0.0,0.0
+29,3,cand_drug__Demcizumab,Drug: Demcizumab,0.0,0.0
+29,3,cand_drug__Dabrafenib,Drug: Dabrafenib,0.0,0.0
+29,3,cand_drug__Custirsen(OGX-011),Drug: Custirsen(OGX-011),0.0,0.0
+29,3,cand_drug__Irvalec,Drug: Irvalec,0.0,0.0
+29,3,cand_drug__Ganetespib,Drug: Ganetespib,0.0,0.0
+29,3,cand_drug__Irinotecan,Drug: Irinotecan,0.0,0.0
+29,3,cand_drug__Lorlatinib,Drug: Lorlatinib,0.0,0.0
+29,3,cand_drug__Everolimus,Drug: Everolimus,0.0,0.0
+29,3,cand_drug__Prexasertib(LY2606368),Drug: Prexasertib(LY2606368),0.0,0.0
+29,3,cand_drug__PM060184,Drug: PM060184,0.0,0.0
+29,3,cand_drug__Olaparib,Drug: Olaparib,0.0,0.0
+29,3,cand_drug__Temozolomide,Drug: Temozolomide,0.0,0.0
+29,3,cand_drug__Trametinib,Drug: Trametinib,0.0,0.0
+29,3,cand_drug__Topotecan,Drug: Topotecan,0.0,0.0
+29,3,cand_drug__Veliparib(ABT-888),Drug: Veliparib(ABT-888),0.0,0.0
+29,3,cand_drug__Vadimezan (ASA404),Drug: Vadimezan (ASA404),0.0,0.0
+29,4,prior_best_was_response,Best prior response was a response,0.037369244538488146,7.269317423140906e-18
+29,4,prior_any_progression,Any prior progression,0.015515158107554128,-2.8433813365634884e-18
+29,4,n_prior_distinct_drugs,Number of distinct prior drugs,0.015345887613333374,-2.608606730792191e-18
+29,4,int_egfr_tki_match,EGFR+ patient x EGFR-TKI regimen,0.01307542373119072,6.1215304615923415e-18
+29,4,decision_line,Treatment line,0.011057240672023681,-9.043170000079595e-19
+29,4,n_prior_lines,Number of prior lines,0.011057240672023681,-9.043170000079595e-19
+29,4,prior_last_code,Response on previous line,0.00916649506886792,1.0260519807782618e-18
+29,4,cand_drug__Vinorelbine,Drug: Vinorelbine,0.0075881197569614214,-3.1651095000278584e-18
+29,4,gender,Gender,0.006804934742458936,-1.0434426923168764e-19
+29,4,cand_drug__Bevacizumab,Drug: Bevacizumab,0.006419355713108716,-5.9911001250527325e-18
+29,4,age_group,Age group,0.006345256031787955,-1.6521175961683876e-19
+29,4,smoking,Smoking history,0.005558021457741964,-6.347609711594331e-19
+29,4,candidate_regimen_class,Regimen class,0.004690431665933774,1.9564550480941432e-19
+29,4,cand_drug__Pemetrexed,Drug: Pemetrexed,0.004059004322903727,9.912705577010326e-19
+29,4,int_alk_inhibitor_match,ALK+ patient x ALK-inhibitor regimen,0.003972864151942995,3.808565826956599e-18
+29,4,pdl1_value,PD-L1 value,0.003628909525080165,4.938962076966548e-18
+29,4,int_prior_platinum,Prior platinum x platinum-doublet,0.0035246029202870978,-1.8781968461703775e-18
+29,4,stage_initial,Stage at diagnosis,0.003484144260811864,-3.043374519257556e-19
+29,4,prior_platinum_exposed,Prior platinum exposure,0.0033473337021366033,-4.782445673119017e-20
+29,4,egfr_status,EGFR status,0.003172297227822864,1.6955943750149241e-19
+29,4,cand_drug__Afatinib,Drug: Afatinib,0.003023955002930773,-7.130191730831989e-19
+29,4,cand_drug__Carboplatin,Drug: Carboplatin,0.002895584036199052,3.9998636538813595e-19
+29,4,cand_drug__Erlotinib,Drug: Erlotinib,0.002572148504404599,-8.521448653921157e-19
+29,4,cand_drug__Ipilimumab,Drug: Ipilimumab,0.0024609183996338307,-1.7564618654000753e-18
+29,4,cand_drug__Cisplatin,Drug: Cisplatin,0.002382321566828494,-4.730273538503173e-18
+29,4,cand_drug__Etoposide VP16,Drug: Etoposide VP16,0.002340018711121436,-9.260553894312279e-19
+29,4,int_prior_io,Prior immunotherapy x IO regimen,0.001903201195859148,-3.0172884519496344e-18
+29,4,cand_drug__Trabectidina,Drug: Trabectidina,0.0018626069490754783,-3.6737878125323356e-19
+29,4,int_histology_regimen,Histology x regimen class,0.0018339479265933047,3.3259735817600435e-19
+29,4,cand_drug__Atezolizumab,Drug: Atezolizumab,0.0016216253868512865,9.130123557772668e-19
+29,4,cand_drug__Necitumumab,Drug: Necitumumab,0.001334223212688918,-7.7388666346835e-19
+29,4,cand_drug__Nintedanib,Drug: Nintedanib,0.0013250102306023965,1.1303962500099494e-19
+29,4,cand_drug__Gefitinib,Drug: Gefitinib,0.0012394394114771821,3.043374519257556e-19
+29,4,cand_drug__Durvalumab (MEDI4736),Drug: Durvalumab (MEDI4736),0.0011710693196071956,3.2607584134902387e-19
+29,4,cand_drug__Brigatinib,Drug: Brigatinib,0.0011327359554504657,1.0434426923168764e-18
+29,4,histology,Histology,0.0010797760699916567,-2.2173157211733623e-19
+29,4,cand_drug__Paclitaxel,Drug: Paclitaxel,0.0010596905114596007,7.086714951985452e-19
+29,4,cand_drug__Lurbinectedin(PM1183),Drug: Lurbinectedin(PM1183),0.0010329281794968215,1.8434154230931483e-18
+29,4,cand_drug__Daratumumab,Drug: Daratumumab,0.0008809474964684015,-6.978023004869111e-19
+29,4,cand_drug__Osimertinib,Drug: Osimertinib,0.0008409893911722715,-2.8259906250248736e-20
+29,4,alk_status,ALK status,0.0008346361711742683,2.195577331750094e-19
+29,4,cand_drug__Pembrolizumab,Drug: Pembrolizumab,0.0007649353210254958,9.217077115465741e-19
+29,4,cand_drug__Ceritinib,Drug: Ceritinib,0.0007577794520191525,-3.3042351923367752e-18
+29,4,cand_drug__Nivolumab,Drug: Nivolumab,0.0007330753459215112,6.521516826980477e-19
+29,4,candidate_exact_regimen,Exact regimen,0.000725863095675666,-1.6303792067451194e-20
+29,4,cand_drug__Alectinib,Drug: Alectinib,0.0007215577507358379,-3.043374519257556e-20
+29,4,prior_egfr_tki_exposed,Prior EGFR-TKI exposure,0.0007018499131531365,-8.043204086609256e-20
+29,4,cand_drug__Abemaciclib,Drug: Abemaciclib,0.0006400070065351051,-9.564891346238034e-19
+29,4,cand_drug__Doxorubicin,Drug: Doxorubicin,0.0005861406887332124,2.6520835096387275e-19
+29,4,comorbidity_any,Any comorbidity,0.0004744369774128505,1.1956114182797542e-20
+29,4,cand_drug__Cetuximab,Drug: Cetuximab,0.0004617832984835665,9.956182355856863e-19
+29,4,cand_drug__Cyclophosphamide,Drug: Cyclophosphamide,0.00043400990440384225,4.695492115425944e-19
+29,4,prior_io_exposed,Prior immunotherapy exposure,0.0004157477703453516,5.1085215144680407e-20
+29,4,cand_drug__Emibetuzumab (LY2875358),Drug: Emibetuzumab (LY2875358),0.00028224317263974614,-3.804218149071945e-19
+29,4,cand_drug__Bavituximab,Drug: Bavituximab,0.00028149553677399476,6.956284615445843e-20
+29,4,cand_drug__Vincristine,Drug: Vincristine,0.0002557066169460579,5.043306346198236e-19
+29,4,cand_drug__Crizotinib,Drug: Crizotinib,0.000249286787023021,7.825820192376573e-19
+29,4,cand_drug__Docetaxel,Drug: Docetaxel,0.00020726143731550887,1.2282190024146566e-19
+29,4,cand_drug__Capecitabine,Drug: Capecitabine,0.00015272841509955199,6.412824879864136e-20
+29,4,cand_drug__Onartuzumab (MetMAb),Drug: Onartuzumab (MetMAb),0.00011467447599165552,2.2173157211733623e-19
+29,4,cand_drug__Gemcitabine,Drug: Gemcitabine,7.759308801970478e-05,-2.3029106295274812e-20
+29,4,prior_alk_inhibitor_exposed,Prior ALK-inhibitor exposure,4.390391486512258e-05,-1.7390711538614606e-20
+29,4,cand_drug__Capmatinib,Drug: Capmatinib,0.0,0.0
+29,4,cand_drug__Demcizumab,Drug: Demcizumab,0.0,0.0
+29,4,cand_drug__Dabrafenib,Drug: Dabrafenib,0.0,0.0
+29,4,cand_drug__Custirsen(OGX-011),Drug: Custirsen(OGX-011),0.0,0.0
+29,4,cand_drug__Irvalec,Drug: Irvalec,0.0,0.0
+29,4,cand_drug__Ganetespib,Drug: Ganetespib,0.0,0.0
+29,4,cand_drug__Irinotecan,Drug: Irinotecan,0.0,0.0
+29,4,cand_drug__Lorlatinib,Drug: Lorlatinib,0.0,0.0
+29,4,cand_drug__Everolimus,Drug: Everolimus,0.0,0.0
+29,4,cand_drug__Prexasertib(LY2606368),Drug: Prexasertib(LY2606368),0.0,0.0
+29,4,cand_drug__PM060184,Drug: PM060184,0.0,0.0
+29,4,cand_drug__Olaparib,Drug: Olaparib,0.0,0.0
+29,4,cand_drug__Temozolomide,Drug: Temozolomide,0.0,0.0
+29,4,cand_drug__Trametinib,Drug: Trametinib,0.0,0.0
+29,4,cand_drug__Topotecan,Drug: Topotecan,0.0,0.0
+29,4,cand_drug__Veliparib(ABT-888),Drug: Veliparib(ABT-888),0.0,0.0
+29,4,cand_drug__Vadimezan (ASA404),Drug: Vadimezan (ASA404),0.0,0.0
+41,0,prior_best_was_response,Best prior response was a response,0.03975361260674963,-5.217213461584382e-19
+41,0,n_prior_distinct_drugs,Number of distinct prior drugs,0.016806609548646895,1.860806134631763e-18
+41,0,prior_any_progression,Any prior progression,0.014063067942926513,9.73879846162418e-19
+41,0,decision_line,Treatment line,0.013103756335566137,3.921605451957594e-18
+41,0,n_prior_lines,Number of prior lines,0.013103756335566137,2.3433983798283183e-18
+41,0,int_egfr_tki_match,EGFR+ patient x EGFR-TKI regimen,0.012006970921565446,8.277978692380553e-18
+41,0,prior_last_code,Response on previous line,0.010197322160853567,5.565027692356674e-19
+41,0,cand_drug__Vinorelbine,Drug: Vinorelbine,0.0071788852951773265,-5.217213461584382e-20
+41,0,gender,Gender,0.006874312220332487,1.9129782692476067e-19
+41,0,age_group,Age group,0.006546412177488383,3.043374519257556e-19
+41,0,smoking,Smoking history,0.00549316423881606,-1.8260247115545337e-19
+41,0,cand_drug__Bevacizumab,Drug: Bevacizumab,0.005431338561020482,-7.825820192376573e-19
+41,0,prior_platinum_exposed,Prior platinum exposure,0.004683976498133632,-6.60847038467355e-19
+41,0,pdl1_value,PD-L1 value,0.0044237159764757466,6.6084703846735505e-18
+41,0,egfr_status,EGFR status,0.00441906618656485,2.0868853846337528e-19
+41,0,stage_initial,Stage at diagnosis,0.004134921231094903,3.2607584134902387e-19
+41,0,candidate_regimen_class,Regimen class,0.00396082111475939,9.782275240470716e-20
+41,0,cand_drug__Carboplatin,Drug: Carboplatin,0.003938371579051272,4.130293990420969e-19
+41,0,cand_drug__Etoposide VP16,Drug: Etoposide VP16,0.00381107359749987,-1.7651572211693828e-18
+41,0,cand_drug__Pemetrexed,Drug: Pemetrexed,0.0036642584464825424,-4.891137620235359e-19
+41,0,int_alk_inhibitor_match,ALK+ patient x ALK-inhibitor regimen,0.003601825157476698,4.765054961580402e-18
+41,0,int_prior_platinum,Prior platinum x platinum-doublet,0.002887821153018166,1.0695287596247983e-18
+41,0,cand_drug__Cisplatin,Drug: Cisplatin,0.002712452380797138,-4.938962076966548e-18
+41,0,alk_status,ALK status,0.002597700327046739,-3.532488281281092e-19
+41,0,cand_drug__Osimertinib,Drug: Osimertinib,0.0025356147643778005,5.304167019277455e-19
+41,0,cand_drug__Afatinib,Drug: Afatinib,0.0024720924842786176,1.2173498077030225e-18
+41,0,cand_drug__Erlotinib,Drug: Erlotinib,0.002386091226632744,-3.521619086569458e-19
+41,0,cand_drug__Atezolizumab,Drug: Atezolizumab,0.002241553523014062,-3.9998636538813595e-19
+41,0,int_histology_regimen,Histology x regimen class,0.0017925556246810796,4.3476778846536516e-20
+41,0,cand_drug__Capecitabine,Drug: Capecitabine,0.0017344222882617107,9.912705577010326e-19
+41,0,int_prior_io,Prior immunotherapy x IO regimen,0.001692343442355174,1.2695219423188663e-18
+41,0,cand_drug__Nivolumab,Drug: Nivolumab,0.00162389243049071,3.3911887500298483e-19
+41,0,cand_drug__Gemcitabine,Drug: Gemcitabine,0.0014162836811612493,3.608572644262531e-19
+41,0,cand_drug__Daratumumab,Drug: Daratumumab,0.001213726164762031,-1.086919471163413e-19
+41,0,cand_drug__Nintedanib,Drug: Nintedanib,0.0011870412466815563,-4.130293990420969e-20
+41,0,cand_drug__Docetaxel,Drug: Docetaxel,0.001164033218072801,3.304235192336775e-19
+41,0,cand_drug__Pembrolizumab,Drug: Pembrolizumab,0.001115919554598506,6.347609711594331e-19
+41,0,cand_drug__Trabectidina,Drug: Trabectidina,0.0010757587626300511,-3.804218149071945e-20
+41,0,cand_drug__Necitumumab,Drug: Necitumumab,0.0010270063414321397,-1.3303894327040174e-18
+41,0,cand_drug__Ceritinib,Drug: Ceritinib,0.0009418169443185293,1.32169407693471e-18
+41,0,cand_drug__Abemaciclib,Drug: Abemaciclib,0.000853291163757438,3.982472942342745e-18
+41,0,histology,Histology,0.0007897272086213809,8.912739663539986e-20
+41,0,cand_drug__Gefitinib,Drug: Gefitinib,0.0007677641762677266,4.695492115425944e-19
+41,0,cand_drug__Brigatinib,Drug: Brigatinib,0.0007537538900121809,1.1130055384713348e-18
+41,0,prior_io_exposed,Prior immunotherapy exposure,0.0006973398833617027,7.717128245260232e-20
+41,0,cand_drug__Vincristine,Drug: Vincristine,0.0006722513998321368,-1.1651776730871786e-18
+41,0,cand_drug__Lurbinectedin(PM1183),Drug: Lurbinectedin(PM1183),0.0006493143084015084,9.304030673158814e-19
+41,0,candidate_exact_regimen,Exact regimen,0.0006431528962616674,8.695355769307303e-21
+41,0,cand_drug__Cetuximab,Drug: Cetuximab,0.0006306380706758035,1.7129850865535387e-18
+41,0,comorbidity_any,Any comorbidity,0.000555087531902178,1.0325734976052423e-20
+41,0,prior_egfr_tki_exposed,Prior EGFR-TKI exposure,0.0005474106588009796,-8.695355769307303e-21
+41,0,cand_drug__Alectinib,Drug: Alectinib,0.0005360176611945916,7.999727307762719e-19
+41,0,cand_drug__Onartuzumab (MetMAb),Drug: Onartuzumab (MetMAb),0.000503023095907759,5.043306346198236e-19
+41,0,cand_drug__Ipilimumab,Drug: Ipilimumab,0.0003738807249208791,1.2499573918379248e-19
+41,0,cand_drug__Emibetuzumab (LY2875358),Drug: Emibetuzumab (LY2875358),0.0003097576131243352,-3.445534723588019e-19
+41,0,cand_drug__Crizotinib,Drug: Crizotinib,0.00025278691125361555,7.195406899101794e-19
+41,0,cand_drug__Durvalumab (MEDI4736),Drug: Durvalumab (MEDI4736),0.000200400239793954,-1.7390711538614606e-19
+41,0,cand_drug__Bavituximab,Drug: Bavituximab,8.061077659369665e-05,1.3912569230891685e-19
+41,0,cand_drug__Cyclophosphamide,Drug: Cyclophosphamide,7.522715620725563e-05,-1.2119152103472055e-19
+41,0,cand_drug__Paclitaxel,Drug: Paclitaxel,2.4666423846687654e-05,-2.7172986779085323e-22
+41,0,cand_drug__Doxorubicin,Drug: Doxorubicin,2.3945265610339033e-05,-8.967085637098156e-21
+41,0,prior_alk_inhibitor_exposed,Prior ALK-inhibitor exposure,1.813090903602014e-05,-6.113922025294198e-22
+41,0,cand_drug__Capmatinib,Drug: Capmatinib,0.0,0.0
+41,0,cand_drug__Demcizumab,Drug: Demcizumab,0.0,0.0
+41,0,cand_drug__Dabrafenib,Drug: Dabrafenib,0.0,0.0
+41,0,cand_drug__Custirsen(OGX-011),Drug: Custirsen(OGX-011),0.0,0.0
+41,0,cand_drug__Irvalec,Drug: Irvalec,0.0,0.0
+41,0,cand_drug__Ganetespib,Drug: Ganetespib,0.0,0.0
+41,0,cand_drug__Irinotecan,Drug: Irinotecan,0.0,0.0
+41,0,cand_drug__Lorlatinib,Drug: Lorlatinib,0.0,0.0
+41,0,cand_drug__Everolimus,Drug: Everolimus,0.0,0.0
+41,0,cand_drug__Prexasertib(LY2606368),Drug: Prexasertib(LY2606368),0.0,0.0
+41,0,cand_drug__PM060184,Drug: PM060184,0.0,0.0
+41,0,cand_drug__Olaparib,Drug: Olaparib,0.0,0.0
+41,0,cand_drug__Temozolomide,Drug: Temozolomide,0.0,0.0
+41,0,cand_drug__Trametinib,Drug: Trametinib,0.0,0.0
+41,0,cand_drug__Topotecan,Drug: Topotecan,0.0,0.0
+41,0,cand_drug__Veliparib(ABT-888),Drug: Veliparib(ABT-888),0.0,0.0
+41,0,cand_drug__Vadimezan (ASA404),Drug: Vadimezan (ASA404),0.0,0.0
+41,1,prior_best_was_response,Best prior response was a response,0.03973778653971096,1.1616995307794557e-17
+41,1,n_prior_distinct_drugs,Number of distinct prior drugs,0.01859224343537859,3.234672346182317e-18
+41,1,n_prior_lines,Number of prior lines,0.015329833558774486,9.495328500083576e-18
+41,1,decision_line,Treatment line,0.015329833558774486,5.843279076974508e-18
+41,1,prior_any_progression,Any prior progression,0.012454614119819744,-1.973845759632758e-18
+41,1,int_egfr_tki_match,EGFR+ patient x EGFR-TKI regimen,0.011689405808412077,-6.817158923136926e-18
+41,1,prior_last_code,Response on previous line,0.008990298375097312,-6.086749038515112e-19
+41,1,cand_drug__Vinorelbine,Drug: Vinorelbine,0.00874095545221729,-4.638972302925447e-18
+41,1,age_group,Age group,0.006365894743063483,5.217213461584382e-19
+41,1,gender,Gender,0.006084879348151344,-5.565027692356674e-19
+41,1,candidate_regimen_class,Regimen class,0.00482336812917087,-5.108521514468041e-19
+41,1,cand_drug__Bevacizumab,Drug: Bevacizumab,0.004730586118543239,-6.60847038467355e-19
+41,1,cand_drug__Carboplatin,Drug: Carboplatin,0.004669258656824751,-7.825820192376573e-19
+41,1,pdl1_value,PD-L1 value,0.0046586042832311055,1.3773443538582768e-17
+41,1,cand_drug__Etoposide VP16,Drug: Etoposide VP16,0.004447627508196082,9.651844903931107e-19
+41,1,prior_platinum_exposed,Prior platinum exposure,0.0044089806450818714,-5.043306346198236e-19
+41,1,cand_drug__Cisplatin,Drug: Cisplatin,0.003724915517467675,4.452022153885339e-18
+41,1,stage_initial,Stage at diagnosis,0.003450945176991781,2.608606730792191e-19
+41,1,int_alk_inhibitor_match,ALK+ patient x ALK-inhibitor regimen,0.0034346395418311916,1.5129919038594708e-18
+41,1,egfr_status,EGFR status,0.003414121664354269,-1.2173498077030225e-19
+41,1,smoking,Smoking history,0.003271840674214548,9.999659134703399e-20
+41,1,int_prior_platinum,Prior platinum x platinum-doublet,0.0031886884700754584,-1.895587557708992e-18
+41,1,cand_drug__Atezolizumab,Drug: Atezolizumab,0.0027795832874225805,-2.7303417115624932e-18
+41,1,cand_drug__Pemetrexed,Drug: Pemetrexed,0.0027513825218626682,1.560816360590661e-18
+41,1,cand_drug__Afatinib,Drug: Afatinib,0.0026344420412728305,2.3651367692515865e-18
+41,1,cand_drug__Necitumumab,Drug: Necitumumab,0.0026296505730987307,-2.5651299519456547e-18
+41,1,cand_drug__Capecitabine,Drug: Capecitabine,0.0020755077983822864,1.32169407693471e-18
+41,1,cand_drug__Osimertinib,Drug: Osimertinib,0.00200116784500633,1.3912569230891685e-19
+41,1,int_histology_regimen,Histology x regimen class,0.00199161449898065,-4.86939923081209e-19
+41,1,int_prior_io,Prior immunotherapy x IO regimen,0.0019681722887412495,1.2173498077030225e-18
+41,1,cand_drug__Nivolumab,Drug: Nivolumab,0.0018071293479033324,-1.5477733269367e-18
+41,1,cand_drug__Pembrolizumab,Drug: Pembrolizumab,0.0017739394451347565,1.460819769243627e-18
+41,1,cand_drug__Paclitaxel,Drug: Paclitaxel,0.0016869715195631419,7.695389855836963e-19
+41,1,cand_drug__Erlotinib,Drug: Erlotinib,0.0016711679036533337,-1.1564823173178713e-18
+41,1,cand_drug__Nintedanib,Drug: Nintedanib,0.001490427688504446,8.391018317381548e-19
+41,1,cand_drug__Ceritinib,Drug: Ceritinib,0.00115646509528476,1.034747336547569e-18
+41,1,cand_drug__Gemcitabine,Drug: Gemcitabine,0.0010384624861928342,4.434631442346725e-19
+41,1,cand_drug__Gefitinib,Drug: Gefitinib,0.0009812353355082377,5.173736682737845e-19
+41,1,cand_drug__Vincristine,Drug: Vincristine,0.0008499864087095133,5.130259903891309e-19
+41,1,histology,Histology,0.0007696547112153138,1.0543118870285105e-19
+41,1,candidate_exact_regimen,Exact regimen,0.0006775817134462905,4.9998295673516994e-20
+41,1,cand_drug__Ipilimumab,Drug: Ipilimumab,0.0006018262781060821,2.9998977404110196e-19
+41,1,cand_drug__Docetaxel,Drug: Docetaxel,0.0005735906837068448,2.8042522356016053e-19
+41,1,cand_drug__Brigatinib,Drug: Brigatinib,0.0005692898823184472,8.325803149111743e-19
+41,1,prior_egfr_tki_exposed,Prior EGFR-TKI exposure,0.0005591260942079412,-5.1085215144680407e-20
+41,1,cand_drug__Alectinib,Drug: Alectinib,0.0005547502470878056,6.847592668329502e-19
+41,1,cand_drug__Bavituximab,Drug: Bavituximab,0.0004934263058552087,1.5390779711673927e-18
+41,1,cand_drug__Emibetuzumab (LY2875358),Drug: Emibetuzumab (LY2875358),0.0004788016638815453,1.0825717932787594e-18
+41,1,cand_drug__Lurbinectedin(PM1183),Drug: Lurbinectedin(PM1183),0.00046655195468351974,1.1303962500099494e-19
+41,1,alk_status,ALK status,0.000452149637933837,-1.760809543284729e-19
+41,1,cand_drug__Cyclophosphamide,Drug: Cyclophosphamide,0.00043360450096036215,4.521585000039798e-19
+41,1,prior_io_exposed,Prior immunotherapy exposure,0.00042687877083713355,2.6629527043503616e-20
+41,1,cand_drug__Daratumumab,Drug: Daratumumab,0.0004205209684855844,-2.9129441827179466e-19
+41,1,cand_drug__Trabectidina,Drug: Trabectidina,0.00036868202793433204,1.9890626322290456e-19
+41,1,cand_drug__Crizotinib,Drug: Crizotinib,0.0002858206680148487,-3.9998636538813595e-19
+41,1,comorbidity_any,Any comorbidity,0.0002493682072673837,2.445568810117679e-21
+41,1,cand_drug__Durvalumab (MEDI4736),Drug: Durvalumab (MEDI4736),0.0001481962692491284,-9.972486147924314e-20
+41,1,cand_drug__Onartuzumab (MetMAb),Drug: Onartuzumab (MetMAb),0.00011947274793205904,2.347746057712972e-19
+41,1,cand_drug__Abemaciclib,Drug: Abemaciclib,0.00010454616972246075,-2.0651469952104845e-19
+41,1,cand_drug__Doxorubicin,Drug: Doxorubicin,5.9127754118492477e-05,1.9944972295848628e-19
+41,1,cand_drug__Cetuximab,Drug: Cetuximab,5.328740735388352e-05,-3.2607584134902387e-21
+41,1,prior_alk_inhibitor_exposed,Prior ALK-inhibitor exposure,5.2303676232750606e-05,-1.4945142728496927e-20
+41,1,cand_drug__Capmatinib,Drug: Capmatinib,0.0,0.0
+41,1,cand_drug__Demcizumab,Drug: Demcizumab,0.0,0.0
+41,1,cand_drug__Dabrafenib,Drug: Dabrafenib,0.0,0.0
+41,1,cand_drug__Custirsen(OGX-011),Drug: Custirsen(OGX-011),0.0,0.0
+41,1,cand_drug__Irvalec,Drug: Irvalec,0.0,0.0
+41,1,cand_drug__Ganetespib,Drug: Ganetespib,0.0,0.0
+41,1,cand_drug__Irinotecan,Drug: Irinotecan,0.0,0.0
+41,1,cand_drug__Lorlatinib,Drug: Lorlatinib,0.0,0.0
+41,1,cand_drug__Everolimus,Drug: Everolimus,0.0,0.0
+41,1,cand_drug__Prexasertib(LY2606368),Drug: Prexasertib(LY2606368),0.0,0.0
+41,1,cand_drug__PM060184,Drug: PM060184,0.0,0.0
+41,1,cand_drug__Olaparib,Drug: Olaparib,0.0,0.0
+41,1,cand_drug__Temozolomide,Drug: Temozolomide,0.0,0.0
+41,1,cand_drug__Trametinib,Drug: Trametinib,0.0,0.0
+41,1,cand_drug__Topotecan,Drug: Topotecan,0.0,0.0
+41,1,cand_drug__Veliparib(ABT-888),Drug: Veliparib(ABT-888),0.0,0.0
+41,1,cand_drug__Vadimezan (ASA404),Drug: Vadimezan (ASA404),0.0,0.0
+41,2,prior_best_was_response,Best prior response was a response,0.0402726750297555,7.982336596224105e-18
+41,2,n_prior_distinct_drugs,Number of distinct prior drugs,0.01987116443821777,2.956420961564483e-18
+41,2,decision_line,Treatment line,0.017357887867158098,-6.817158923136926e-18
+41,2,n_prior_lines,Number of prior lines,0.01735788786715809,8.591011500075616e-18
+41,2,prior_any_progression,Any prior progression,0.01349368574593269,1.886892201939685e-18
+41,2,int_egfr_tki_match,EGFR+ patient x EGFR-TKI regimen,0.012710588333467939,1.147786961548564e-18
+41,2,prior_last_code,Response on previous line,0.009170583859501176,-3.130328076950629e-19
+41,2,egfr_status,EGFR status,0.006292716355439178,-2.608606730792191e-19
+41,2,cand_drug__Vinorelbine,Drug: Vinorelbine,0.00623717287574618,-5.391120576970528e-19
+41,2,gender,Gender,0.006044276761917437,-6.260656153901258e-19
+41,2,age_group,Age group,0.005541286356769236,1.5651640384753146e-19
+41,2,candidate_regimen_class,Regimen class,0.004821685097621508,-5.651981250049747e-20
+41,2,cand_drug__Bevacizumab,Drug: Bevacizumab,0.004722434591760659,-2.4781763942525816e-18
+41,2,stage_initial,Stage at diagnosis,0.004431499495931941,-5.651981250049747e-20
+41,2,int_prior_platinum,Prior platinum x platinum-doublet,0.003982925026146574,2.608606730792191e-19
+41,2,cand_drug__Carboplatin,Drug: Carboplatin,0.003653470774299089,2.3129646346357427e-18
+41,2,cand_drug__Cisplatin,Drug: Cisplatin,0.0036103578799846635,-4.138989346190276e-18
+41,2,cand_drug__Afatinib,Drug: Afatinib,0.003501302953439708,-4.556366423117027e-18
+41,2,int_alk_inhibitor_match,ALK+ patient x ALK-inhibitor regimen,0.0034781335672668477,1.5912501057832365e-18
+41,2,smoking,Smoking history,0.003424558375329019,1.9999318269406797e-19
+41,2,pdl1_value,PD-L1 value,0.003332848294998757,-2.921639538487254e-18
+41,2,cand_drug__Nintedanib,Drug: Nintedanib,0.0032447830399341755,5.043306346198236e-19
+41,2,alk_status,ALK status,0.0030976563929122364,6.956284615445843e-20
+41,2,cand_drug__Necitumumab,Drug: Necitumumab,0.0029605666295742586,1.895587557708992e-18
+41,2,cand_drug__Erlotinib,Drug: Erlotinib,0.0028704848082842438,-1.3043033653960955e-19
+41,2,prior_platinum_exposed,Prior platinum exposure,0.002861708726117054,1.521687259628778e-19
+41,2,cand_drug__Ipilimumab,Drug: Ipilimumab,0.0025006472067038,-1.1999590961644078e-18
+41,2,cand_drug__Atezolizumab,Drug: Atezolizumab,0.0024716981322202426,-7.651913076990427e-19
+41,2,cand_drug__Etoposide VP16,Drug: Etoposide VP16,0.00240703315988733,-2.0868853846337528e-19
+41,2,int_histology_regimen,Histology x regimen class,0.0019233900481615371,-3.478142307722921e-20
+41,2,int_prior_io,Prior immunotherapy x IO regimen,0.0018775246092871747,7.060628884677531e-18
+41,2,cand_drug__Trabectidina,Drug: Trabectidina,0.0015179381002415786,5.173736682737845e-19
+41,2,histology,Histology,0.0014702847009916942,-3.1846740505088e-19
+41,2,cand_drug__Nivolumab,Drug: Nivolumab,0.0014250103007235708,-4.608538557732871e-19
+41,2,cand_drug__Daratumumab,Drug: Daratumumab,0.0013364760168535841,1.7390711538614606e-18
+41,2,cand_drug__Capecitabine,Drug: Capecitabine,0.0011190879023150317,-2.9390302500258685e-18
+41,2,cand_drug__Alectinib,Drug: Alectinib,0.0009257265113484221,1.4782104807822416e-18
+41,2,cand_drug__Pembrolizumab,Drug: Pembrolizumab,0.0008973824164010784,1.521687259628778e-19
+41,2,cand_drug__Gemcitabine,Drug: Gemcitabine,0.0008176870805883335,1.3695185336659003e-19
+41,2,candidate_exact_regimen,Exact regimen,0.0007535375152716256,-3.804218149071945e-20
+41,2,cand_drug__Bavituximab,Drug: Bavituximab,0.0006664310990952103,-1.5825547500139292e-18
+41,2,cand_drug__Cetuximab,Drug: Cetuximab,0.0006331587114026733,-1.9216736250169142e-18
+41,2,comorbidity_any,Any comorbidity,0.0005482377293099676,-3.260758413490239e-20
+41,2,cand_drug__Ceritinib,Drug: Ceritinib,0.0005447375604537127,6.521516826980477e-19
+41,2,prior_io_exposed,Prior immunotherapy exposure,0.0005179457156663409,-9.347507452005351e-20
+41,2,cand_drug__Gefitinib,Drug: Gefitinib,0.0005072300694181056,3.521619086569458e-19
+41,2,cand_drug__Lurbinectedin(PM1183),Drug: Lurbinectedin(PM1183),0.0004802722806649519,-1.7042897307842314e-18
+41,2,cand_drug__Docetaxel,Drug: Docetaxel,0.00044417528294542555,2.1521005529035576e-19
+41,2,cand_drug__Brigatinib,Drug: Brigatinib,0.00039532278753525883,3.108589687527361e-19
+41,2,cand_drug__Pemetrexed,Drug: Pemetrexed,0.0002855985957490864,-1.7390711538614606e-20
+41,2,cand_drug__Abemaciclib,Drug: Abemaciclib,0.00026410066470682004,-6.73890072121316e-19
+41,2,cand_drug__Onartuzumab (MetMAb),Drug: Onartuzumab (MetMAb),0.00024775159443908947,8.521448653921157e-19
+41,2,cand_drug__Doxorubicin,Drug: Doxorubicin,0.00021006250236640933,3.5868342548392626e-20
+41,2,prior_egfr_tki_exposed,Prior EGFR-TKI exposure,0.0001622215055707365,-1.1956114182797542e-20
+41,2,cand_drug__Durvalumab (MEDI4736),Drug: Durvalumab (MEDI4736),0.00015497722585209274,-1.3043033653960955e-19
+41,2,cand_drug__Crizotinib,Drug: Crizotinib,0.00010217352094253587,1.4890796754938757e-19
+41,2,cand_drug__Emibetuzumab (LY2875358),Drug: Emibetuzumab (LY2875358),9.447461911264629e-05,1.0325734976052423e-19
+41,2,cand_drug__Osimertinib,Drug: Osimertinib,7.724313061573785e-05,8.42362590151645e-21
+41,2,cand_drug__Cyclophosphamide,Drug: Cyclophosphamide,7.380545050732481e-05,-1.097788665875047e-19
+41,2,cand_drug__Vincristine,Drug: Vincristine,2.317137524616809e-05,2.717298677908532e-20
+41,2,prior_alk_inhibitor_exposed,Prior ALK-inhibitor exposure,3.257687477935512e-06,8.83122070320273e-22
+41,2,cand_drug__Paclitaxel,Drug: Paclitaxel,2.0640759300906766e-06,-1.6728369985874402e-21
+41,2,cand_drug__Capmatinib,Drug: Capmatinib,0.0,0.0
+41,2,cand_drug__Demcizumab,Drug: Demcizumab,0.0,0.0
+41,2,cand_drug__Dabrafenib,Drug: Dabrafenib,0.0,0.0
+41,2,cand_drug__Custirsen(OGX-011),Drug: Custirsen(OGX-011),0.0,0.0
+41,2,cand_drug__Irvalec,Drug: Irvalec,0.0,0.0
+41,2,cand_drug__Ganetespib,Drug: Ganetespib,0.0,0.0
+41,2,cand_drug__Irinotecan,Drug: Irinotecan,0.0,0.0
+41,2,cand_drug__Lorlatinib,Drug: Lorlatinib,0.0,0.0
+41,2,cand_drug__Everolimus,Drug: Everolimus,0.0,0.0
+41,2,cand_drug__Prexasertib(LY2606368),Drug: Prexasertib(LY2606368),0.0,0.0
+41,2,cand_drug__PM060184,Drug: PM060184,0.0,0.0
+41,2,cand_drug__Olaparib,Drug: Olaparib,0.0,0.0
+41,2,cand_drug__Temozolomide,Drug: Temozolomide,0.0,0.0
+41,2,cand_drug__Trametinib,Drug: Trametinib,0.0,0.0
+41,2,cand_drug__Topotecan,Drug: Topotecan,0.0,0.0
+41,2,cand_drug__Veliparib(ABT-888),Drug: Veliparib(ABT-888),0.0,0.0
+41,2,cand_drug__Vadimezan (ASA404),Drug: Vadimezan (ASA404),0.0,0.0
+41,3,prior_best_was_response,Best prior response was a response,0.03829184315624863,1.0782241153941056e-17
+41,3,n_prior_distinct_drugs,Number of distinct prior drugs,0.015208087657368327,8.660574346230075e-18
+41,3,prior_any_progression,Any prior progression,0.014519946577213448,-2.608606730792191e-18
+41,3,int_egfr_tki_match,EGFR+ patient x EGFR-TKI regimen,0.01433169262298807,-4.521585000039798e-19
+41,3,decision_line,Treatment line,0.012373081616456534,3.295539836567468e-18
+41,3,n_prior_lines,Number of prior lines,0.012373081616456534,3.3042351923367752e-18
+41,3,prior_last_code,Response on previous line,0.009721133011835675,-6.782377500059697e-19
+41,3,gender,Gender,0.0075440146482266554,-7.478005961604281e-19
+41,3,cand_drug__Vinorelbine,Drug: Vinorelbine,0.007207115428049927,-1.447776735589666e-18
+41,3,smoking,Smoking history,0.005810877392889832,1.3912569230891685e-19
+41,3,age_group,Age group,0.005112438653137516,-1.5651640384753146e-19
+41,3,candidate_regimen_class,Regimen class,0.004730411571367248,5.478074134663601e-19
+41,3,cand_drug__Bevacizumab,Drug: Bevacizumab,0.004488318037100385,-5.669371961588362e-18
+41,3,cand_drug__Carboplatin,Drug: Carboplatin,0.0036328931526191156,-2.6390404759847666e-18
+41,3,stage_initial,Stage at diagnosis,0.0036210815298698563,-3.695526201955604e-19
+41,3,cand_drug__Cisplatin,Drug: Cisplatin,0.003570790941584962,4.1737707692675056e-19
+41,3,int_alk_inhibitor_match,ALK+ patient x ALK-inhibitor regimen,0.003492969947714232,-1.77385257693869e-18
+41,3,egfr_status,EGFR status,0.00320563989328337,7.825820192376573e-20
+41,3,int_prior_platinum,Prior platinum x platinum-doublet,0.0031455272709824153,1.3912569230891685e-19
+41,3,cand_drug__Daratumumab,Drug: Daratumumab,0.0030855908579466465,2.834685980794181e-18
+41,3,cand_drug__Erlotinib,Drug: Erlotinib,0.0030447545867037717,1.8260247115545337e-19
+41,3,cand_drug__Necitumumab,Drug: Necitumumab,0.00269224811683252,2.8781627596407176e-18
+41,3,cand_drug__Etoposide VP16,Drug: Etoposide VP16,0.00267591328719933,1.4260383461663977e-18
+41,3,cand_drug__Pemetrexed,Drug: Pemetrexed,0.002618671968166842,5.304167019277455e-19
+41,3,cand_drug__Afatinib,Drug: Afatinib,0.002513071617021432,1.6173361730911584e-18
+41,3,pdl1_value,PD-L1 value,0.002482527013944281,2.608606730792191e-18
+41,3,cand_drug__Nivolumab,Drug: Nivolumab,0.002362842179903235,2.4781763942525816e-18
+41,3,alk_status,ALK status,0.002277568136750403,1.4999488702055098e-19
+41,3,int_histology_regimen,Histology x regimen class,0.0019070447899154385,5.651981250049747e-20
+41,3,cand_drug__Gemcitabine,Drug: Gemcitabine,0.001893077711104355,-9.434461009698425e-19
+41,3,cand_drug__Osimertinib,Drug: Osimertinib,0.0018585583894906675,7.825820192376573e-19
+41,3,cand_drug__Pembrolizumab,Drug: Pembrolizumab,0.0017498624391573167,-2.7651231346397224e-18
+41,3,prior_platinum_exposed,Prior platinum exposure,0.0017408038493679885,3.478142307722921e-20
+41,3,int_prior_io,Prior immunotherapy x IO regimen,0.0017128068985220405,1.6955943750149241e-18
+41,3,cand_drug__Ceritinib,Drug: Ceritinib,0.0013308376944645949,1.77385257693869e-18
+41,3,cand_drug__Nintedanib,Drug: Nintedanib,0.0013265008299452475,1.9781934375174115e-19
+41,3,cand_drug__Ipilimumab,Drug: Ipilimumab,0.001284678671954618,-8.99969322123306e-19
+41,3,cand_drug__Trabectidina,Drug: Trabectidina,0.001112659574909441,2.4999147836758497e-19
+41,3,cand_drug__Docetaxel,Drug: Docetaxel,0.0010242206217662268,2.7390370673318005e-19
+41,3,cand_drug__Atezolizumab,Drug: Atezolizumab,0.0010124659698129564,1.934716658670875e-19
+41,3,cand_drug__Capecitabine,Drug: Capecitabine,0.00100265531863756,-5.565027692356674e-19
+41,3,candidate_exact_regimen,Exact regimen,0.0008954966442554314,2.608606730792191e-20
+41,3,histology,Histology,0.0008308346322310783,1.097788665875047e-19
+41,3,cand_drug__Brigatinib,Drug: Brigatinib,0.0007766528807532226,4.673753726002676e-19
+41,3,cand_drug__Onartuzumab (MetMAb),Drug: Onartuzumab (MetMAb),0.0007122924166656228,1.1086578605866813e-18
+41,3,cand_drug__Abemaciclib,Drug: Abemaciclib,0.0006829948521583842,-1.5042965480901635e-18
+41,3,cand_drug__Vincristine,Drug: Vincristine,0.0006752173385507987,-1.2173498077030225e-18
+41,3,cand_drug__Bavituximab,Drug: Bavituximab,0.000670499063925606,-2.069494673095138e-18
+41,3,cand_drug__Gefitinib,Drug: Gefitinib,0.0006258745343669505,4.521585000039798e-19
+41,3,cand_drug__Durvalumab (MEDI4736),Drug: Durvalumab (MEDI4736),0.000522337113646105,-2.5651299519456545e-19
+41,3,cand_drug__Lurbinectedin(PM1183),Drug: Lurbinectedin(PM1183),0.000475822319667124,-1.982541115402065e-18
+41,3,prior_io_exposed,Prior immunotherapy exposure,0.0004143121142268088,-2.0651469952104845e-20
+41,3,prior_egfr_tki_exposed,Prior EGFR-TKI exposure,0.0003751057061775114,8.369279927958279e-20
+41,3,comorbidity_any,Any comorbidity,0.00026450254572783186,-7.064976562562184e-21
+41,3,cand_drug__Cetuximab,Drug: Cetuximab,0.0002582569306918206,-7.999727307762719e-19
+41,3,cand_drug__Alectinib,Drug: Alectinib,0.0001985132666302782,-2.7281678726201666e-19
+41,3,cand_drug__Cyclophosphamide,Drug: Cyclophosphamide,0.00015191006554634683,8.912739663539986e-20
+41,3,cand_drug__Crizotinib,Drug: Crizotinib,0.00012599202520243515,-2.9998977404110196e-19
+41,3,cand_drug__Emibetuzumab (LY2875358),Drug: Emibetuzumab (LY2875358),0.00010420046188285356,-2.9781593509877514e-19
+41,3,cand_drug__Paclitaxel,Drug: Paclitaxel,7.937532872924313e-05,1.0869194711634129e-20
+41,3,prior_alk_inhibitor_exposed,Prior ALK-inhibitor exposure,4.5754371100966996e-05,1.8613495943673446e-20
+41,3,cand_drug__Doxorubicin,Drug: Doxorubicin,2.618110520472139e-05,7.472571364248464e-22
+41,3,cand_drug__Capmatinib,Drug: Capmatinib,0.0,0.0
+41,3,cand_drug__Demcizumab,Drug: Demcizumab,0.0,0.0
+41,3,cand_drug__Dabrafenib,Drug: Dabrafenib,0.0,0.0
+41,3,cand_drug__Custirsen(OGX-011),Drug: Custirsen(OGX-011),0.0,0.0
+41,3,cand_drug__Irvalec,Drug: Irvalec,0.0,0.0
+41,3,cand_drug__Ganetespib,Drug: Ganetespib,0.0,0.0
+41,3,cand_drug__Irinotecan,Drug: Irinotecan,0.0,0.0
+41,3,cand_drug__Lorlatinib,Drug: Lorlatinib,0.0,0.0
+41,3,cand_drug__Everolimus,Drug: Everolimus,0.0,0.0
+41,3,cand_drug__Prexasertib(LY2606368),Drug: Prexasertib(LY2606368),0.0,0.0
+41,3,cand_drug__PM060184,Drug: PM060184,0.0,0.0
+41,3,cand_drug__Olaparib,Drug: Olaparib,0.0,0.0
+41,3,cand_drug__Temozolomide,Drug: Temozolomide,0.0,0.0
+41,3,cand_drug__Trametinib,Drug: Trametinib,0.0,0.0
+41,3,cand_drug__Topotecan,Drug: Topotecan,0.0,0.0
+41,3,cand_drug__Veliparib(ABT-888),Drug: Veliparib(ABT-888),0.0,0.0
+41,3,cand_drug__Vadimezan (ASA404),Drug: Vadimezan (ASA404),0.0,0.0
+41,4,prior_best_was_response,Best prior response was a response,0.038992642569195705,5.130259903891309e-18
+41,4,n_prior_distinct_drugs,Number of distinct prior drugs,0.018691865988827848,-5.912841923128966e-19
+41,4,n_prior_lines,Number of prior lines,0.01713198589364771,-9.112732846234054e-18
+41,4,decision_line,Treatment line,0.01713198589364771,-9.112732846234054e-18
+41,4,prior_any_progression,Any prior progression,0.013639774117168092,5.651981250049747e-19
+41,4,int_egfr_tki_match,EGFR+ patient x EGFR-TKI regimen,0.011388672066591155,-4.1737707692675056e-19
+41,4,prior_last_code,Response on previous line,0.008811446895693903,-8.173634423148865e-19
+41,4,cand_drug__Vinorelbine,Drug: Vinorelbine,0.008088508502245318,1.7564618654000753e-18
+41,4,age_group,Age group,0.006776424975451854,-6.434563269287404e-19
+41,4,gender,Gender,0.005462218434611964,-1.7390711538614606e-19
+41,4,smoking,Smoking history,0.004875135373342413,1.8260247115545337e-19
+41,4,pdl1_value,PD-L1 value,0.004620166591274712,-4.3128964615764224e-18
+41,4,int_prior_platinum,Prior platinum x platinum-doublet,0.0042503212667672355,2.0521039615565236e-18
+41,4,cand_drug__Carboplatin,Drug: Carboplatin,0.003989245147428972,-1.947759692324836e-18
+41,4,egfr_status,EGFR status,0.003968996687831185,-2.782513846178337e-19
+41,4,cand_drug__Bevacizumab,Drug: Bevacizumab,0.003933103662098998,-1.660812951937695e-18
+41,4,candidate_regimen_class,Regimen class,0.0038391094483545296,3.6520494231090674e-19
+41,4,cand_drug__Pemetrexed,Drug: Pemetrexed,0.0031216600905444765,-1.2869126538574809e-18
+41,4,stage_initial,Stage at diagnosis,0.0030691339258103294,-2.6520835096387275e-19
+41,4,cand_drug__Cisplatin,Drug: Cisplatin,0.0025730321086678246,1.147786961548564e-18
+41,4,int_prior_io,Prior immunotherapy x IO regimen,0.0024459558225227254,-2.208620365404055e-18
+41,4,cand_drug__Erlotinib,Drug: Erlotinib,0.0024003508404921003,-4.2607243269605786e-19
+41,4,cand_drug__Atezolizumab,Drug: Atezolizumab,0.002374873978500692,1.7912432884773045e-18
+41,4,int_alk_inhibitor_match,ALK+ patient x ALK-inhibitor regimen,0.002350689178412963,2.460785682713967e-18
+41,4,cand_drug__Etoposide VP16,Drug: Etoposide VP16,0.0023068893424229423,-1.982541115402065e-18
+41,4,cand_drug__Afatinib,Drug: Afatinib,0.0022175971343466523,-5.304167019277455e-19
+41,4,int_histology_regimen,Histology x regimen class,0.0014762243243743708,-6.73890072121316e-20
+41,4,cand_drug__Necitumumab,Drug: Necitumumab,0.001451259158350425,6.173702596208185e-19
+41,4,cand_drug__Ipilimumab,Drug: Ipilimumab,0.0013682766381988651,-1.77385257693869e-18
+41,4,cand_drug__Trabectidina,Drug: Trabectidina,0.0013009314690780101,-3.217281634643702e-19
+41,4,prior_platinum_exposed,Prior platinum exposure,0.0012605279848151932,1.1140924579424983e-19
+41,4,cand_drug__Pembrolizumab,Drug: Pembrolizumab,0.0012289236009422452,2.408613548098123e-18
+41,4,cand_drug__Nintedanib,Drug: Nintedanib,0.0011681863567139278,7.825820192376573e-19
+41,4,cand_drug__Durvalumab (MEDI4736),Drug: Durvalumab (MEDI4736),0.0011532197655851725,8.695355769307303e-21
+41,4,comorbidity_any,Any comorbidity,0.0011524434728351863,0.0
+41,4,cand_drug__Capecitabine,Drug: Capecitabine,0.0010197174643853464,8.695355769307303e-20
+41,4,cand_drug__Paclitaxel,Drug: Paclitaxel,0.0009639268723317038,2.282530889443167e-19
+41,4,cand_drug__Osimertinib,Drug: Osimertinib,0.0009415579761155405,5.651981250049747e-19
+41,4,cand_drug__Doxorubicin,Drug: Doxorubicin,0.0007152445275384084,-5.217213461584382e-19
+41,4,cand_drug__Gemcitabine,Drug: Gemcitabine,0.0007124321688140021,-1.0325734976052423e-19
+41,4,cand_drug__Gefitinib,Drug: Gefitinib,0.0006774271706335065,3.6520494231090674e-19
+41,4,alk_status,ALK status,0.0006542237541131438,5.651981250049747e-20
+41,4,cand_drug__Lurbinectedin(PM1183),Drug: Lurbinectedin(PM1183),0.0006483769599897056,3.4781423077229213e-19
+41,4,candidate_exact_regimen,Exact regimen,0.0005915512965929903,5.434597355817065e-20
+41,4,histology,Histology,0.0005668455503800199,8.369279927958279e-20
+41,4,cand_drug__Alectinib,Drug: Alectinib,0.0005544058714229113,9.825752019317253e-19
+41,4,cand_drug__Vincristine,Drug: Vincristine,0.0004662240019252087,1.7825479327079972e-19
+41,4,cand_drug__Brigatinib,Drug: Brigatinib,0.00039644253959641903,3.532488281281092e-19
+41,4,cand_drug__Ceritinib,Drug: Ceritinib,0.00038401644341380675,3.3477119711833118e-19
+41,4,cand_drug__Nivolumab,Drug: Nivolumab,0.0003151020440863621,-2.0868853846337528e-19
+41,4,cand_drug__Crizotinib,Drug: Crizotinib,0.000286509049764754,-5.238951851007651e-19
+41,4,prior_egfr_tki_exposed,Prior EGFR-TKI exposure,0.00027671843797883193,-7.60843629814389e-21
+41,4,cand_drug__Emibetuzumab (LY2875358),Drug: Emibetuzumab (LY2875358),0.0002676262888240759,-4.521585000039798e-19
+41,4,prior_io_exposed,Prior immunotherapy exposure,0.00026600982861756675,1.521687259628778e-20
+41,4,cand_drug__Cetuximab,Drug: Cetuximab,0.00025364431840384623,-7.043238173138916e-19
+41,4,cand_drug__Daratumumab,Drug: Daratumumab,0.00024081189916622266,-9.401853425563522e-20
+41,4,cand_drug__Docetaxel,Drug: Docetaxel,0.00015543080864272398,-2.2281849158849965e-20
+41,4,cand_drug__Cyclophosphamide,Drug: Cyclophosphamide,0.00013407719002850907,-1.097788665875047e-19
+41,4,cand_drug__Onartuzumab (MetMAb),Drug: Onartuzumab (MetMAb),0.00011465764399863664,1.4564720913589733e-19
+41,4,cand_drug__Bavituximab,Drug: Bavituximab,9.994681289350549e-05,1.9999318269406797e-19
+41,4,cand_drug__Abemaciclib,Drug: Abemaciclib,8.439245565636922e-05,5.695458028896284e-19
+41,4,prior_alk_inhibitor_exposed,Prior ALK-inhibitor exposure,6.0337916307778204e-05,1.4129953125124368e-20
+41,4,cand_drug__Capmatinib,Drug: Capmatinib,0.0,0.0
+41,4,cand_drug__Demcizumab,Drug: Demcizumab,0.0,0.0
+41,4,cand_drug__Dabrafenib,Drug: Dabrafenib,0.0,0.0
+41,4,cand_drug__Custirsen(OGX-011),Drug: Custirsen(OGX-011),0.0,0.0
+41,4,cand_drug__Irvalec,Drug: Irvalec,0.0,0.0
+41,4,cand_drug__Ganetespib,Drug: Ganetespib,0.0,0.0
+41,4,cand_drug__Irinotecan,Drug: Irinotecan,0.0,0.0
+41,4,cand_drug__Lorlatinib,Drug: Lorlatinib,0.0,0.0
+41,4,cand_drug__Everolimus,Drug: Everolimus,0.0,0.0
+41,4,cand_drug__Prexasertib(LY2606368),Drug: Prexasertib(LY2606368),0.0,0.0
+41,4,cand_drug__PM060184,Drug: PM060184,0.0,0.0
+41,4,cand_drug__Olaparib,Drug: Olaparib,0.0,0.0
+41,4,cand_drug__Temozolomide,Drug: Temozolomide,0.0,0.0
+41,4,cand_drug__Trametinib,Drug: Trametinib,0.0,0.0
+41,4,cand_drug__Topotecan,Drug: Topotecan,0.0,0.0
+41,4,cand_drug__Veliparib(ABT-888),Drug: Veliparib(ABT-888),0.0,0.0
+41,4,cand_drug__Vadimezan (ASA404),Drug: Vadimezan (ASA404),0.0,0.0

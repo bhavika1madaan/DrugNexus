@@ -1,0 +1,20 @@
+metric,value
+total_objective_response_decision_points,593
+points_with_observed_regimen_in_candidate_set,296
+non_exploratory_points_headline_validation,279
+exploratory_points_excluded,17
+points_observed_regimen_NOT_in_candidate_set,297
+--- by decision_line (non-exploratory) ---,
+line_2_points,224
+line_2_success,94
+line_2_failure,130
+line_3_points,55
+line_3_success,36
+line_3_failure,19
+histology::Adenocarcinoma,170
+histology::Adenosquamous,2
+histology::Large cell carcinoma,12
+histology::NOS/Undifferentiated,11
+histology::Other,2
+histology::Sarcomatoid,1
+histology::Squamous,81

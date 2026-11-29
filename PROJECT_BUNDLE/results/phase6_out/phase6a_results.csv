@@ -1,0 +1,4 @@
+metric,value
+KG_only_AUROC_distmult,0.499
+KG_only_AUPRC_distmult,0.465
+n,593.0

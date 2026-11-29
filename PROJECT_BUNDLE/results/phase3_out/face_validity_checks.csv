@@ -1,0 +1,6 @@
+check,n,mean_percentile,exploratory
+EGFR-TKI best-percentile when EGFR+ (line 2+ next-line setting),75,0.404,0
+EGFR-TKI best-percentile when EGFR-neg/untested,382,0.427,0
+EGFR-TKI percentile when EGFR+ AND prior-TKI progression (should be LOW),36,0.42,0
+EGFR-TKI percentile when EGFR+ AND TKI-naive (compatible),52,0.386,0
+"ALK-inhibitor best-percentile when ALK+ (EXPLORATORY, small n)",0,,1

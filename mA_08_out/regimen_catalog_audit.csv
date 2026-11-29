@@ -1,0 +1,212 @@
+candidate_exact_regimen,frequency,classes
+Gefitinib,93,EGFR-TKI
+Daratumumab,88,Single-agent-chemo
+Atezolizumab,86,Immunotherapy
+Capecitabine,86,Single-agent-chemo
+Gemcitabine,85,Single-agent-chemo
+Durvalumab (MEDI4736),82,Immunotherapy
+Nintedanib,79,Single-agent-chemo
+Pemetrexed,79,Single-agent-chemo
+Trabectidina,78,Single-agent-chemo
+Osimertinib,75,Multi-agent-chemo
+Afatinib,75,EGFR-TKI
+Bevacizumab,74,Single-agent-chemo
+Vinorelbine,73,Single-agent-chemo
+Ipilimumab,72,Immunotherapy
+Erlotinib,66,EGFR-TKI
+Pembrolizumab,61,Immunotherapy
+Docetaxel,56,Single-agent-chemo
+Paclitaxel,54,Single-agent-chemo
+Nivolumab,27,Immunotherapy
+Alectinib,22,ALK-inhibitor
+Ceritinib,20,ALK-inhibitor
+Gemcitabine+Necitumumab,18,Platinum-doublet
+Gemcitabine+Vinorelbine,18,Platinum-doublet
+Brigatinib,17,ALK-inhibitor
+Cisplatin+Etoposide VP16,16,Platinum-doublet
+Gefitinib+Pemetrexed,16,Platinum-doublet
+Cisplatin+Necitumumab,15,Platinum-doublet
+Erlotinib+Etoposide VP16,15,Platinum-doublet
+Etoposide VP16+Pemetrexed,15,Platinum-doublet
+Crizotinib,15,ALK-inhibitor
+Erlotinib+Pemetrexed,14,Platinum-doublet
+Carboplatin+Necitumumab,14,Platinum-doublet
+Etoposide VP16+Necitumumab,13,Platinum-doublet
+Gefitinib+Gemcitabine,13,Platinum-doublet
+Etoposide VP16+Paclitaxel,13,Platinum-doublet
+Carboplatin+Etoposide VP16,13,Platinum-doublet
+Gemcitabine+Pemetrexed,12,Platinum-doublet
+Gefitinib+Necitumumab,12,Platinum-doublet
+Necitumumab+Vinorelbine,12,Platinum-doublet
+Erlotinib+Vinorelbine,11,Platinum-doublet
+Erlotinib+Gefitinib,11,Platinum-doublet
+Pemetrexed+Vinorelbine,11,Platinum-doublet
+Paclitaxel+Vinorelbine,11,Platinum-doublet
+Cisplatin+Paclitaxel,11,Platinum-doublet
+Cisplatin+Gemcitabine,11,Platinum-doublet
+Carboplatin+Erlotinib,11,Platinum-doublet
+Carboplatin+Gemcitabine,10,Platinum-doublet
+Cisplatin+Pemetrexed,10,Platinum-doublet
+Gemcitabine+Paclitaxel,10,Platinum-doublet
+Erlotinib+Necitumumab,9,Platinum-doublet
+Paclitaxel+Pemetrexed,9,Platinum-doublet
+Necitumumab+Paclitaxel,9,Platinum-doublet
+Carboplatin+Pemetrexed,9,Platinum-doublet
+Cisplatin+Vinorelbine,9,Platinum-doublet
+Cisplatin+Gefitinib,9,Platinum-doublet
+Carboplatin+Cisplatin,8,Platinum-doublet
+Erlotinib+Paclitaxel,8,Platinum-doublet
+Carboplatin+Vinorelbine,7,Platinum-doublet
+Carboplatin+Gefitinib,7,Platinum-doublet
+Gefitinib+Vinorelbine,7,Platinum-doublet
+Erlotinib+Gemcitabine,7,Platinum-doublet
+Gefitinib+Paclitaxel,7,Platinum-doublet
+Carboplatin+Paclitaxel+Pemetrexed,7,Chemo-immunotherapy
+Etoposide VP16+Vinorelbine,7,Platinum-doublet
+Etoposide VP16+Gemcitabine,6,Platinum-doublet
+Etoposide VP16+Gefitinib,6,Platinum-doublet
+Atezolizumab+Pembrolizumab,5,Immunotherapy
+Necitumumab+Pemetrexed,5,Platinum-doublet
+Atezolizumab+Durvalumab (MEDI4736),5,Immunotherapy
+Carboplatin+Paclitaxel,5,Platinum-doublet
+Paclitaxel+Pembrolizumab+Pemetrexed,4,Chemo-immunotherapy
+Ipilimumab+Pembrolizumab,4,Immunotherapy
+Durvalumab (MEDI4736)+Ipilimumab,4,Immunotherapy
+Nivolumab+Pembrolizumab,4,Immunotherapy
+Atezolizumab+Ipilimumab,4,Immunotherapy
+Bavituximab+Osimertinib,3,Multi-agent-chemo
+Cisplatin+Erlotinib,3,Platinum-doublet
+Nivolumab+Vinorelbine,3,Multi-agent-chemo
+Abemaciclib+Nintedanib,2,Multi-agent-chemo
+Bavituximab+Ipilimumab,2,Multi-agent-chemo
+Bevacizumab+Emibetuzumab (LY2875358),2,Multi-agent-chemo
+Carboplatin+Paclitaxel+Pembrolizumab,2,Chemo-immunotherapy
+Abemaciclib+Osimertinib,2,Multi-agent-chemo
+Ipilimumab+Vinorelbine,2,Multi-agent-chemo
+Gemcitabine+Ipilimumab,2,Multi-agent-chemo
+Nintedanib+Vinorelbine,2,Multi-agent-chemo
+Osimertinib+Pemetrexed,2,Multi-agent-chemo
+Doxorubicin,2,Multi-agent-chemo
+Docetaxel+Pemetrexed,2,Multi-agent-chemo
+Docetaxel+Doxorubicin,2,Multi-agent-chemo
+Daratumumab+Onartuzumab (MetMAb),2,Multi-agent-chemo
+Doxorubicin+Pembrolizumab,2,Multi-agent-chemo
+Doxorubicin+Nivolumab,2,Multi-agent-chemo
+Doxorubicin+Osimertinib,2,Multi-agent-chemo
+Durvalumab (MEDI4736)+Nivolumab,2,Immunotherapy
+Durvalumab (MEDI4736)+Pembrolizumab,2,Immunotherapy
+Osimertinib+Vinorelbine,2,Multi-agent-chemo
+Nintedanib+Osimertinib,2,Multi-agent-chemo
+Paclitaxel+Pembrolizumab,2,Multi-agent-chemo
+Afatinib+Nivolumab,2,Multi-agent-chemo
+Lurbinectedin(PM1183)+Nivolumab,2,Multi-agent-chemo
+Gefitinib+Gemcitabine+Vinorelbine,2,Platinum-doublet
+Cyclophosphamide+Daratumumab,2,Multi-agent-chemo
+Cetuximab+Osimertinib,1,Multi-agent-chemo
+Cetuximab+Nintedanib,1,Multi-agent-chemo
+Cetuximab+Pemetrexed,1,Multi-agent-chemo
+Cisplatin+Erlotinib+Necitumumab,1,Platinum-doublet
+Carboplatin+Gemcitabine+Paclitaxel,1,Platinum-doublet
+Carboplatin+Paclitaxel+Vinorelbine,1,Platinum-doublet
+Carboplatin+Erlotinib+Vinorelbine,1,Platinum-doublet
+Carboplatin+Gefitinib+Pemetrexed,1,Platinum-doublet
+Carboplatin+Pemetrexed+Vinorelbine,1,Platinum-doublet
+Cetuximab,1,Multi-agent-chemo
+Bavituximab+Doxorubicin,1,Multi-agent-chemo
+Atezolizumab+Nivolumab,1,Immunotherapy
+Abemaciclib+Bevacizumab,1,Multi-agent-chemo
+Abemaciclib+Bavituximab,1,Multi-agent-chemo
+Abemaciclib+Afatinib,1,Multi-agent-chemo
+Abemaciclib+Cetuximab,1,Multi-agent-chemo
+Abemaciclib+Gemcitabine,1,Multi-agent-chemo
+Abemaciclib+Erlotinib,1,Multi-agent-chemo
+Abemaciclib+Pembrolizumab,1,Multi-agent-chemo
+Abemaciclib+Doxorubicin,1,Multi-agent-chemo
+Abemaciclib+Pemetrexed,1,Multi-agent-chemo
+Abemaciclib+Vinorelbine,1,Multi-agent-chemo
+Afatinib+Bavituximab,1,Multi-agent-chemo
+Afatinib+Capecitabine+Emibetuzumab (LY2875358),1,Multi-agent-chemo
+Afatinib+Gefitinib,1,Multi-agent-chemo
+Afatinib+Ipilimumab,1,Multi-agent-chemo
+Afatinib+Ipilimumab+Nivolumab,1,Multi-agent-chemo
+Afatinib+Lurbinectedin(PM1183),1,Multi-agent-chemo
+Bevacizumab+Gemcitabine,1,Multi-agent-chemo
+Bevacizumab+Cetuximab,1,Multi-agent-chemo
+Bevacizumab+Capecitabine,1,Multi-agent-chemo
+Bavituximab+Gefitinib+Lurbinectedin(PM1183),1,Multi-agent-chemo
+Bevacizumab+Vincristine,1,Multi-agent-chemo
+Bevacizumab+Pembrolizumab,1,Multi-agent-chemo
+Bevacizumab+Nintedanib,1,Multi-agent-chemo
+Bevacizumab+Paclitaxel,1,Multi-agent-chemo
+Capecitabine+Gemcitabine,1,Multi-agent-chemo
+Capecitabine+Erlotinib,1,Multi-agent-chemo
+Capecitabine+Gemcitabine+Onartuzumab (MetMAb),1,Multi-agent-chemo
+Capecitabine+Ipilimumab,1,Multi-agent-chemo
+Capecitabine+Paclitaxel,1,Multi-agent-chemo
+Capecitabine+Nintedanib+Vincristine,1,Multi-agent-chemo
+Capecitabine+Vinorelbine,1,Multi-agent-chemo
+Carboplatin+Erlotinib+Paclitaxel,1,Platinum-doublet
+Cisplatin+Necitumumab+Vinorelbine,1,Platinum-doublet
+Cisplatin+Etoposide VP16+Pemetrexed,1,Platinum-doublet
+Cetuximab+Docetaxel,1,Multi-agent-chemo
+Cetuximab+Emibetuzumab (LY2875358),1,Multi-agent-chemo
+Etoposide VP16+Gefitinib+Necitumumab,1,Platinum-doublet
+Etoposide VP16+Gefitinib+Gemcitabine,1,Platinum-doublet
+Etoposide VP16+Gemcitabine+Paclitaxel,1,Platinum-doublet
+Doxorubicin+Vinorelbine,1,Multi-agent-chemo
+Emibetuzumab (LY2875358)+Nintedanib,1,Multi-agent-chemo
+Emibetuzumab (LY2875358)+Lurbinectedin(PM1183),1,Multi-agent-chemo
+Emibetuzumab (LY2875358)+Erlotinib,1,Multi-agent-chemo
+Emibetuzumab (LY2875358)+Paclitaxel,1,Multi-agent-chemo
+Emibetuzumab (LY2875358)+Vincristine,1,Multi-agent-chemo
+Erlotinib+Gefitinib+Paclitaxel,1,Platinum-doublet
+Cyclophosphamide+Paclitaxel,1,Multi-agent-chemo
+Cyclophosphamide+Doxorubicin,1,Multi-agent-chemo
+Daratumumab+Vinorelbine,1,Multi-agent-chemo
+Daratumumab+Vincristine,1,Multi-agent-chemo
+Daratumumab+Pemetrexed,1,Multi-agent-chemo
+Daratumumab+Pembrolizumab,1,Multi-agent-chemo
+Daratumumab+Nintedanib,1,Multi-agent-chemo
+Daratumumab+Emibetuzumab (LY2875358),1,Multi-agent-chemo
+Daratumumab+Doxorubicin,1,Multi-agent-chemo
+Docetaxel+Nintedanib,1,Multi-agent-chemo
+Docetaxel+Onartuzumab (MetMAb),1,Multi-agent-chemo
+Docetaxel+Paclitaxel,1,Multi-agent-chemo
+Docetaxel+Lurbinectedin(PM1183),1,Multi-agent-chemo
+Doxorubicin+Emibetuzumab (LY2875358),1,Multi-agent-chemo
+Doxorubicin+Gefitinib,1,Multi-agent-chemo
+Doxorubicin+Erlotinib,1,Multi-agent-chemo
+Doxorubicin+Paclitaxel,1,Multi-agent-chemo
+Doxorubicin+Pemetrexed,1,Multi-agent-chemo
+Cyclophosphamide+Pembrolizumab,1,Multi-agent-chemo
+Cyclophosphamide+Nintedanib,1,Multi-agent-chemo
+Cyclophosphamide+Nivolumab,1,Multi-agent-chemo
+Erlotinib+Nivolumab,1,Multi-agent-chemo
+Erlotinib+Osimertinib,1,Multi-agent-chemo
+Emibetuzumab (LY2875358)+Pemetrexed,1,Multi-agent-chemo
+Erlotinib+Gefitinib+Gemcitabine,1,Platinum-doublet
+Gemcitabine+Pembrolizumab,1,Multi-agent-chemo
+Gefitinib+Osimertinib,1,Multi-agent-chemo
+Gefitinib+Nivolumab,1,Multi-agent-chemo
+Gefitinib+Lurbinectedin(PM1183),1,Multi-agent-chemo
+Gefitinib+Gemcitabine+Paclitaxel,1,Platinum-doublet
+Gemcitabine+Nintedanib,1,Multi-agent-chemo
+Gemcitabine+Paclitaxel+Pemetrexed,1,Platinum-doublet
+Gemcitabine+Onartuzumab (MetMAb),1,Multi-agent-chemo
+Gemcitabine+Nivolumab,1,Multi-agent-chemo
+Lurbinectedin(PM1183)+Paclitaxel,1,Multi-agent-chemo
+Lurbinectedin(PM1183)+Vinorelbine,1,Multi-agent-chemo
+Ipilimumab+Paclitaxel,1,Multi-agent-chemo
+Ipilimumab+Osimertinib,1,Multi-agent-chemo
+Onartuzumab (MetMAb)+Vincristine,1,Multi-agent-chemo
+Nintedanib+Nivolumab,1,Multi-agent-chemo
+Nintedanib+Paclitaxel,1,Multi-agent-chemo
+Nintedanib+Vincristine,1,Multi-agent-chemo
+Nintedanib+Onartuzumab (MetMAb),1,Multi-agent-chemo
+Onartuzumab (MetMAb)+Osimertinib,1,Multi-agent-chemo
+Nivolumab+Vincristine,1,Multi-agent-chemo
+Nivolumab+Paclitaxel,1,Multi-agent-chemo
+Nivolumab+Osimertinib,1,Multi-agent-chemo
+Osimertinib+Paclitaxel,1,Multi-agent-chemo
+Pembrolizumab+Pemetrexed,1,Multi-agent-chemo
+Paclitaxel+Vincristine,1,Multi-agent-chemo

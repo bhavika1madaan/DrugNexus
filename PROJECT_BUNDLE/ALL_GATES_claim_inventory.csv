@@ -1,0 +1,17 @@
+gate,claim,estimate,ci_lo,ci_hi,verdict
+Gate 1,history effect: overall (M5-M4),0.0293,-0.0008,0.0587,includes 0
+Gate 1,history effect: line 2,0.0076,-0.0287,0.0418,includes 0
+Gate 1,history effect: line 3+,0.0702,0.0123,0.128,EXCLUDES 0
+Gate 1b,disease control: overall,-0.0048,-0.0374,0.0286,includes 0
+Gate 1b,disease control: line 3+,0.0458,-0.019,0.1104,includes 0
+Gate 1b,out-of-time (obj resp),0.0477,-0.0103,0.1043,includes 0
+Gate 4,ranking separation AUC (vs 0.50),0.077,0.009,0.144,EXCLUDES 0
+Gate 4,ranking sep AUC line 3+ (vs 0.50),-0.041,-0.202,0.118,includes 0
+Gate 3,symbolic: M6a (+raw DDI counts),-0.0062148699904036,-0.0162040382385165,0.00385591078196,includes 0
+Gate 3,symbolic: M6b (+Horn rules),0.0023077274596718,-0.0059018858890136,0.0104244288776922,includes 0
+Gate 3,symbolic: M6c (+one-hop+Horn),-0.0007654343554357,-0.0124516442322413,0.010560263196653,includes 0
+Gate 3,symbolic: M6d (+two-hop KG paths),-0.0040899328245669,-0.018468584256837,0.0093862855517827,includes 0
+Gate 3,symbolic: M6e (+all symbolic),-0.0049524745236028,-0.0208815527232911,0.011788925744271,includes 0
+Gate 3,symbolic: M7A (+KG score),-0.0151830187817026,-0.0376946591682456,0.0055770464731103,includes 0
+Gate 3,symbolic: M7B (+efficacy rules),-0.0018736005118127,-0.0092441314417171,0.0054945491483563,includes 0
+Gate 3,symbolic: M7C (+KG+rules),-0.0165767947721976,-0.0389465183287568,0.0051372266714298,includes 0

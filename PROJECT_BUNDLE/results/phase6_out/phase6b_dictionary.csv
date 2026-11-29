@@ -1,0 +1,11 @@
+feature,family,description
+rule_egfr_pos_x_egfr_tki,6B clinical efficacy rule,EGFR+ patient given an EGFR-TKI (expected effective)
+rule_egfr_neg_x_egfr_tki,6B clinical efficacy rule,EGFR-negative given an EGFR-TKI (expected ineffective/discordant)
+rule_alk_pos_x_alk_inh,6B clinical efficacy rule,ALK+ patient given an ALK inhibitor (expected effective)
+rule_alk_neg_x_alk_inh,6B clinical efficacy rule,ALK-negative given an ALK inhibitor (discordant)
+rule_nonsquamous_x_pemetrexed,6B clinical efficacy rule,non-squamous histology given Pemetrexed (favoured)
+rule_squamous_x_pemetrexed,6B clinical efficacy rule,squamous given Pemetrexed (not favoured)
+rule_prior_egfr_tki_progressed_x_egfr_tki,6B clinical efficacy rule,reusing EGFR-TKI after prior TKI progression (resistance)
+rule_prior_alk_inh_progressed_x_alk_inh,6B clinical efficacy rule,reusing ALK inhibitor after prior progression (resistance)
+rule_reuse_class_after_prior_progression,6B clinical efficacy rule,reusing a regimen class after any prior progression
+rule_io_any,6B clinical efficacy rule,regimen is/contains immunotherapy

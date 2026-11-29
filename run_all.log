@@ -1,0 +1,33 @@
+FedNS-DDI fixed pipeline
+root=/mnt/c/Users/bhavi/OneDrive/Desktop/CAPSTONE
+python=python3
+seeds=17,29,41 folds=5
+[data] raw inputs absent; using already-frozen CAPSTONE artifacts if present
+=== STEP 0: USING EXISTING FROZEN KG ===
+=== STEP 1: BASELINES ===
+Traceback (most recent call last):
+  File "/mnt/c/Users/bhavi/OneDrive/Desktop/CAPSTONE/mA_01_eval_baselines.py", line 43, in <module>
+    import numpy as np
+ModuleNotFoundError: No module named 'numpy'
+FedNS-DDI fixed pipeline
+root=/mnt/c/Users/bhavi/OneDrive/Desktop/CAPSTONE
+python=python3
+seeds=17,29,41 folds=5
+[data] raw inputs absent; using already-frozen CAPSTONE artifacts if present
+=== STEP 0: USING EXISTING FROZEN KG ===
+=== STEP 1: BASELINES ===
+Traceback (most recent call last):
+  File "/mnt/c/Users/bhavi/OneDrive/Desktop/CAPSTONE/mA_01_eval_baselines.py", line 43, in <module>
+    import numpy as np
+ModuleNotFoundError: No module named 'numpy'
+FedNS-DDI fixed pipeline
+root=/mnt/c/Users/bhavi/OneDrive/Desktop/CAPSTONE
+python=python3
+seeds=17,29,41 folds=5
+[data] raw inputs absent; using already-frozen CAPSTONE artifacts if present
+=== STEP 0: USING EXISTING FROZEN KG ===
+=== STEP 1: BASELINES ===
+Traceback (most recent call last):
+  File "/mnt/c/Users/bhavi/OneDrive/Desktop/CAPSTONE/mA_01_eval_baselines.py", line 43, in <module>
+    import numpy as np
+ModuleNotFoundError: No module named 'numpy'

@@ -1,0 +1,494 @@
+drugA,drugB,drugbank_id_A,drugbank_id_B,interaction_description,interaction_type,direction
+Abemaciclib,Brigatinib,DB12001,DB12267,The excretion of Abemaciclib can be decreased when combined with Brigatinib.,excretion,decrease
+Abemaciclib,Lorlatinib,DB12001,DB12130,The serum concentration of Abemaciclib can be decreased when it is combined with Lorlatinib.,serum_concentration,decrease
+Afatinib,Abemaciclib,DB08916,DB12001,The serum concentration of Abemaciclib can be increased when it is combined with Afatinib.,serum_concentration,increase
+Afatinib,Alectinib,DB08916,DB11363,Alectinib may decrease the excretion rate of Afatinib which could result in a higher serum level.,excretion,decrease
+Afatinib,Brigatinib,DB08916,DB12267,Afatinib may decrease the excretion rate of Brigatinib which could result in a higher serum level.,excretion,decrease
+Afatinib,Capmatinib,DB08916,DB11791,The serum concentration of Afatinib can be increased when it is combined with Capmatinib.,serum_concentration,increase
+Afatinib,Ceritinib,DB08916,DB09063,The serum concentration of Ceritinib can be increased when it is combined with Afatinib.,serum_concentration,increase
+Afatinib,Lorlatinib,DB08916,DB12130,The serum concentration of Afatinib can be decreased when it is combined with Lorlatinib.,serum_concentration,decrease
+Afatinib,Nintedanib,DB08916,DB09079,The serum concentration of Nintedanib can be increased when it is combined with Afatinib.,serum_concentration,increase
+Afatinib,Osimertinib,DB08916,DB09330,The serum concentration of Osimertinib can be increased when it is combined with Afatinib.,serum_concentration,increase
+Alectinib,Abemaciclib,DB11363,DB12001,Alectinib may decrease the excretion rate of Abemaciclib which could result in a higher serum level.,excretion,decrease
+Alectinib,Brigatinib,DB11363,DB12267,Alectinib may decrease the excretion rate of Brigatinib which could result in a higher serum level.,excretion,decrease
+Alectinib,Lorlatinib,DB11363,DB12130,The metabolism of Alectinib can be increased when combined with Lorlatinib.,metabolism,increase
+Atezolizumab,Demcizumab,DB11595,DB12734,The risk or severity of adverse effects can be increased when Atezolizumab is combined with Demcizumab.,other/unknown,increase
+Atezolizumab,Durvalumab (MEDI4736),DB11595,DB11714,The risk or severity of adverse effects can be increased when Atezolizumab is combined with Durvalumab.,other/unknown,increase
+Atezolizumab,Emibetuzumab (LY2875358),DB11595,DB11849,The risk or severity of adverse effects can be increased when Atezolizumab is combined with Emibetuzumab.,other/unknown,increase
+Atezolizumab,Onartuzumab (MetMAb),DB11595,DB11746,The risk or severity of adverse effects can be increased when Atezolizumab is combined with Onartuzumab.,other/unknown,increase
+Bavituximab,Atezolizumab,DB05136,DB11595,The risk or severity of adverse effects can be increased when Bavituximab is combined with Atezolizumab.,other/unknown,increase
+Bavituximab,Daratumumab,DB05136,DB09331,The risk or severity of adverse effects can be increased when Bavituximab is combined with Daratumumab.,other/unknown,increase
+Bavituximab,Demcizumab,DB05136,DB12734,The risk or severity of adverse effects can be increased when Bavituximab is combined with Demcizumab.,other/unknown,increase
+Bavituximab,Durvalumab (MEDI4736),DB05136,DB11714,The risk or severity of adverse effects can be increased when Bavituximab is combined with Durvalumab.,other/unknown,increase
+Bavituximab,Emibetuzumab (LY2875358),DB05136,DB11849,The risk or severity of adverse effects can be increased when Bavituximab is combined with Emibetuzumab.,other/unknown,increase
+Bavituximab,Ipilimumab,DB05136,DB06186,The risk or severity of adverse effects can be increased when Bavituximab is combined with Ipilimumab.,other/unknown,increase
+Bavituximab,Necitumumab,DB05136,DB09559,The risk or severity of adverse effects can be increased when Bavituximab is combined with Necitumumab.,other/unknown,increase
+Bavituximab,Nivolumab,DB05136,DB09035,The risk or severity of adverse effects can be increased when Bavituximab is combined with Nivolumab.,other/unknown,increase
+Bavituximab,Onartuzumab (MetMAb),DB05136,DB11746,The risk or severity of adverse effects can be increased when Bavituximab is combined with Onartuzumab.,other/unknown,increase
+Bavituximab,Pembrolizumab,DB05136,DB09037,The risk or severity of adverse effects can be increased when Bavituximab is combined with Pembrolizumab.,other/unknown,increase
+Bevacizumab,Atezolizumab,DB00112,DB11595,The risk or severity of adverse effects can be increased when Bevacizumab is combined with Atezolizumab.,other/unknown,increase
+Bevacizumab,Bavituximab,DB00112,DB05136,The risk or severity of adverse effects can be increased when Bevacizumab is combined with Bavituximab.,other/unknown,increase
+Bevacizumab,Capecitabine,DB00112,DB01101,The risk or severity of cardiotoxicity can be increased when Bevacizumab is combined with Capecitabine.,other/unknown,increase
+Bevacizumab,Cisplatin,DB00112,DB00515,The risk or severity of cardiotoxicity can be increased when Bevacizumab is combined with Cisplatin.,other/unknown,increase
+Bevacizumab,Cyclophosphamide,DB00112,DB00531,The risk or severity of cardiotoxicity can be increased when Bevacizumab is combined with Cyclophosphamide.,other/unknown,increase
+Bevacizumab,Daratumumab,DB00112,DB09331,The risk or severity of adverse effects can be increased when Bevacizumab is combined with Daratumumab.,other/unknown,increase
+Bevacizumab,Demcizumab,DB00112,DB12734,The risk or severity of adverse effects can be increased when Bevacizumab is combined with Demcizumab.,other/unknown,increase
+Bevacizumab,Docetaxel,DB00112,DB01248,The risk or severity of cardiotoxicity can be increased when Bevacizumab is combined with Docetaxel.,other/unknown,increase
+Bevacizumab,Doxorubicin,DB00112,DB00997,The risk or severity of cardiotoxicity can be increased when Bevacizumab is combined with Doxorubicin.,other/unknown,increase
+Bevacizumab,Durvalumab (MEDI4736),DB00112,DB11714,The risk or severity of adverse effects can be increased when Bevacizumab is combined with Durvalumab.,other/unknown,increase
+Bevacizumab,Emibetuzumab (LY2875358),DB00112,DB11849,The risk or severity of adverse effects can be increased when Bevacizumab is combined with Emibetuzumab.,other/unknown,increase
+Bevacizumab,Etoposide VP16,DB00112,DB00773,The risk or severity of cardiotoxicity can be increased when Bevacizumab is combined with Etoposide.,other/unknown,increase
+Bevacizumab,Ipilimumab,DB00112,DB06186,The risk or severity of adverse effects can be increased when Bevacizumab is combined with Ipilimumab.,other/unknown,increase
+Bevacizumab,Necitumumab,DB00112,DB09559,The risk or severity of adverse effects can be increased when Bevacizumab is combined with Necitumumab.,other/unknown,increase
+Bevacizumab,Nivolumab,DB00112,DB09035,The risk or severity of adverse effects can be increased when Bevacizumab is combined with Nivolumab.,other/unknown,increase
+Bevacizumab,Onartuzumab (MetMAb),DB00112,DB11746,The risk or severity of adverse effects can be increased when Bevacizumab is combined with Onartuzumab.,other/unknown,increase
+Bevacizumab,Paclitaxel,DB00112,DB01229,The risk or severity of cardiotoxicity can be increased when Bevacizumab is combined with Paclitaxel.,other/unknown,increase
+Bevacizumab,Pembrolizumab,DB00112,DB09037,The risk or severity of adverse effects can be increased when Bevacizumab is combined with Pembrolizumab.,other/unknown,increase
+Bevacizumab,Vincristine,DB00112,DB00541,The risk or severity of cardiotoxicity can be increased when Bevacizumab is combined with Vincristine.,other/unknown,increase
+Bevacizumab,Vinorelbine,DB00112,DB00361,The risk or severity of cardiotoxicity can be increased when Bevacizumab is combined with Vinorelbine.,other/unknown,increase
+Capecitabine,Ceritinib,DB01101,DB09063,The metabolism of Capecitabine can be decreased when combined with Ceritinib.,metabolism,decrease
+Capecitabine,Dabrafenib,DB01101,DB08912,The metabolism of Capecitabine can be decreased when combined with Dabrafenib.,metabolism,decrease
+Capecitabine,Docetaxel,DB01101,DB01248,The risk or severity of adverse effects can be increased when Capecitabine is combined with Docetaxel.,other/unknown,increase
+Capecitabine,Everolimus,DB01101,DB01590,The risk or severity of adverse effects can be increased when Capecitabine is combined with Everolimus.,other/unknown,increase
+Capecitabine,Ipilimumab,DB01101,DB06186,Capecitabine may decrease the excretion rate of Ipilimumab which could result in a higher serum level.,excretion,decrease
+Capecitabine,Olaparib,DB01101,DB09074,The risk or severity of adverse effects can be increased when Capecitabine is combined with Olaparib.,other/unknown,increase
+Capecitabine,Paclitaxel,DB01101,DB01229,The risk or severity of adverse effects can be increased when Capecitabine is combined with Paclitaxel.,other/unknown,increase
+Capecitabine,Trabectidina,DB01101,DB05109,The serum concentration of Trabectedin can be increased when it is combined with Capecitabine.,serum_concentration,increase
+Capecitabine,Trametinib,DB01101,DB08911,Capecitabine may decrease the excretion rate of Trametinib which could result in a higher serum level.,excretion,decrease
+Capmatinib,Abemaciclib,DB11791,DB12001,The serum concentration of Abemaciclib can be increased when it is combined with Capmatinib.,serum_concentration,increase
+Capmatinib,Brigatinib,DB11791,DB12267,The serum concentration of Capmatinib can be decreased when it is combined with Brigatinib.,serum_concentration,decrease
+Capmatinib,Lorlatinib,DB11791,DB12130,The serum concentration of Capmatinib can be decreased when it is combined with Lorlatinib.,serum_concentration,decrease
+Carboplatin,Capecitabine,DB00958,DB01101,Capecitabine may increase the nephrotoxic activities of Carboplatin.,other/unknown,increase
+Carboplatin,Docetaxel,DB00958,DB01248,The risk or severity of adverse effects can be increased when Carboplatin is combined with Docetaxel.,other/unknown,increase
+Carboplatin,Doxorubicin,DB00958,DB00997,The risk or severity of adverse effects can be increased when Carboplatin is combined with Doxorubicin.,other/unknown,increase
+Carboplatin,Everolimus,DB00958,DB01590,The risk or severity of adverse effects can be increased when Carboplatin is combined with Everolimus.,other/unknown,increase
+Carboplatin,Ipilimumab,DB00958,DB06186,Carboplatin may decrease the excretion rate of Ipilimumab which could result in a higher serum level.,excretion,decrease
+Carboplatin,Olaparib,DB00958,DB09074,The risk or severity of adverse effects can be increased when Carboplatin is combined with Olaparib.,other/unknown,increase
+Carboplatin,Paclitaxel,DB00958,DB01229,The risk or severity of adverse effects can be increased when Carboplatin is combined with Paclitaxel.,other/unknown,increase
+Carboplatin,Topotecan,DB00958,DB01030,The risk or severity of adverse effects can be increased when Carboplatin is combined with Topotecan.,other/unknown,increase
+Carboplatin,Trabectidina,DB00958,DB05109,The risk or severity of adverse effects can be increased when Carboplatin is combined with Trabectedin.,other/unknown,increase
+Carboplatin,Trametinib,DB00958,DB08911,Carboplatin may decrease the excretion rate of Trametinib which could result in a higher serum level.,excretion,decrease
+Ceritinib,Abemaciclib,DB09063,DB12001,The metabolism of Abemaciclib can be decreased when combined with Ceritinib.,metabolism,decrease
+Ceritinib,Alectinib,DB09063,DB11363,The metabolism of Alectinib can be decreased when combined with Ceritinib.,metabolism,decrease
+Ceritinib,Brigatinib,DB09063,DB12267,The metabolism of Brigatinib can be decreased when combined with Ceritinib.,metabolism,decrease
+Ceritinib,Capmatinib,DB09063,DB11791,The serum concentration of Ceritinib can be increased when it is combined with Capmatinib.,serum_concentration,increase
+Ceritinib,Lorlatinib,DB09063,DB12130,The serum concentration of Ceritinib can be decreased when it is combined with Lorlatinib.,serum_concentration,decrease
+Ceritinib,Nintedanib,DB09063,DB09079,The metabolism of Ceritinib can be decreased when combined with Nintedanib.,metabolism,decrease
+Ceritinib,Olaparib,DB09063,DB09074,The metabolism of Olaparib can be decreased when combined with Ceritinib.,metabolism,decrease
+Ceritinib,Osimertinib,DB09063,DB09330,The metabolism of Osimertinib can be decreased when combined with Ceritinib.,metabolism,decrease
+Cetuximab,Atezolizumab,DB00002,DB11595,The risk or severity of adverse effects can be increased when Cetuximab is combined with Atezolizumab.,other/unknown,increase
+Cetuximab,Bavituximab,DB00002,DB05136,The risk or severity of adverse effects can be increased when Cetuximab is combined with Bavituximab.,other/unknown,increase
+Cetuximab,Bevacizumab,DB00002,DB00112,The risk or severity of adverse effects can be increased when Cetuximab is combined with Bevacizumab.,other/unknown,increase
+Cetuximab,Daratumumab,DB00002,DB09331,The risk or severity of adverse effects can be increased when Cetuximab is combined with Daratumumab.,other/unknown,increase
+Cetuximab,Demcizumab,DB00002,DB12734,The risk or severity of adverse effects can be increased when Cetuximab is combined with Demcizumab.,other/unknown,increase
+Cetuximab,Durvalumab (MEDI4736),DB00002,DB11714,The risk or severity of adverse effects can be increased when Cetuximab is combined with Durvalumab.,other/unknown,increase
+Cetuximab,Emibetuzumab (LY2875358),DB00002,DB11849,The risk or severity of adverse effects can be increased when Cetuximab is combined with Emibetuzumab.,other/unknown,increase
+Cetuximab,Ipilimumab,DB00002,DB06186,The risk or severity of adverse effects can be increased when Cetuximab is combined with Ipilimumab.,other/unknown,increase
+Cetuximab,Necitumumab,DB00002,DB09559,The risk or severity of adverse effects can be increased when Cetuximab is combined with Necitumumab.,other/unknown,increase
+Cetuximab,Nivolumab,DB00002,DB09035,The risk or severity of adverse effects can be increased when Cetuximab is combined with Nivolumab.,other/unknown,increase
+Cetuximab,Onartuzumab (MetMAb),DB00002,DB11746,The risk or severity of adverse effects can be increased when Cetuximab is combined with Onartuzumab.,other/unknown,increase
+Cetuximab,Pembrolizumab,DB00002,DB09037,The risk or severity of adverse effects can be increased when Cetuximab is combined with Pembrolizumab.,other/unknown,increase
+Cisplatin,Capecitabine,DB00515,DB01101,Capecitabine may increase the nephrotoxic activities of Cisplatin.,other/unknown,increase
+Cisplatin,Carboplatin,DB00515,DB00958,The risk or severity of adverse effects can be increased when Cisplatin is combined with Carboplatin.,other/unknown,increase
+Cisplatin,Crizotinib,DB00515,DB08865,The serum concentration of Cisplatin can be increased when it is combined with Crizotinib.,serum_concentration,increase
+Cisplatin,Cyclophosphamide,DB00515,DB00531,The metabolism of Cyclophosphamide can be decreased when combined with Cisplatin.,metabolism,decrease
+Cisplatin,Dabrafenib,DB00515,DB08912,The serum concentration of Cisplatin can be increased when it is combined with Dabrafenib.,serum_concentration,increase
+Cisplatin,Docetaxel,DB00515,DB01248,The risk or severity of adverse effects can be increased when Cisplatin is combined with Docetaxel.,other/unknown,increase
+Cisplatin,Doxorubicin,DB00515,DB00997,The risk or severity of adverse effects can be increased when Cisplatin is combined with Doxorubicin.,other/unknown,increase
+Cisplatin,Etoposide VP16,DB00515,DB00773,The risk or severity of adverse effects can be increased when Cisplatin is combined with Etoposide.,other/unknown,increase
+Cisplatin,Everolimus,DB00515,DB01590,The risk or severity of adverse effects can be increased when Cisplatin is combined with Everolimus.,other/unknown,increase
+Cisplatin,Ipilimumab,DB00515,DB06186,Ipilimumab may decrease the excretion rate of Cisplatin which could result in a higher serum level.,excretion,decrease
+Cisplatin,Irinotecan,DB00515,DB00762,The risk or severity of adverse effects can be increased when Cisplatin is combined with Irinotecan.,other/unknown,increase
+Cisplatin,Olaparib,DB00515,DB09074,The risk or severity of adverse effects can be increased when Cisplatin is combined with Olaparib.,other/unknown,increase
+Cisplatin,Paclitaxel,DB00515,DB01229,The risk or severity of adverse effects can be increased when Cisplatin is combined with Paclitaxel.,other/unknown,increase
+Cisplatin,Pemetrexed,DB00515,DB00642,The risk or severity of adverse effects can be increased when Cisplatin is combined with Pemetrexed.,other/unknown,increase
+Cisplatin,Temozolomide,DB00515,DB00853,The risk or severity of adverse effects can be increased when Cisplatin is combined with Temozolomide.,other/unknown,increase
+Cisplatin,Topotecan,DB00515,DB01030,The risk or severity of adverse effects can be increased when Cisplatin is combined with Topotecan.,other/unknown,increase
+Cisplatin,Trabectidina,DB00515,DB05109,The risk or severity of adverse effects can be increased when Cisplatin is combined with Trabectedin.,other/unknown,increase
+Cisplatin,Trametinib,DB00515,DB08911,Trametinib may decrease the excretion rate of Cisplatin which could result in a higher serum level.,excretion,decrease
+Cisplatin,Vincristine,DB00515,DB00541,The risk or severity of adverse effects can be increased when Cisplatin is combined with Vincristine.,other/unknown,increase
+Crizotinib,Abemaciclib,DB08865,DB12001,The metabolism of Abemaciclib can be decreased when combined with Crizotinib.,metabolism,decrease
+Crizotinib,Afatinib,DB08865,DB08916,The serum concentration of Afatinib can be increased when it is combined with Crizotinib.,serum_concentration,increase
+Crizotinib,Alectinib,DB08865,DB11363,The metabolism of Alectinib can be decreased when combined with Crizotinib.,metabolism,decrease
+Crizotinib,Brigatinib,DB08865,DB12267,The metabolism of Brigatinib can be decreased when combined with Crizotinib.,metabolism,decrease
+Crizotinib,Capmatinib,DB08865,DB11791,The serum concentration of Capmatinib can be increased when it is combined with Crizotinib.,serum_concentration,increase
+Crizotinib,Ceritinib,DB08865,DB09063,Crizotinib may increase the bradycardic activities of Ceritinib.,other/unknown,increase
+Crizotinib,Dabrafenib,DB08865,DB08912,The metabolism of Dabrafenib can be decreased when combined with Crizotinib.,metabolism,decrease
+Crizotinib,Lorlatinib,DB08865,DB12130,The serum concentration of Crizotinib can be decreased when it is combined with Lorlatinib.,serum_concentration,decrease
+Crizotinib,Nintedanib,DB08865,DB09079,The metabolism of Crizotinib can be decreased when combined with Nintedanib.,metabolism,decrease
+Crizotinib,Olaparib,DB08865,DB09074,The metabolism of Olaparib can be decreased when combined with Crizotinib.,metabolism,decrease
+Crizotinib,Osimertinib,DB08865,DB09330,The metabolism of Osimertinib can be decreased when combined with Crizotinib.,metabolism,decrease
+Cyclophosphamide,Abemaciclib,DB00531,DB12001,The metabolism of Abemaciclib can be increased when combined with Cyclophosphamide.,metabolism,increase
+Cyclophosphamide,Alectinib,DB00531,DB11363,The metabolism of Alectinib can be increased when combined with Cyclophosphamide.,metabolism,increase
+Cyclophosphamide,Brigatinib,DB00531,DB12267,The metabolism of Brigatinib can be increased when combined with Cyclophosphamide.,metabolism,increase
+Cyclophosphamide,Capecitabine,DB00531,DB01101,The serum concentration of Cyclophosphamide can be increased when it is combined with Capecitabine.,serum_concentration,increase
+Cyclophosphamide,Capmatinib,DB00531,DB11791,The serum concentration of Capmatinib can be decreased when it is combined with Cyclophosphamide.,serum_concentration,decrease
+Cyclophosphamide,Carboplatin,DB00531,DB00958,The risk or severity of adverse effects can be increased when Cyclophosphamide is combined with Carboplatin.,other/unknown,increase
+Cyclophosphamide,Ceritinib,DB00531,DB09063,The metabolism of Ceritinib can be increased when combined with Cyclophosphamide.,metabolism,increase
+Cyclophosphamide,Crizotinib,DB00531,DB08865,The metabolism of Cyclophosphamide can be decreased when combined with Crizotinib.,metabolism,decrease
+Cyclophosphamide,Dabrafenib,DB00531,DB08912,The serum concentration of Cyclophosphamide can be decreased when it is combined with Dabrafenib.,serum_concentration,decrease
+Cyclophosphamide,Docetaxel,DB00531,DB01248,The metabolism of Docetaxel can be increased when combined with Cyclophosphamide.,metabolism,increase
+Cyclophosphamide,Doxorubicin,DB00531,DB00997,The serum concentration of Doxorubicin can be decreased when it is combined with Cyclophosphamide.,serum_concentration,decrease
+Cyclophosphamide,Etoposide VP16,DB00531,DB00773,The metabolism of Etoposide can be increased when combined with Cyclophosphamide.,metabolism,increase
+Cyclophosphamide,Everolimus,DB00531,DB01590,The metabolism of Everolimus can be increased when combined with Cyclophosphamide.,metabolism,increase
+Cyclophosphamide,Irinotecan,DB00531,DB00762,The metabolism of Irinotecan can be increased when combined with Cyclophosphamide.,metabolism,increase
+Cyclophosphamide,Lorlatinib,DB00531,DB12130,The metabolism of Cyclophosphamide can be increased when combined with Lorlatinib.,metabolism,increase
+Cyclophosphamide,Nintedanib,DB00531,DB09079,The metabolism of Cyclophosphamide can be decreased when combined with Nintedanib.,metabolism,decrease
+Cyclophosphamide,Olaparib,DB00531,DB09074,The metabolism of Olaparib can be increased when combined with Cyclophosphamide.,metabolism,increase
+Cyclophosphamide,Osimertinib,DB00531,DB09330,The metabolism of Osimertinib can be increased when combined with Cyclophosphamide.,metabolism,increase
+Cyclophosphamide,Paclitaxel,DB00531,DB01229,The metabolism of Paclitaxel can be increased when combined with Cyclophosphamide.,metabolism,increase
+Cyclophosphamide,Pemetrexed,DB00531,DB00642,The risk or severity of adverse effects can be increased when Cyclophosphamide is combined with Pemetrexed.,other/unknown,increase
+Cyclophosphamide,Temozolomide,DB00531,DB00853,The risk or severity of adverse effects can be increased when Cyclophosphamide is combined with Temozolomide.,other/unknown,increase
+Cyclophosphamide,Topotecan,DB00531,DB01030,The risk or severity of adverse effects can be increased when Cyclophosphamide is combined with Topotecan.,other/unknown,increase
+Cyclophosphamide,Trabectidina,DB00531,DB05109,The metabolism of Trabectedin can be increased when combined with Cyclophosphamide.,metabolism,increase
+Cyclophosphamide,Vincristine,DB00531,DB00541,The metabolism of Vincristine can be increased when combined with Cyclophosphamide.,metabolism,increase
+Dabrafenib,Abemaciclib,DB08912,DB12001,The serum concentration of Abemaciclib can be decreased when it is combined with Dabrafenib.,serum_concentration,decrease
+Dabrafenib,Afatinib,DB08912,DB08916,The serum concentration of Dabrafenib can be increased when it is combined with Afatinib.,serum_concentration,increase
+Dabrafenib,Alectinib,DB08912,DB11363,The metabolism of Alectinib can be increased when combined with Dabrafenib.,metabolism,increase
+Dabrafenib,Brigatinib,DB08912,DB12267,The serum concentration of Brigatinib can be decreased when it is combined with Dabrafenib.,serum_concentration,decrease
+Dabrafenib,Capmatinib,DB08912,DB11791,The serum concentration of Capmatinib can be decreased when it is combined with Dabrafenib.,serum_concentration,decrease
+Dabrafenib,Ceritinib,DB08912,DB09063,The serum concentration of Ceritinib can be decreased when it is combined with Dabrafenib.,serum_concentration,decrease
+Dabrafenib,Lorlatinib,DB08912,DB12130,The serum concentration of Lorlatinib can be decreased when it is combined with Dabrafenib.,serum_concentration,decrease
+Dabrafenib,Lurbinectedin(PM1183),DB08912,DB12674,The serum concentration of Lurbinectedin can be decreased when it is combined with Dabrafenib.,serum_concentration,decrease
+Dabrafenib,Nintedanib,DB08912,DB09079,The serum concentration of Nintedanib can be decreased when it is combined with Dabrafenib.,serum_concentration,decrease
+Dabrafenib,Olaparib,DB08912,DB09074,The serum concentration of Olaparib can be decreased when it is combined with Dabrafenib.,serum_concentration,decrease
+Dabrafenib,Osimertinib,DB08912,DB09330,The serum concentration of Osimertinib can be decreased when it is combined with Dabrafenib.,serum_concentration,decrease
+Daratumumab,Atezolizumab,DB09331,DB11595,The risk or severity of adverse effects can be increased when Daratumumab is combined with Atezolizumab.,other/unknown,increase
+Daratumumab,Demcizumab,DB09331,DB12734,The risk or severity of adverse effects can be increased when Daratumumab is combined with Demcizumab.,other/unknown,increase
+Daratumumab,Durvalumab (MEDI4736),DB09331,DB11714,The risk or severity of adverse effects can be increased when Daratumumab is combined with Durvalumab.,other/unknown,increase
+Daratumumab,Emibetuzumab (LY2875358),DB09331,DB11849,The risk or severity of adverse effects can be increased when Daratumumab is combined with Emibetuzumab.,other/unknown,increase
+Daratumumab,Necitumumab,DB09331,DB09559,The risk or severity of adverse effects can be increased when Daratumumab is combined with Necitumumab.,other/unknown,increase
+Daratumumab,Onartuzumab (MetMAb),DB09331,DB11746,The risk or severity of adverse effects can be increased when Daratumumab is combined with Onartuzumab.,other/unknown,increase
+Docetaxel,Abemaciclib,DB01248,DB12001,The serum concentration of Abemaciclib can be increased when it is combined with Docetaxel.,serum_concentration,increase
+Docetaxel,Alectinib,DB01248,DB11363,The serum concentration of Alectinib can be increased when it is combined with Docetaxel.,serum_concentration,increase
+Docetaxel,Brigatinib,DB01248,DB12267,The serum concentration of Brigatinib can be increased when it is combined with Docetaxel.,serum_concentration,increase
+Docetaxel,Ceritinib,DB01248,DB09063,The metabolism of Docetaxel can be decreased when combined with Ceritinib.,metabolism,decrease
+Docetaxel,Crizotinib,DB01248,DB08865,The metabolism of Docetaxel can be decreased when combined with Crizotinib.,metabolism,decrease
+Docetaxel,Dabrafenib,DB01248,DB08912,The serum concentration of Docetaxel can be decreased when it is combined with Dabrafenib.,serum_concentration,decrease
+Docetaxel,Everolimus,DB01248,DB01590,The serum concentration of Everolimus can be increased when it is combined with Docetaxel.,serum_concentration,increase
+Docetaxel,Lorlatinib,DB01248,DB12130,The metabolism of Docetaxel can be increased when combined with Lorlatinib.,metabolism,increase
+Docetaxel,Nintedanib,DB01248,DB09079,The metabolism of Docetaxel can be decreased when combined with Nintedanib.,metabolism,decrease
+Docetaxel,Olaparib,DB01248,DB09074,The metabolism of Docetaxel can be decreased when combined with Olaparib.,metabolism,decrease
+Docetaxel,Osimertinib,DB01248,DB09330,The serum concentration of Osimertinib can be increased when it is combined with Docetaxel.,serum_concentration,increase
+Docetaxel,Trabectidina,DB01248,DB05109,The serum concentration of Trabectedin can be increased when it is combined with Docetaxel.,serum_concentration,increase
+Doxorubicin,Abemaciclib,DB00997,DB12001,The serum concentration of Abemaciclib can be increased when it is combined with Doxorubicin.,serum_concentration,increase
+Doxorubicin,Afatinib,DB00997,DB08916,The serum concentration of Doxorubicin can be increased when it is combined with Afatinib.,serum_concentration,increase
+Doxorubicin,Alectinib,DB00997,DB11363,The serum concentration of Alectinib can be increased when it is combined with Doxorubicin.,serum_concentration,increase
+Doxorubicin,Brigatinib,DB00997,DB12267,The serum concentration of Doxorubicin can be decreased when it is combined with Brigatinib.,serum_concentration,decrease
+Doxorubicin,Capecitabine,DB00997,DB01101,The risk or severity of adverse effects can be increased when Doxorubicin is combined with Capecitabine.,other/unknown,increase
+Doxorubicin,Capmatinib,DB00997,DB11791,The serum concentration of Doxorubicin can be increased when it is combined with Capmatinib.,serum_concentration,increase
+Doxorubicin,Ceritinib,DB00997,DB09063,The serum concentration of Doxorubicin can be increased when it is combined with Ceritinib.,serum_concentration,increase
+Doxorubicin,Crizotinib,DB00997,DB08865,The metabolism of Doxorubicin can be decreased when combined with Crizotinib.,metabolism,decrease
+Doxorubicin,Dabrafenib,DB00997,DB08912,The serum concentration of Doxorubicin can be decreased when it is combined with Dabrafenib.,serum_concentration,decrease
+Doxorubicin,Docetaxel,DB00997,DB01248,The serum concentration of Doxorubicin can be increased when it is combined with Docetaxel.,serum_concentration,increase
+Doxorubicin,Everolimus,DB00997,DB01590,The serum concentration of Doxorubicin can be increased when it is combined with Everolimus.,serum_concentration,increase
+Doxorubicin,Lorlatinib,DB00997,DB12130,The serum concentration of Doxorubicin can be decreased when it is combined with Lorlatinib.,serum_concentration,decrease
+Doxorubicin,Nintedanib,DB00997,DB09079,The metabolism of Doxorubicin can be decreased when combined with Nintedanib.,metabolism,decrease
+Doxorubicin,Olaparib,DB00997,DB09074,The serum concentration of Doxorubicin can be increased when it is combined with Olaparib.,serum_concentration,increase
+Doxorubicin,Osimertinib,DB00997,DB09330,The serum concentration of Osimertinib can be increased when it is combined with Doxorubicin.,serum_concentration,increase
+Doxorubicin,Paclitaxel,DB00997,DB01229,The serum concentration of Doxorubicin can be increased when it is combined with Paclitaxel.,serum_concentration,increase
+Doxorubicin,Topotecan,DB00997,DB01030,The serum concentration of Doxorubicin can be increased when it is combined with Topotecan.,serum_concentration,increase
+Doxorubicin,Trabectidina,DB00997,DB05109,The serum concentration of Trabectedin can be increased when it is combined with Doxorubicin.,serum_concentration,increase
+Durvalumab (MEDI4736),Demcizumab,DB11714,DB12734,The risk or severity of adverse effects can be increased when Durvalumab is combined with Demcizumab.,other/unknown,increase
+Durvalumab (MEDI4736),Emibetuzumab (LY2875358),DB11714,DB11849,The risk or severity of adverse effects can be increased when Durvalumab is combined with Emibetuzumab.,other/unknown,increase
+Durvalumab (MEDI4736),Onartuzumab (MetMAb),DB11714,DB11746,The risk or severity of adverse effects can be increased when Durvalumab is combined with Onartuzumab.,other/unknown,increase
+Emibetuzumab (LY2875358),Demcizumab,DB11849,DB12734,The risk or severity of adverse effects can be increased when Emibetuzumab is combined with Demcizumab.,other/unknown,increase
+Erlotinib,Abemaciclib,DB00530,DB12001,The serum concentration of Abemaciclib can be increased when it is combined with Erlotinib.,serum_concentration,increase
+Erlotinib,Afatinib,DB00530,DB08916,Erlotinib may decrease the excretion rate of Afatinib which could result in a higher serum level.,excretion,decrease
+Erlotinib,Alectinib,DB00530,DB11363,The serum concentration of Alectinib can be increased when it is combined with Erlotinib.,serum_concentration,increase
+Erlotinib,Brigatinib,DB00530,DB12267,The serum concentration of Erlotinib can be decreased when it is combined with Brigatinib.,serum_concentration,decrease
+Erlotinib,Capecitabine,DB00530,DB01101,The serum concentration of Erlotinib can be increased when it is combined with Capecitabine.,serum_concentration,increase
+Erlotinib,Capmatinib,DB00530,DB11791,The serum concentration of Erlotinib can be increased when it is combined with Capmatinib.,serum_concentration,increase
+Erlotinib,Ceritinib,DB00530,DB09063,The metabolism of Erlotinib can be decreased when combined with Ceritinib.,metabolism,decrease
+Erlotinib,Crizotinib,DB00530,DB08865,The metabolism of Erlotinib can be decreased when combined with Crizotinib.,metabolism,decrease
+Erlotinib,Cyclophosphamide,DB00530,DB00531,The serum concentration of Erlotinib can be decreased when it is combined with Cyclophosphamide.,serum_concentration,decrease
+Erlotinib,Dabrafenib,DB00530,DB08912,The serum concentration of Erlotinib can be decreased when it is combined with Dabrafenib.,serum_concentration,decrease
+Erlotinib,Docetaxel,DB00530,DB01248,The serum concentration of Docetaxel can be increased when it is combined with Erlotinib.,serum_concentration,increase
+Erlotinib,Doxorubicin,DB00530,DB00997,The serum concentration of Doxorubicin can be increased when it is combined with Erlotinib.,serum_concentration,increase
+Erlotinib,Etoposide VP16,DB00530,DB00773,The serum concentration of Erlotinib can be decreased when it is combined with Etoposide.,serum_concentration,decrease
+Erlotinib,Everolimus,DB00530,DB01590,The serum concentration of Everolimus can be increased when it is combined with Erlotinib.,serum_concentration,increase
+Erlotinib,Irinotecan,DB00530,DB00762,The risk or severity of neutropenia can be increased when Erlotinib is combined with Irinotecan.,other/unknown,increase
+Erlotinib,Lorlatinib,DB00530,DB12130,The serum concentration of Erlotinib can be decreased when it is combined with Lorlatinib.,serum_concentration,decrease
+Erlotinib,Nintedanib,DB00530,DB09079,The metabolism of Erlotinib can be decreased when combined with Nintedanib.,metabolism,decrease
+Erlotinib,Olaparib,DB00530,DB09074,The metabolism of Erlotinib can be decreased when combined with Olaparib.,metabolism,decrease
+Erlotinib,Osimertinib,DB00530,DB09330,The serum concentration of Erlotinib can be decreased when it is combined with Osimertinib.,serum_concentration,decrease
+Erlotinib,Paclitaxel,DB00530,DB01229,The serum concentration of Erlotinib can be decreased when it is combined with Paclitaxel.,serum_concentration,decrease
+Erlotinib,Pemetrexed,DB00530,DB00642,The metabolism of Pemetrexed can be decreased when combined with Erlotinib.,metabolism,decrease
+Erlotinib,Topotecan,DB00530,DB01030,Erlotinib may decrease the excretion rate of Topotecan which could result in a higher serum level.,excretion,decrease
+Erlotinib,Trabectidina,DB00530,DB05109,The serum concentration of Trabectedin can be increased when it is combined with Erlotinib.,serum_concentration,increase
+Erlotinib,Vadimezan (ASA404),DB00530,DB06235,The metabolism of Vadimezan can be decreased when combined with Erlotinib.,metabolism,decrease
+Erlotinib,Vincristine,DB00530,DB00541,The serum concentration of Vincristine can be increased when it is combined with Erlotinib.,serum_concentration,increase
+Etoposide VP16,Abemaciclib,DB00773,DB12001,Abemaciclib may decrease the excretion rate of Etoposide which could result in a higher serum level.,excretion,decrease
+Etoposide VP16,Afatinib,DB00773,DB08916,The serum concentration of Etoposide can be increased when it is combined with Afatinib.,serum_concentration,increase
+Etoposide VP16,Alectinib,DB00773,DB11363,Alectinib may decrease the excretion rate of Etoposide which could result in a higher serum level.,excretion,decrease
+Etoposide VP16,Brigatinib,DB00773,DB12267,Brigatinib may decrease the excretion rate of Etoposide which could result in a higher serum level.,excretion,decrease
+Etoposide VP16,Capecitabine,DB00773,DB01101,The risk or severity of adverse effects can be increased when Etoposide is combined with Capecitabine.,other/unknown,increase
+Etoposide VP16,Capmatinib,DB00773,DB11791,The serum concentration of Capmatinib can be decreased when it is combined with Etoposide.,serum_concentration,decrease
+Etoposide VP16,Carboplatin,DB00773,DB00958,The risk or severity of adverse effects can be increased when Etoposide is combined with Carboplatin.,other/unknown,increase
+Etoposide VP16,Ceritinib,DB00773,DB09063,The metabolism of Etoposide can be decreased when combined with Ceritinib.,metabolism,decrease
+Etoposide VP16,Crizotinib,DB00773,DB08865,The metabolism of Etoposide can be decreased when combined with Crizotinib.,metabolism,decrease
+Etoposide VP16,Dabrafenib,DB00773,DB08912,The serum concentration of Etoposide can be decreased when it is combined with Dabrafenib.,serum_concentration,decrease
+Etoposide VP16,Docetaxel,DB00773,DB01248,The serum concentration of Etoposide can be increased when it is combined with Docetaxel.,serum_concentration,increase
+Etoposide VP16,Doxorubicin,DB00773,DB00997,The serum concentration of Doxorubicin can be increased when it is combined with Etoposide.,serum_concentration,increase
+Etoposide VP16,Everolimus,DB00773,DB01590,The serum concentration of Etoposide can be increased when it is combined with Everolimus.,serum_concentration,increase
+Etoposide VP16,Lorlatinib,DB00773,DB12130,The serum concentration of Etoposide can be decreased when it is combined with Lorlatinib.,serum_concentration,decrease
+Etoposide VP16,Nintedanib,DB00773,DB09079,The metabolism of Etoposide can be decreased when combined with Nintedanib.,metabolism,decrease
+Etoposide VP16,Olaparib,DB00773,DB09074,The metabolism of Etoposide can be decreased when combined with Olaparib.,metabolism,decrease
+Etoposide VP16,Osimertinib,DB00773,DB09330,The serum concentration of Etoposide can be decreased when it is combined with Osimertinib.,serum_concentration,decrease
+Etoposide VP16,Paclitaxel,DB00773,DB01229,The metabolism of Etoposide can be increased when combined with Paclitaxel.,metabolism,increase
+Etoposide VP16,Temozolomide,DB00773,DB00853,The risk or severity of adverse effects can be increased when Etoposide is combined with Temozolomide.,other/unknown,increase
+Etoposide VP16,Topotecan,DB00773,DB01030,The risk or severity of adverse effects can be increased when Etoposide is combined with Topotecan.,other/unknown,increase
+Etoposide VP16,Trabectidina,DB00773,DB05109,The risk or severity of adverse effects can be increased when Etoposide is combined with Trabectedin.,other/unknown,increase
+Etoposide VP16,Vadimezan (ASA404),DB00773,DB06235,The metabolism of Vadimezan can be decreased when combined with Etoposide.,metabolism,decrease
+Everolimus,Abemaciclib,DB01590,DB12001,The serum concentration of Abemaciclib can be increased when it is combined with Everolimus.,serum_concentration,increase
+Everolimus,Afatinib,DB01590,DB08916,The serum concentration of Afatinib can be increased when it is combined with Everolimus.,serum_concentration,increase
+Everolimus,Capmatinib,DB01590,DB11791,The serum concentration of Everolimus can be increased when it is combined with Capmatinib.,serum_concentration,increase
+Everolimus,Ceritinib,DB01590,DB09063,The serum concentration of Ceritinib can be increased when it is combined with Everolimus.,serum_concentration,increase
+Everolimus,Crizotinib,DB01590,DB08865,The metabolism of Everolimus can be decreased when combined with Crizotinib.,metabolism,decrease
+Everolimus,Dabrafenib,DB01590,DB08912,The serum concentration of Everolimus can be decreased when it is combined with Dabrafenib.,serum_concentration,decrease
+Everolimus,Lorlatinib,DB01590,DB12130,The serum concentration of Everolimus can be decreased when it is combined with Lorlatinib.,serum_concentration,decrease
+Everolimus,Nintedanib,DB01590,DB09079,The metabolism of Everolimus can be decreased when combined with Nintedanib.,metabolism,decrease
+Everolimus,Olaparib,DB01590,DB09074,The metabolism of Everolimus can be decreased when combined with Olaparib.,metabolism,decrease
+Everolimus,Osimertinib,DB01590,DB09330,The serum concentration of Osimertinib can be increased when it is combined with Everolimus.,serum_concentration,increase
+Everolimus,Trabectidina,DB01590,DB05109,The metabolism of Trabectedin can be decreased when combined with Everolimus.,metabolism,decrease
+Gefitinib,Abemaciclib,DB00317,DB12001,Gefitinib may decrease the excretion rate of Abemaciclib which could result in a higher serum level.,excretion,decrease
+Gefitinib,Afatinib,DB00317,DB08916,Gefitinib may decrease the excretion rate of Afatinib which could result in a higher serum level.,excretion,decrease
+Gefitinib,Alectinib,DB00317,DB11363,Alectinib may decrease the excretion rate of Gefitinib which could result in a higher serum level.,excretion,decrease
+Gefitinib,Brigatinib,DB00317,DB12267,Gefitinib may decrease the excretion rate of Brigatinib which could result in a higher serum level.,excretion,decrease
+Gefitinib,Capmatinib,DB00317,DB11791,The serum concentration of Gefitinib can be increased when it is combined with Capmatinib.,serum_concentration,increase
+Gefitinib,Crizotinib,DB00317,DB08865,The metabolism of Crizotinib can be decreased when combined with Gefitinib.,metabolism,decrease
+Gefitinib,Cyclophosphamide,DB00317,DB00531,The metabolism of Cyclophosphamide can be decreased when combined with Gefitinib.,metabolism,decrease
+Gefitinib,Dabrafenib,DB00317,DB08912,The serum concentration of Gefitinib can be decreased when it is combined with Dabrafenib.,serum_concentration,decrease
+Gefitinib,Docetaxel,DB00317,DB01248,The metabolism of Docetaxel can be decreased when combined with Gefitinib.,metabolism,decrease
+Gefitinib,Doxorubicin,DB00317,DB00997,The serum concentration of Doxorubicin can be increased when it is combined with Gefitinib.,serum_concentration,increase
+Gefitinib,Erlotinib,DB00317,DB00530,The metabolism of Erlotinib can be decreased when combined with Gefitinib.,metabolism,decrease
+Gefitinib,Etoposide VP16,DB00317,DB00773,The metabolism of Etoposide can be decreased when combined with Gefitinib.,metabolism,decrease
+Gefitinib,Everolimus,DB00317,DB01590,The metabolism of Gefitinib can be decreased when combined with Everolimus.,metabolism,decrease
+Gefitinib,Irinotecan,DB00317,DB00762,Gefitinib may decrease the excretion rate of Irinotecan which could result in a higher serum level.,excretion,decrease
+Gefitinib,Lorlatinib,DB00317,DB12130,The metabolism of Lorlatinib can be decreased when combined with Gefitinib.,metabolism,decrease
+Gefitinib,Olaparib,DB00317,DB09074,The metabolism of Olaparib can be decreased when combined with Gefitinib.,metabolism,decrease
+Gefitinib,Osimertinib,DB00317,DB09330,Gefitinib may decrease the excretion rate of Osimertinib which could result in a higher serum level.,excretion,decrease
+Gefitinib,Paclitaxel,DB00317,DB01229,The metabolism of Paclitaxel can be decreased when combined with Gefitinib.,metabolism,decrease
+Gefitinib,Topotecan,DB00317,DB01030,Gefitinib may decrease the excretion rate of Topotecan which could result in a higher serum level.,excretion,decrease
+Gefitinib,Trabectidina,DB00317,DB05109,The metabolism of Trabectedin can be decreased when combined with Gefitinib.,metabolism,decrease
+Gefitinib,Vincristine,DB00317,DB00541,The metabolism of Vincristine can be decreased when combined with Gefitinib.,metabolism,decrease
+Gefitinib,Vinorelbine,DB00317,DB00361,Gefitinib may increase the neutropenic activities of Vinorelbine.,other/unknown,increase
+Gemcitabine,Abemaciclib,DB00441,DB12001,The serum concentration of Abemaciclib can be increased when it is combined with Gemcitabine.,serum_concentration,increase
+Gemcitabine,Afatinib,DB00441,DB08916,The serum concentration of Gemcitabine can be increased when it is combined with Afatinib.,serum_concentration,increase
+Gemcitabine,Capecitabine,DB00441,DB01101,The serum concentration of Capecitabine can be increased when it is combined with Gemcitabine.,serum_concentration,increase
+Gemcitabine,Capmatinib,DB00441,DB11791,The serum concentration of Gemcitabine can be increased when it is combined with Capmatinib.,serum_concentration,increase
+Gemcitabine,Carboplatin,DB00441,DB00958,The risk or severity of adverse effects can be increased when Gemcitabine is combined with Carboplatin.,other/unknown,increase
+Gemcitabine,Ceritinib,DB00441,DB09063,The serum concentration of Ceritinib can be increased when it is combined with Gemcitabine.,serum_concentration,increase
+Gemcitabine,Cisplatin,DB00441,DB00515,The risk or severity of adverse effects can be increased when Gemcitabine is combined with Cisplatin.,other/unknown,increase
+Gemcitabine,Crizotinib,DB00441,DB08865,The serum concentration of Gemcitabine can be increased when it is combined with Crizotinib.,serum_concentration,increase
+Gemcitabine,Cyclophosphamide,DB00441,DB00531,The risk or severity of adverse effects can be increased when Gemcitabine is combined with Cyclophosphamide.,other/unknown,increase
+Gemcitabine,Dabrafenib,DB00441,DB08912,The serum concentration of Dabrafenib can be increased when it is combined with Gemcitabine.,serum_concentration,increase
+Gemcitabine,Docetaxel,DB00441,DB01248,The risk or severity of adverse effects can be increased when Gemcitabine is combined with Docetaxel.,other/unknown,increase
+Gemcitabine,Doxorubicin,DB00441,DB00997,The risk or severity of adverse effects can be increased when Gemcitabine is combined with Doxorubicin.,other/unknown,increase
+Gemcitabine,Etoposide VP16,DB00441,DB00773,The risk or severity of adverse effects can be increased when Gemcitabine is combined with Etoposide.,other/unknown,increase
+Gemcitabine,Everolimus,DB00441,DB01590,The serum concentration of Gemcitabine can be increased when it is combined with Everolimus.,serum_concentration,increase
+Gemcitabine,Ipilimumab,DB00441,DB06186,Gemcitabine may decrease the excretion rate of Ipilimumab which could result in a higher serum level.,excretion,decrease
+Gemcitabine,Irinotecan,DB00441,DB00762,The risk or severity of adverse effects can be increased when Gemcitabine is combined with Irinotecan.,other/unknown,increase
+Gemcitabine,Lorlatinib,DB00441,DB12130,The serum concentration of Gemcitabine can be decreased when it is combined with Lorlatinib.,serum_concentration,decrease
+Gemcitabine,Nintedanib,DB00441,DB09079,The serum concentration of Gemcitabine can be increased when it is combined with Nintedanib.,serum_concentration,increase
+Gemcitabine,Olaparib,DB00441,DB09074,The risk or severity of adverse effects can be increased when Gemcitabine is combined with Olaparib.,other/unknown,increase
+Gemcitabine,Osimertinib,DB00441,DB09330,The serum concentration of Osimertinib can be increased when it is combined with Gemcitabine.,serum_concentration,increase
+Gemcitabine,Paclitaxel,DB00441,DB01229,The risk or severity of adverse effects can be increased when Gemcitabine is combined with Paclitaxel.,other/unknown,increase
+Gemcitabine,Pemetrexed,DB00441,DB00642,The risk or severity of adverse effects can be increased when Gemcitabine is combined with Pemetrexed.,other/unknown,increase
+Gemcitabine,Temozolomide,DB00441,DB00853,The risk or severity of adverse effects can be increased when Gemcitabine is combined with Temozolomide.,other/unknown,increase
+Gemcitabine,Topotecan,DB00441,DB01030,The risk or severity of adverse effects can be increased when Gemcitabine is combined with Topotecan.,other/unknown,increase
+Gemcitabine,Trabectidina,DB00441,DB05109,The risk or severity of adverse effects can be increased when Gemcitabine is combined with Trabectedin.,other/unknown,increase
+Gemcitabine,Trametinib,DB00441,DB08911,Gemcitabine may decrease the excretion rate of Trametinib which could result in a higher serum level.,excretion,decrease
+Gemcitabine,Vincristine,DB00441,DB00541,The risk or severity of adverse effects can be increased when Gemcitabine is combined with Vincristine.,other/unknown,increase
+Ipilimumab,Atezolizumab,DB06186,DB11595,The risk or severity of adverse effects can be increased when Ipilimumab is combined with Atezolizumab.,other/unknown,increase
+Ipilimumab,Daratumumab,DB06186,DB09331,The risk or severity of adverse effects can be increased when Ipilimumab is combined with Daratumumab.,other/unknown,increase
+Ipilimumab,Demcizumab,DB06186,DB12734,The risk or severity of adverse effects can be increased when Ipilimumab is combined with Demcizumab.,other/unknown,increase
+Ipilimumab,Durvalumab (MEDI4736),DB06186,DB11714,The risk or severity of adverse effects can be increased when Ipilimumab is combined with Durvalumab.,other/unknown,increase
+Ipilimumab,Emibetuzumab (LY2875358),DB06186,DB11849,The risk or severity of adverse effects can be increased when Ipilimumab is combined with Emibetuzumab.,other/unknown,increase
+Ipilimumab,Necitumumab,DB06186,DB09559,The risk or severity of adverse effects can be increased when Ipilimumab is combined with Necitumumab.,other/unknown,increase
+Ipilimumab,Nivolumab,DB06186,DB09035,The risk or severity of adverse effects can be increased when Ipilimumab is combined with Nivolumab.,other/unknown,increase
+Ipilimumab,Onartuzumab (MetMAb),DB06186,DB11746,The risk or severity of adverse effects can be increased when Ipilimumab is combined with Onartuzumab.,other/unknown,increase
+Ipilimumab,Pembrolizumab,DB06186,DB09037,The risk or severity of adverse effects can be increased when Ipilimumab is combined with Pembrolizumab.,other/unknown,increase
+Ipilimumab,Trametinib,DB06186,DB08911,Ipilimumab may decrease the excretion rate of Trametinib which could result in a higher serum level.,excretion,decrease
+Irinotecan,Abemaciclib,DB00762,DB12001,Abemaciclib may decrease the excretion rate of Irinotecan which could result in a higher serum level.,excretion,decrease
+Irinotecan,Afatinib,DB00762,DB08916,Afatinib may decrease the excretion rate of Irinotecan which could result in a higher serum level.,excretion,decrease
+Irinotecan,Alectinib,DB00762,DB11363,Alectinib may decrease the excretion rate of Irinotecan which could result in a higher serum level.,excretion,decrease
+Irinotecan,Brigatinib,DB00762,DB12267,Brigatinib may decrease the excretion rate of Irinotecan which could result in a higher serum level.,excretion,decrease
+Irinotecan,Capecitabine,DB00762,DB01101,The risk or severity of adverse effects can be increased when Irinotecan is combined with Capecitabine.,other/unknown,increase
+Irinotecan,Capmatinib,DB00762,DB11791,The serum concentration of Irinotecan can be increased when it is combined with Capmatinib.,serum_concentration,increase
+Irinotecan,Carboplatin,DB00762,DB00958,The risk or severity of adverse effects can be increased when Irinotecan is combined with Carboplatin.,other/unknown,increase
+Irinotecan,Ceritinib,DB00762,DB09063,The metabolism of Irinotecan can be decreased when combined with Ceritinib.,metabolism,decrease
+Irinotecan,Crizotinib,DB00762,DB08865,The metabolism of Irinotecan can be decreased when combined with Crizotinib.,metabolism,decrease
+Irinotecan,Dabrafenib,DB00762,DB08912,The risk or severity of neutropenia can be increased when Dabrafenib is combined with Irinotecan.,other/unknown,increase
+Irinotecan,Docetaxel,DB00762,DB01248,The serum concentration of Irinotecan can be increased when it is combined with Docetaxel.,serum_concentration,increase
+Irinotecan,Doxorubicin,DB00762,DB00997,The serum concentration of Irinotecan can be increased when it is combined with Doxorubicin.,serum_concentration,increase
+Irinotecan,Etoposide VP16,DB00762,DB00773,The metabolism of Etoposide can be decreased when combined with Irinotecan.,metabolism,decrease
+Irinotecan,Everolimus,DB00762,DB01590,The risk or severity of adverse effects can be increased when Irinotecan is combined with Everolimus.,other/unknown,increase
+Irinotecan,Lorlatinib,DB00762,DB12130,The metabolism of Irinotecan can be increased when combined with Lorlatinib.,metabolism,increase
+Irinotecan,Nintedanib,DB00762,DB09079,The metabolism of Irinotecan can be decreased when combined with Nintedanib.,metabolism,decrease
+Irinotecan,Olaparib,DB00762,DB09074,The metabolism of Irinotecan can be decreased when combined with Olaparib.,metabolism,decrease
+Irinotecan,Osimertinib,DB00762,DB09330,The metabolism of Irinotecan can be decreased when combined with Osimertinib.,metabolism,decrease
+Irinotecan,Paclitaxel,DB00762,DB01229,The metabolism of Irinotecan can be increased when combined with Paclitaxel.,metabolism,increase
+Irinotecan,Temozolomide,DB00762,DB00853,The risk or severity of adverse effects can be increased when Irinotecan is combined with Temozolomide.,other/unknown,increase
+Irinotecan,Topotecan,DB00762,DB01030,The risk or severity of adverse effects can be increased when Irinotecan is combined with Topotecan.,other/unknown,increase
+Irinotecan,Trabectidina,DB00762,DB05109,The risk or severity of adverse effects can be increased when Irinotecan is combined with Trabectedin.,other/unknown,increase
+Lorlatinib,Brigatinib,DB12130,DB12267,The metabolism of Brigatinib can be increased when combined with Lorlatinib.,metabolism,increase
+Necitumumab,Atezolizumab,DB09559,DB11595,The risk or severity of adverse effects can be increased when Necitumumab is combined with Atezolizumab.,other/unknown,increase
+Necitumumab,Demcizumab,DB09559,DB12734,The risk or severity of adverse effects can be increased when Necitumumab is combined with Demcizumab.,other/unknown,increase
+Necitumumab,Durvalumab (MEDI4736),DB09559,DB11714,The risk or severity of adverse effects can be increased when Necitumumab is combined with Durvalumab.,other/unknown,increase
+Necitumumab,Emibetuzumab (LY2875358),DB09559,DB11849,The risk or severity of adverse effects can be increased when Necitumumab is combined with Emibetuzumab.,other/unknown,increase
+Necitumumab,Onartuzumab (MetMAb),DB09559,DB11746,The risk or severity of adverse effects can be increased when Necitumumab is combined with Onartuzumab.,other/unknown,increase
+Nintedanib,Abemaciclib,DB09079,DB12001,The metabolism of Abemaciclib can be decreased when combined with Nintedanib.,metabolism,decrease
+Nintedanib,Alectinib,DB09079,DB11363,The metabolism of Alectinib can be decreased when combined with Nintedanib.,metabolism,decrease
+Nintedanib,Brigatinib,DB09079,DB12267,The metabolism of Brigatinib can be decreased when combined with Nintedanib.,metabolism,decrease
+Nintedanib,Capmatinib,DB09079,DB11791,The serum concentration of Nintedanib can be increased when it is combined with Capmatinib.,serum_concentration,increase
+Nintedanib,Lorlatinib,DB09079,DB12130,The metabolism of Nintedanib can be increased when combined with Lorlatinib.,metabolism,increase
+Nintedanib,Osimertinib,DB09079,DB09330,The metabolism of Osimertinib can be decreased when combined with Nintedanib.,metabolism,decrease
+Nivolumab,Atezolizumab,DB09035,DB11595,The risk or severity of adverse effects can be increased when Nivolumab is combined with Atezolizumab.,other/unknown,increase
+Nivolumab,Daratumumab,DB09035,DB09331,The risk or severity of adverse effects can be increased when Nivolumab is combined with Daratumumab.,other/unknown,increase
+Nivolumab,Demcizumab,DB09035,DB12734,The risk or severity of adverse effects can be increased when Nivolumab is combined with Demcizumab.,other/unknown,increase
+Nivolumab,Durvalumab (MEDI4736),DB09035,DB11714,The risk or severity of adverse effects can be increased when Nivolumab is combined with Durvalumab.,other/unknown,increase
+Nivolumab,Emibetuzumab (LY2875358),DB09035,DB11849,The risk or severity of adverse effects can be increased when Nivolumab is combined with Emibetuzumab.,other/unknown,increase
+Nivolumab,Necitumumab,DB09035,DB09559,The risk or severity of adverse effects can be increased when Nivolumab is combined with Necitumumab.,other/unknown,increase
+Nivolumab,Onartuzumab (MetMAb),DB09035,DB11746,The risk or severity of adverse effects can be increased when Nivolumab is combined with Onartuzumab.,other/unknown,increase
+Nivolumab,Pembrolizumab,DB09035,DB09037,The risk or severity of adverse effects can be increased when Nivolumab is combined with Pembrolizumab.,other/unknown,increase
+Olaparib,Abemaciclib,DB09074,DB12001,The metabolism of Abemaciclib can be decreased when combined with Olaparib.,metabolism,decrease
+Olaparib,Alectinib,DB09074,DB11363,The metabolism of Alectinib can be decreased when combined with Olaparib.,metabolism,decrease
+Olaparib,Brigatinib,DB09074,DB12267,The metabolism of Brigatinib can be decreased when combined with Olaparib.,metabolism,decrease
+Olaparib,Lorlatinib,DB09074,DB12130,The metabolism of Olaparib can be increased when combined with Lorlatinib.,metabolism,increase
+Olaparib,Nintedanib,DB09074,DB09079,The metabolism of Olaparib can be decreased when combined with Nintedanib.,metabolism,decrease
+Olaparib,Osimertinib,DB09074,DB09330,The metabolism of Osimertinib can be decreased when combined with Olaparib.,metabolism,decrease
+Onartuzumab (MetMAb),Demcizumab,DB11746,DB12734,The risk or severity of adverse effects can be increased when Onartuzumab is combined with Demcizumab.,other/unknown,increase
+Onartuzumab (MetMAb),Emibetuzumab (LY2875358),DB11746,DB11849,The risk or severity of adverse effects can be increased when Onartuzumab is combined with Emibetuzumab.,other/unknown,increase
+Osimertinib,Abemaciclib,DB09330,DB12001,The metabolism of Abemaciclib can be decreased when combined with Osimertinib.,metabolism,decrease
+Osimertinib,Alectinib,DB09330,DB11363,The metabolism of Alectinib can be decreased when combined with Osimertinib.,metabolism,decrease
+Osimertinib,Brigatinib,DB09330,DB12267,The metabolism of Brigatinib can be decreased when combined with Osimertinib.,metabolism,decrease
+Osimertinib,Capmatinib,DB09330,DB11791,The serum concentration of Osimertinib can be increased when it is combined with Capmatinib.,serum_concentration,increase
+Osimertinib,Lorlatinib,DB09330,DB12130,The serum concentration of Osimertinib can be decreased when it is combined with Lorlatinib.,serum_concentration,decrease
+Paclitaxel,Abemaciclib,DB01229,DB12001,The metabolism of Abemaciclib can be increased when combined with Paclitaxel.,metabolism,increase
+Paclitaxel,Alectinib,DB01229,DB11363,The metabolism of Alectinib can be increased when combined with Paclitaxel.,metabolism,increase
+Paclitaxel,Brigatinib,DB01229,DB12267,The metabolism of Brigatinib can be increased when combined with Paclitaxel.,metabolism,increase
+Paclitaxel,Capmatinib,DB01229,DB11791,The serum concentration of Capmatinib can be decreased when it is combined with Paclitaxel.,serum_concentration,decrease
+Paclitaxel,Ceritinib,DB01229,DB09063,The metabolism of Ceritinib can be increased when combined with Paclitaxel.,metabolism,increase
+Paclitaxel,Crizotinib,DB01229,DB08865,The metabolism of Paclitaxel can be decreased when combined with Crizotinib.,metabolism,decrease
+Paclitaxel,Dabrafenib,DB01229,DB08912,The serum concentration of Paclitaxel can be decreased when it is combined with Dabrafenib.,serum_concentration,decrease
+Paclitaxel,Docetaxel,DB01229,DB01248,The metabolism of Docetaxel can be increased when combined with Paclitaxel.,metabolism,increase
+Paclitaxel,Everolimus,DB01229,DB01590,The metabolism of Everolimus can be increased when combined with Paclitaxel.,metabolism,increase
+Paclitaxel,Lorlatinib,DB01229,DB12130,The metabolism of Paclitaxel can be increased when combined with Lorlatinib.,metabolism,increase
+Paclitaxel,Nintedanib,DB01229,DB09079,The metabolism of Paclitaxel can be decreased when combined with Nintedanib.,metabolism,decrease
+Paclitaxel,Olaparib,DB01229,DB09074,The metabolism of Olaparib can be increased when combined with Paclitaxel.,metabolism,increase
+Paclitaxel,Osimertinib,DB01229,DB09330,The metabolism of Osimertinib can be increased when combined with Paclitaxel.,metabolism,increase
+Paclitaxel,Trabectidina,DB01229,DB05109,The metabolism of Trabectedin can be increased when combined with Paclitaxel.,metabolism,increase
+Pembrolizumab,Atezolizumab,DB09037,DB11595,The risk or severity of adverse effects can be increased when Pembrolizumab is combined with Atezolizumab.,other/unknown,increase
+Pembrolizumab,Daratumumab,DB09037,DB09331,The risk or severity of adverse effects can be increased when Pembrolizumab is combined with Daratumumab.,other/unknown,increase
+Pembrolizumab,Demcizumab,DB09037,DB12734,The risk or severity of adverse effects can be increased when Pembrolizumab is combined with Demcizumab.,other/unknown,increase
+Pembrolizumab,Durvalumab (MEDI4736),DB09037,DB11714,The risk or severity of adverse effects can be increased when Pembrolizumab is combined with Durvalumab.,other/unknown,increase
+Pembrolizumab,Emibetuzumab (LY2875358),DB09037,DB11849,The risk or severity of adverse effects can be increased when Pembrolizumab is combined with Emibetuzumab.,other/unknown,increase
+Pembrolizumab,Necitumumab,DB09037,DB09559,The risk or severity of adverse effects can be increased when Pembrolizumab is combined with Necitumumab.,other/unknown,increase
+Pembrolizumab,Onartuzumab (MetMAb),DB09037,DB11746,The risk or severity of adverse effects can be increased when Pembrolizumab is combined with Onartuzumab.,other/unknown,increase
+Pemetrexed,Capecitabine,DB00642,DB01101,The risk or severity of adverse effects can be increased when Pemetrexed is combined with Capecitabine.,other/unknown,increase
+Pemetrexed,Capmatinib,DB00642,DB11791,The metabolism of Pemetrexed can be decreased when combined with Capmatinib.,metabolism,decrease
+Pemetrexed,Carboplatin,DB00642,DB00958,The risk or severity of adverse effects can be increased when Pemetrexed is combined with Carboplatin.,other/unknown,increase
+Pemetrexed,Dabrafenib,DB00642,DB08912,Dabrafenib may decrease the excretion rate of Pemetrexed which could result in a higher serum level.,excretion,decrease
+Pemetrexed,Docetaxel,DB00642,DB01248,The risk or severity of adverse effects can be increased when Pemetrexed is combined with Docetaxel.,other/unknown,increase
+Pemetrexed,Doxorubicin,DB00642,DB00997,The risk or severity of adverse effects can be increased when Pemetrexed is combined with Doxorubicin.,other/unknown,increase
+Pemetrexed,Etoposide VP16,DB00642,DB00773,The risk or severity of adverse effects can be increased when Pemetrexed is combined with Etoposide.,other/unknown,increase
+Pemetrexed,Everolimus,DB00642,DB01590,The risk or severity of adverse effects can be increased when Pemetrexed is combined with Everolimus.,other/unknown,increase
+Pemetrexed,Ipilimumab,DB00642,DB06186,Ipilimumab may decrease the excretion rate of Pemetrexed which could result in a higher serum level.,excretion,decrease
+Pemetrexed,Irinotecan,DB00642,DB00762,The risk or severity of adverse effects can be increased when Pemetrexed is combined with Irinotecan.,other/unknown,increase
+Pemetrexed,Olaparib,DB00642,DB09074,The risk or severity of adverse effects can be increased when Pemetrexed is combined with Olaparib.,other/unknown,increase
+Pemetrexed,Osimertinib,DB00642,DB09330,The serum concentration of Pemetrexed can be decreased when it is combined with Osimertinib.,serum_concentration,decrease
+Pemetrexed,Paclitaxel,DB00642,DB01229,The risk or severity of adverse effects can be increased when Pemetrexed is combined with Paclitaxel.,other/unknown,increase
+Pemetrexed,Temozolomide,DB00642,DB00853,The risk or severity of adverse effects can be increased when Pemetrexed is combined with Temozolomide.,other/unknown,increase
+Pemetrexed,Topotecan,DB00642,DB01030,The risk or severity of adverse effects can be increased when Pemetrexed is combined with Topotecan.,other/unknown,increase
+Pemetrexed,Trabectidina,DB00642,DB05109,The risk or severity of adverse effects can be increased when Pemetrexed is combined with Trabectedin.,other/unknown,increase
+Pemetrexed,Trametinib,DB00642,DB08911,Trametinib may decrease the excretion rate of Pemetrexed which could result in a higher serum level.,excretion,decrease
+Pemetrexed,Vadimezan (ASA404),DB00642,DB06235,The metabolism of Vadimezan can be decreased when combined with Pemetrexed.,metabolism,decrease
+Temozolomide,Capecitabine,DB00853,DB01101,The risk or severity of adverse effects can be increased when Temozolomide is combined with Capecitabine.,other/unknown,increase
+Temozolomide,Carboplatin,DB00853,DB00958,The risk or severity of adverse effects can be increased when Temozolomide is combined with Carboplatin.,other/unknown,increase
+Temozolomide,Docetaxel,DB00853,DB01248,The risk or severity of adverse effects can be increased when Temozolomide is combined with Docetaxel.,other/unknown,increase
+Temozolomide,Doxorubicin,DB00853,DB00997,The risk or severity of adverse effects can be increased when Temozolomide is combined with Doxorubicin.,other/unknown,increase
+Temozolomide,Everolimus,DB00853,DB01590,The risk or severity of adverse effects can be increased when Temozolomide is combined with Everolimus.,other/unknown,increase
+Temozolomide,Ipilimumab,DB00853,DB06186,Temozolomide may decrease the excretion rate of Ipilimumab which could result in a higher serum level.,excretion,decrease
+Temozolomide,Olaparib,DB00853,DB09074,The risk or severity of adverse effects can be increased when Temozolomide is combined with Olaparib.,other/unknown,increase
+Temozolomide,Paclitaxel,DB00853,DB01229,The risk or severity of adverse effects can be increased when Temozolomide is combined with Paclitaxel.,other/unknown,increase
+Temozolomide,Topotecan,DB00853,DB01030,The risk or severity of adverse effects can be increased when Temozolomide is combined with Topotecan.,other/unknown,increase
+Temozolomide,Trabectidina,DB00853,DB05109,The risk or severity of adverse effects can be increased when Temozolomide is combined with Trabectedin.,other/unknown,increase
+Temozolomide,Trametinib,DB00853,DB08911,Temozolomide may decrease the excretion rate of Trametinib which could result in a higher serum level.,excretion,decrease
+Topotecan,Abemaciclib,DB01030,DB12001,The excretion of Abemaciclib can be decreased when combined with Topotecan.,excretion,decrease
+Topotecan,Afatinib,DB01030,DB08916,The serum concentration of Topotecan can be increased when it is combined with Afatinib.,serum_concentration,increase
+Topotecan,Alectinib,DB01030,DB11363,Alectinib may decrease the excretion rate of Topotecan which could result in a higher serum level.,excretion,decrease
+Topotecan,Brigatinib,DB01030,DB12267,The excretion of Topotecan can be decreased when combined with Brigatinib.,excretion,decrease
+Topotecan,Capecitabine,DB01030,DB01101,The risk or severity of adverse effects can be increased when Topotecan is combined with Capecitabine.,other/unknown,increase
+Topotecan,Capmatinib,DB01030,DB11791,The serum concentration of Topotecan can be increased when it is combined with Capmatinib.,serum_concentration,increase
+Topotecan,Ceritinib,DB01030,DB09063,The serum concentration of Topotecan can be increased when it is combined with Ceritinib.,serum_concentration,increase
+Topotecan,Crizotinib,DB01030,DB08865,The serum concentration of Topotecan can be increased when it is combined with Crizotinib.,serum_concentration,increase
+Topotecan,Dabrafenib,DB01030,DB08912,Dabrafenib may decrease the excretion rate of Topotecan which could result in a higher serum level.,excretion,decrease
+Topotecan,Docetaxel,DB01030,DB01248,The risk or severity of adverse effects can be increased when Topotecan is combined with Docetaxel.,other/unknown,increase
+Topotecan,Everolimus,DB01030,DB01590,The serum concentration of Topotecan can be increased when it is combined with Everolimus.,serum_concentration,increase
+Topotecan,Ipilimumab,DB01030,DB06186,Topotecan may decrease the excretion rate of Ipilimumab which could result in a higher serum level.,excretion,decrease
+Topotecan,Lorlatinib,DB01030,DB12130,The serum concentration of Topotecan can be decreased when it is combined with Lorlatinib.,serum_concentration,decrease
+Topotecan,Nintedanib,DB01030,DB09079,The serum concentration of Topotecan can be increased when it is combined with Nintedanib.,serum_concentration,increase
+Topotecan,Olaparib,DB01030,DB09074,The risk or severity of adverse effects can be increased when Topotecan is combined with Olaparib.,other/unknown,increase
+Topotecan,Osimertinib,DB01030,DB09330,Osimertinib may decrease the excretion rate of Topotecan which could result in a higher serum level.,excretion,decrease
+Topotecan,Paclitaxel,DB01030,DB01229,The risk or severity of adverse effects can be increased when Topotecan is combined with Paclitaxel.,other/unknown,increase
+Topotecan,Trabectidina,DB01030,DB05109,The risk or severity of adverse effects can be increased when Topotecan is combined with Trabectedin.,other/unknown,increase
+Topotecan,Trametinib,DB01030,DB08911,Topotecan may decrease the excretion rate of Trametinib which could result in a higher serum level.,excretion,decrease
+Trabectidina,Ceritinib,DB05109,DB09063,The metabolism of Trabectedin can be decreased when combined with Ceritinib.,metabolism,decrease
+Trabectidina,Crizotinib,DB05109,DB08865,The metabolism of Trabectedin can be decreased when combined with Crizotinib.,metabolism,decrease
+Trabectidina,Dabrafenib,DB05109,DB08912,The serum concentration of Trabectedin can be decreased when it is combined with Dabrafenib.,serum_concentration,decrease
+Trabectidina,Lorlatinib,DB05109,DB12130,The metabolism of Trabectedin can be increased when combined with Lorlatinib.,metabolism,increase
+Trabectidina,Nintedanib,DB05109,DB09079,The metabolism of Trabectedin can be decreased when combined with Nintedanib.,metabolism,decrease
+Trabectidina,Olaparib,DB05109,DB09074,The metabolism of Trabectedin can be decreased when combined with Olaparib.,metabolism,decrease
+Trabectidina,Osimertinib,DB05109,DB09330,The metabolism of Trabectedin can be decreased when combined with Osimertinib.,metabolism,decrease
+Trametinib,Dabrafenib,DB08911,DB08912,The risk or severity of adverse effects can be increased when Trametinib is combined with Dabrafenib.,other/unknown,increase
+Vadimezan (ASA404),Capmatinib,DB06235,DB11791,The metabolism of Vadimezan can be decreased when combined with Capmatinib.,metabolism,decrease
+Vadimezan (ASA404),Osimertinib,DB06235,DB09330,The serum concentration of Vadimezan can be decreased when it is combined with Osimertinib.,serum_concentration,decrease
+Vincristine,Abemaciclib,DB00541,DB12001,Abemaciclib may decrease the excretion rate of Vincristine which could result in a higher serum level.,excretion,decrease
+Vincristine,Afatinib,DB00541,DB08916,The excretion of Vincristine can be decreased when combined with Afatinib.,excretion,decrease
+Vincristine,Alectinib,DB00541,DB11363,Alectinib may decrease the excretion rate of Vincristine which could result in a higher serum level.,excretion,decrease
+Vincristine,Brigatinib,DB00541,DB12267,Brigatinib may decrease the excretion rate of Vincristine which could result in a higher serum level.,excretion,decrease
+Vincristine,Capecitabine,DB00541,DB01101,The risk or severity of adverse effects can be increased when Vincristine is combined with Capecitabine.,other/unknown,increase
+Vincristine,Capmatinib,DB00541,DB11791,The serum concentration of Vincristine can be increased when it is combined with Capmatinib.,serum_concentration,increase
+Vincristine,Carboplatin,DB00541,DB00958,The risk or severity of adverse effects can be increased when Vincristine is combined with Carboplatin.,other/unknown,increase
+Vincristine,Ceritinib,DB00541,DB09063,The metabolism of Vincristine can be decreased when combined with Ceritinib.,metabolism,decrease
+Vincristine,Crizotinib,DB00541,DB08865,The metabolism of Vincristine can be decreased when combined with Crizotinib.,metabolism,decrease
+Vincristine,Dabrafenib,DB00541,DB08912,The serum concentration of Vincristine can be decreased when it is combined with Dabrafenib.,serum_concentration,decrease
+Vincristine,Docetaxel,DB00541,DB01248,The serum concentration of Vincristine can be increased when it is combined with Docetaxel.,serum_concentration,increase
+Vincristine,Doxorubicin,DB00541,DB00997,The serum concentration of Vincristine can be increased when it is combined with Doxorubicin.,serum_concentration,increase
+Vincristine,Etoposide VP16,DB00541,DB00773,The metabolism of Etoposide can be decreased when combined with Vincristine.,metabolism,decrease
+Vincristine,Everolimus,DB00541,DB01590,The excretion of Vincristine can be decreased when combined with Everolimus.,excretion,decrease
+Vincristine,Irinotecan,DB00541,DB00762,The metabolism of Vincristine can be decreased when combined with Irinotecan.,metabolism,decrease
+Vincristine,Lorlatinib,DB00541,DB12130,The serum concentration of Vincristine can be decreased when it is combined with Lorlatinib.,serum_concentration,decrease
+Vincristine,Nintedanib,DB00541,DB09079,The metabolism of Vincristine can be decreased when combined with Nintedanib.,metabolism,decrease
+Vincristine,Olaparib,DB00541,DB09074,The metabolism of Vincristine can be decreased when combined with Olaparib.,metabolism,decrease
+Vincristine,Osimertinib,DB00541,DB09330,The metabolism of Vincristine can be decreased when combined with Osimertinib.,metabolism,decrease
+Vincristine,Paclitaxel,DB00541,DB01229,The metabolism of Vincristine can be increased when combined with Paclitaxel.,metabolism,increase
+Vincristine,Pemetrexed,DB00541,DB00642,The risk or severity of adverse effects can be increased when Vincristine is combined with Pemetrexed.,other/unknown,increase
+Vincristine,Temozolomide,DB00541,DB00853,The risk or severity of adverse effects can be increased when Vincristine is combined with Temozolomide.,other/unknown,increase
+Vincristine,Topotecan,DB00541,DB01030,The risk or severity of adverse effects can be increased when Vincristine is combined with Topotecan.,other/unknown,increase
+Vincristine,Trabectidina,DB00541,DB05109,The risk or severity of adverse effects can be increased when Vincristine is combined with Trabectedin.,other/unknown,increase
+Vinorelbine,Capecitabine,DB00361,DB01101,The risk or severity of adverse effects can be increased when Vinorelbine is combined with Capecitabine.,other/unknown,increase
+Vinorelbine,Carboplatin,DB00361,DB00958,The risk or severity of adverse effects can be increased when Vinorelbine is combined with Carboplatin.,other/unknown,increase
+Vinorelbine,Ceritinib,DB00361,DB09063,The metabolism of Vinorelbine can be decreased when combined with Ceritinib.,metabolism,decrease
+Vinorelbine,Cisplatin,DB00361,DB00515,The risk or severity of adverse effects can be increased when Cisplatin is combined with Vinorelbine.,other/unknown,increase
+Vinorelbine,Crizotinib,DB00361,DB08865,The metabolism of Vinorelbine can be decreased when combined with Crizotinib.,metabolism,decrease
+Vinorelbine,Cyclophosphamide,DB00361,DB00531,The metabolism of Vinorelbine can be increased when combined with Cyclophosphamide.,metabolism,increase
+Vinorelbine,Dabrafenib,DB00361,DB08912,The serum concentration of Vinorelbine can be decreased when it is combined with Dabrafenib.,serum_concentration,decrease
+Vinorelbine,Docetaxel,DB00361,DB01248,The serum concentration of Vinorelbine can be increased when it is combined with Docetaxel.,serum_concentration,increase
+Vinorelbine,Doxorubicin,DB00361,DB00997,The serum concentration of Doxorubicin can be increased when it is combined with Vinorelbine.,serum_concentration,increase
+Vinorelbine,Erlotinib,DB00361,DB00530,The serum concentration of Vinorelbine can be increased when it is combined with Erlotinib.,serum_concentration,increase
+Vinorelbine,Etoposide VP16,DB00361,DB00773,The risk or severity of adverse effects can be increased when Vinorelbine is combined with Etoposide.,other/unknown,increase
+Vinorelbine,Everolimus,DB00361,DB01590,The risk or severity of adverse effects can be increased when Vinorelbine is combined with Everolimus.,other/unknown,increase
+Vinorelbine,Gemcitabine,DB00361,DB00441,The risk or severity of adverse effects can be increased when Vinorelbine is combined with Gemcitabine.,other/unknown,increase
+Vinorelbine,Irinotecan,DB00361,DB00762,The risk or severity of adverse effects can be increased when Vinorelbine is combined with Irinotecan.,other/unknown,increase
+Vinorelbine,Lorlatinib,DB00361,DB12130,The metabolism of Vinorelbine can be increased when combined with Lorlatinib.,metabolism,increase
+Vinorelbine,Nintedanib,DB00361,DB09079,The metabolism of Vinorelbine can be decreased when combined with Nintedanib.,metabolism,decrease
+Vinorelbine,Olaparib,DB00361,DB09074,The metabolism of Vinorelbine can be decreased when combined with Olaparib.,metabolism,decrease
+Vinorelbine,Osimertinib,DB00361,DB09330,The metabolism of Vinorelbine can be decreased when combined with Osimertinib.,metabolism,decrease
+Vinorelbine,Paclitaxel,DB00361,DB01229,Paclitaxel may increase the neurotoxic activities of Vinorelbine.,other/unknown,increase
+Vinorelbine,Pemetrexed,DB00361,DB00642,The risk or severity of adverse effects can be increased when Vinorelbine is combined with Pemetrexed.,other/unknown,increase
+Vinorelbine,Temozolomide,DB00361,DB00853,The risk or severity of adverse effects can be increased when Vinorelbine is combined with Temozolomide.,other/unknown,increase
+Vinorelbine,Topotecan,DB00361,DB01030,The risk or severity of adverse effects can be increased when Vinorelbine is combined with Topotecan.,other/unknown,increase
+Vinorelbine,Trabectidina,DB00361,DB05109,The metabolism of Trabectedin can be decreased when combined with Vinorelbine.,metabolism,decrease
+Vinorelbine,Vincristine,DB00361,DB00541,The risk or severity of adverse effects can be increased when Vinorelbine is combined with Vincristine.,other/unknown,increase

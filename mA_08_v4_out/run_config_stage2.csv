@@ -1,0 +1,2 @@
+min_support,interactions,rounds,local_epochs,lr,l2,seeds,folds,client_k,safety_weight,causal_claim,symbolic_features_in_stage2,hard_eligibility_filter
+5,True,60,5,0.1,auto,"17,29,41",5,5,0.15,NO,NO,YES

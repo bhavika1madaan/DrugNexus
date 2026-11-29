@@ -1,0 +1,279 @@
+fold,decision_line,histology,candidate_exact_regimen,candidate_regimen_class,support_count_train,candidate_scope_used,exploratory
+0,2,Adenocarcinoma,Carboplatin+Paclitaxel,Platinum-doublet,19,line+histology,0
+0,2,Adenocarcinoma,Carboplatin+Pemetrexed,Platinum-doublet,17,line+histology,0
+0,2,Adenocarcinoma,Cisplatin+Pemetrexed,Platinum-doublet,10,line+histology,0
+0,2,Adenocarcinoma,Docetaxel,Single-agent-chemo,16,line+histology,0
+0,2,Adenocarcinoma,Erlotinib,EGFR-TKI,14,line+histology,0
+0,2,Adenocarcinoma,Nivolumab,Immunotherapy,16,line+histology,0
+0,2,Adenocarcinoma,Paclitaxel,Single-agent-chemo,22,line+histology,0
+0,2,Adenocarcinoma,Pemetrexed,Single-agent-chemo,10,line+histology,0
+0,3,Adenocarcinoma,Afatinib,EGFR-TKI,11,line-only,0
+0,3,Adenocarcinoma,Docetaxel,Single-agent-chemo,18,line-only,0
+0,3,Adenocarcinoma,Erlotinib,EGFR-TKI,10,line-only,0
+0,3,Adenocarcinoma,Nivolumab,Immunotherapy,16,line-only,0
+0,4,Adenocarcinoma,Carboplatin+Pemetrexed,Platinum-doublet,6,line-only-exploratory,1
+0,4,Adenocarcinoma,Nivolumab,Immunotherapy,7,line-only-exploratory,1
+0,4,Adenocarcinoma,Paclitaxel,Single-agent-chemo,7,line-only-exploratory,1
+0,2,Squamous,Carboplatin+Paclitaxel,Platinum-doublet,34,line-only,0
+0,2,Squamous,Carboplatin+Pemetrexed,Platinum-doublet,17,line-only,0
+0,2,Squamous,Cisplatin+Pemetrexed,Platinum-doublet,10,line-only,0
+0,2,Squamous,Docetaxel,Single-agent-chemo,20,line-only,0
+0,2,Squamous,Durvalumab (MEDI4736),Immunotherapy,10,line-only,0
+0,2,Squamous,Erlotinib,EGFR-TKI,14,line-only,0
+0,2,Squamous,Nivolumab,Immunotherapy,27,line-only,0
+0,2,Squamous,Paclitaxel,Single-agent-chemo,55,line-only,0
+0,2,Squamous,Pemetrexed,Single-agent-chemo,13,line-only,0
+0,3,Squamous,Afatinib,EGFR-TKI,11,line-only,0
+0,3,Squamous,Docetaxel,Single-agent-chemo,18,line-only,0
+0,3,Squamous,Erlotinib,EGFR-TKI,10,line-only,0
+0,3,Squamous,Nivolumab,Immunotherapy,16,line-only,0
+0,2,NOS/Undifferentiated,Carboplatin+Paclitaxel,Platinum-doublet,34,line-only,0
+0,2,NOS/Undifferentiated,Carboplatin+Pemetrexed,Platinum-doublet,17,line-only,0
+0,2,NOS/Undifferentiated,Cisplatin+Pemetrexed,Platinum-doublet,10,line-only,0
+0,2,NOS/Undifferentiated,Docetaxel,Single-agent-chemo,20,line-only,0
+0,2,NOS/Undifferentiated,Durvalumab (MEDI4736),Immunotherapy,10,line-only,0
+0,2,NOS/Undifferentiated,Erlotinib,EGFR-TKI,14,line-only,0
+0,2,NOS/Undifferentiated,Nivolumab,Immunotherapy,27,line-only,0
+0,2,NOS/Undifferentiated,Paclitaxel,Single-agent-chemo,55,line-only,0
+0,2,NOS/Undifferentiated,Pemetrexed,Single-agent-chemo,13,line-only,0
+0,4,Squamous,Carboplatin+Pemetrexed,Platinum-doublet,6,line-only-exploratory,1
+0,4,Squamous,Nivolumab,Immunotherapy,7,line-only-exploratory,1
+0,4,Squamous,Paclitaxel,Single-agent-chemo,7,line-only-exploratory,1
+0,2,Large cell carcinoma,Carboplatin+Paclitaxel,Platinum-doublet,34,line-only,0
+0,2,Large cell carcinoma,Carboplatin+Pemetrexed,Platinum-doublet,17,line-only,0
+0,2,Large cell carcinoma,Cisplatin+Pemetrexed,Platinum-doublet,10,line-only,0
+0,2,Large cell carcinoma,Docetaxel,Single-agent-chemo,20,line-only,0
+0,2,Large cell carcinoma,Durvalumab (MEDI4736),Immunotherapy,10,line-only,0
+0,2,Large cell carcinoma,Erlotinib,EGFR-TKI,14,line-only,0
+0,2,Large cell carcinoma,Nivolumab,Immunotherapy,27,line-only,0
+0,2,Large cell carcinoma,Paclitaxel,Single-agent-chemo,55,line-only,0
+0,2,Large cell carcinoma,Pemetrexed,Single-agent-chemo,13,line-only,0
+0,3,Large cell carcinoma,Afatinib,EGFR-TKI,11,line-only,0
+0,3,Large cell carcinoma,Docetaxel,Single-agent-chemo,18,line-only,0
+0,3,Large cell carcinoma,Erlotinib,EGFR-TKI,10,line-only,0
+0,3,Large cell carcinoma,Nivolumab,Immunotherapy,16,line-only,0
+0,2,Other,Carboplatin+Paclitaxel,Platinum-doublet,34,line-only,0
+0,2,Other,Carboplatin+Pemetrexed,Platinum-doublet,17,line-only,0
+0,2,Other,Cisplatin+Pemetrexed,Platinum-doublet,10,line-only,0
+0,2,Other,Docetaxel,Single-agent-chemo,20,line-only,0
+0,2,Other,Durvalumab (MEDI4736),Immunotherapy,10,line-only,0
+0,2,Other,Erlotinib,EGFR-TKI,14,line-only,0
+0,2,Other,Nivolumab,Immunotherapy,27,line-only,0
+0,2,Other,Paclitaxel,Single-agent-chemo,55,line-only,0
+0,2,Other,Pemetrexed,Single-agent-chemo,13,line-only,0
+0,3,Other,Afatinib,EGFR-TKI,11,line-only,0
+0,3,Other,Docetaxel,Single-agent-chemo,18,line-only,0
+0,3,Other,Erlotinib,EGFR-TKI,10,line-only,0
+0,3,Other,Nivolumab,Immunotherapy,16,line-only,0
+0,3,NOS/Undifferentiated,Afatinib,EGFR-TKI,11,line-only,0
+0,3,NOS/Undifferentiated,Docetaxel,Single-agent-chemo,18,line-only,0
+0,3,NOS/Undifferentiated,Erlotinib,EGFR-TKI,10,line-only,0
+0,3,NOS/Undifferentiated,Nivolumab,Immunotherapy,16,line-only,0
+0,4,NOS/Undifferentiated,Carboplatin+Pemetrexed,Platinum-doublet,6,line-only-exploratory,1
+0,4,NOS/Undifferentiated,Nivolumab,Immunotherapy,7,line-only-exploratory,1
+0,4,NOS/Undifferentiated,Paclitaxel,Single-agent-chemo,7,line-only-exploratory,1
+1,2,Adenocarcinoma,Carboplatin+Paclitaxel,Platinum-doublet,20,line+histology,0
+1,2,Adenocarcinoma,Carboplatin+Pemetrexed,Platinum-doublet,17,line+histology,0
+1,2,Adenocarcinoma,Docetaxel,Single-agent-chemo,16,line+histology,0
+1,2,Adenocarcinoma,Erlotinib,EGFR-TKI,15,line+histology,0
+1,2,Adenocarcinoma,Nivolumab,Immunotherapy,13,line+histology,0
+1,2,Adenocarcinoma,Paclitaxel,Single-agent-chemo,25,line+histology,0
+1,2,Adenocarcinoma,Pemetrexed,Single-agent-chemo,11,line+histology,0
+1,2,Squamous,Carboplatin+Paclitaxel,Platinum-doublet,39,line-only,0
+1,2,Squamous,Carboplatin+Pemetrexed,Platinum-doublet,17,line-only,0
+1,2,Squamous,Docetaxel,Single-agent-chemo,21,line-only,0
+1,2,Squamous,Erlotinib,EGFR-TKI,16,line-only,0
+1,2,Squamous,Nivolumab,Immunotherapy,25,line-only,0
+1,2,Squamous,Paclitaxel,Single-agent-chemo,56,line-only,0
+1,2,Squamous,Pemetrexed,Single-agent-chemo,12,line-only,0
+1,3,Squamous,Afatinib,EGFR-TKI,12,line-only,0
+1,3,Squamous,Docetaxel,Single-agent-chemo,18,line-only,0
+1,3,Squamous,Erlotinib,EGFR-TKI,10,line-only,0
+1,3,Squamous,Nivolumab,Immunotherapy,13,line-only,0
+1,2,Large cell carcinoma,Carboplatin+Paclitaxel,Platinum-doublet,39,line-only,0
+1,2,Large cell carcinoma,Carboplatin+Pemetrexed,Platinum-doublet,17,line-only,0
+1,2,Large cell carcinoma,Docetaxel,Single-agent-chemo,21,line-only,0
+1,2,Large cell carcinoma,Erlotinib,EGFR-TKI,16,line-only,0
+1,2,Large cell carcinoma,Nivolumab,Immunotherapy,25,line-only,0
+1,2,Large cell carcinoma,Paclitaxel,Single-agent-chemo,56,line-only,0
+1,2,Large cell carcinoma,Pemetrexed,Single-agent-chemo,12,line-only,0
+1,4,Squamous,Carboplatin+Pemetrexed,Platinum-doublet,5,line-only-exploratory,1
+1,4,Squamous,Nivolumab,Immunotherapy,5,line-only-exploratory,1
+1,4,Squamous,Vinorelbine,Single-agent-chemo,6,line-only-exploratory,1
+1,3,Adenocarcinoma,Afatinib,EGFR-TKI,12,line-only,0
+1,3,Adenocarcinoma,Docetaxel,Single-agent-chemo,18,line-only,0
+1,3,Adenocarcinoma,Erlotinib,EGFR-TKI,10,line-only,0
+1,3,Adenocarcinoma,Nivolumab,Immunotherapy,13,line-only,0
+1,4,Adenocarcinoma,Carboplatin+Pemetrexed,Platinum-doublet,5,line-only-exploratory,1
+1,4,Adenocarcinoma,Nivolumab,Immunotherapy,5,line-only-exploratory,1
+1,4,Adenocarcinoma,Vinorelbine,Single-agent-chemo,6,line-only-exploratory,1
+1,2,Adenosquamous,Carboplatin+Paclitaxel,Platinum-doublet,39,line-only,0
+1,2,Adenosquamous,Carboplatin+Pemetrexed,Platinum-doublet,17,line-only,0
+1,2,Adenosquamous,Docetaxel,Single-agent-chemo,21,line-only,0
+1,2,Adenosquamous,Erlotinib,EGFR-TKI,16,line-only,0
+1,2,Adenosquamous,Nivolumab,Immunotherapy,25,line-only,0
+1,2,Adenosquamous,Paclitaxel,Single-agent-chemo,56,line-only,0
+1,2,Adenosquamous,Pemetrexed,Single-agent-chemo,12,line-only,0
+1,3,Adenosquamous,Afatinib,EGFR-TKI,12,line-only,0
+1,3,Adenosquamous,Docetaxel,Single-agent-chemo,18,line-only,0
+1,3,Adenosquamous,Erlotinib,EGFR-TKI,10,line-only,0
+1,3,Adenosquamous,Nivolumab,Immunotherapy,13,line-only,0
+1,4,Adenosquamous,Carboplatin+Pemetrexed,Platinum-doublet,5,line-only-exploratory,1
+1,4,Adenosquamous,Nivolumab,Immunotherapy,5,line-only-exploratory,1
+1,4,Adenosquamous,Vinorelbine,Single-agent-chemo,6,line-only-exploratory,1
+1,3,Large cell carcinoma,Afatinib,EGFR-TKI,12,line-only,0
+1,3,Large cell carcinoma,Docetaxel,Single-agent-chemo,18,line-only,0
+1,3,Large cell carcinoma,Erlotinib,EGFR-TKI,10,line-only,0
+1,3,Large cell carcinoma,Nivolumab,Immunotherapy,13,line-only,0
+1,2,NOS/Undifferentiated,Carboplatin+Paclitaxel,Platinum-doublet,39,line-only,0
+1,2,NOS/Undifferentiated,Carboplatin+Pemetrexed,Platinum-doublet,17,line-only,0
+1,2,NOS/Undifferentiated,Docetaxel,Single-agent-chemo,21,line-only,0
+1,2,NOS/Undifferentiated,Erlotinib,EGFR-TKI,16,line-only,0
+1,2,NOS/Undifferentiated,Nivolumab,Immunotherapy,25,line-only,0
+1,2,NOS/Undifferentiated,Paclitaxel,Single-agent-chemo,56,line-only,0
+1,2,NOS/Undifferentiated,Pemetrexed,Single-agent-chemo,12,line-only,0
+2,2,Adenocarcinoma,Carboplatin+Paclitaxel,Platinum-doublet,25,line+histology,0
+2,2,Adenocarcinoma,Carboplatin+Pemetrexed,Platinum-doublet,15,line+histology,0
+2,2,Adenocarcinoma,Docetaxel,Single-agent-chemo,15,line+histology,0
+2,2,Adenocarcinoma,Erlotinib,EGFR-TKI,12,line+histology,0
+2,2,Adenocarcinoma,Nivolumab,Immunotherapy,16,line+histology,0
+2,2,Adenocarcinoma,Paclitaxel,Single-agent-chemo,23,line+histology,0
+2,2,Adenocarcinoma,Pemetrexed,Single-agent-chemo,11,line+histology,0
+2,3,Adenocarcinoma,Afatinib,EGFR-TKI,10,line-only,0
+2,3,Adenocarcinoma,Docetaxel,Single-agent-chemo,17,line-only,0
+2,3,Adenocarcinoma,Nivolumab,Immunotherapy,15,line-only,0
+2,4,Adenocarcinoma,Nivolumab,Immunotherapy,7,line-only-exploratory,1
+2,4,Adenocarcinoma,Paclitaxel,Single-agent-chemo,6,line-only-exploratory,1
+2,4,Adenocarcinoma,Vinorelbine,Single-agent-chemo,6,line-only-exploratory,1
+2,2,Squamous,Carboplatin+Paclitaxel,Platinum-doublet,16,line+histology,0
+2,2,Squamous,Nivolumab,Immunotherapy,11,line+histology,0
+2,2,Squamous,Paclitaxel,Single-agent-chemo,23,line+histology,0
+2,2,NOS/Undifferentiated,Carboplatin+Paclitaxel,Platinum-doublet,44,line-only,0
+2,2,NOS/Undifferentiated,Carboplatin+Pemetrexed,Platinum-doublet,15,line-only,0
+2,2,NOS/Undifferentiated,Docetaxel,Single-agent-chemo,19,line-only,0
+2,2,NOS/Undifferentiated,Erlotinib,EGFR-TKI,13,line-only,0
+2,2,NOS/Undifferentiated,Nivolumab,Immunotherapy,31,line-only,0
+2,2,NOS/Undifferentiated,Paclitaxel,Single-agent-chemo,52,line-only,0
+2,2,NOS/Undifferentiated,Pemetrexed,Single-agent-chemo,13,line-only,0
+2,3,Squamous,Afatinib,EGFR-TKI,10,line-only,0
+2,3,Squamous,Docetaxel,Single-agent-chemo,17,line-only,0
+2,3,Squamous,Nivolumab,Immunotherapy,15,line-only,0
+2,4,Squamous,Nivolumab,Immunotherapy,7,line-only-exploratory,1
+2,4,Squamous,Paclitaxel,Single-agent-chemo,6,line-only-exploratory,1
+2,4,Squamous,Vinorelbine,Single-agent-chemo,6,line-only-exploratory,1
+2,2,Sarcomatoid,Carboplatin+Paclitaxel,Platinum-doublet,44,line-only,0
+2,2,Sarcomatoid,Carboplatin+Pemetrexed,Platinum-doublet,15,line-only,0
+2,2,Sarcomatoid,Docetaxel,Single-agent-chemo,19,line-only,0
+2,2,Sarcomatoid,Erlotinib,EGFR-TKI,13,line-only,0
+2,2,Sarcomatoid,Nivolumab,Immunotherapy,31,line-only,0
+2,2,Sarcomatoid,Paclitaxel,Single-agent-chemo,52,line-only,0
+2,2,Sarcomatoid,Pemetrexed,Single-agent-chemo,13,line-only,0
+2,3,NOS/Undifferentiated,Afatinib,EGFR-TKI,10,line-only,0
+2,3,NOS/Undifferentiated,Docetaxel,Single-agent-chemo,17,line-only,0
+2,3,NOS/Undifferentiated,Nivolumab,Immunotherapy,15,line-only,0
+2,2,Large cell carcinoma,Carboplatin+Paclitaxel,Platinum-doublet,44,line-only,0
+2,2,Large cell carcinoma,Carboplatin+Pemetrexed,Platinum-doublet,15,line-only,0
+2,2,Large cell carcinoma,Docetaxel,Single-agent-chemo,19,line-only,0
+2,2,Large cell carcinoma,Erlotinib,EGFR-TKI,13,line-only,0
+2,2,Large cell carcinoma,Nivolumab,Immunotherapy,31,line-only,0
+2,2,Large cell carcinoma,Paclitaxel,Single-agent-chemo,52,line-only,0
+2,2,Large cell carcinoma,Pemetrexed,Single-agent-chemo,13,line-only,0
+2,3,Large cell carcinoma,Afatinib,EGFR-TKI,10,line-only,0
+2,3,Large cell carcinoma,Docetaxel,Single-agent-chemo,17,line-only,0
+2,3,Large cell carcinoma,Nivolumab,Immunotherapy,15,line-only,0
+2,2,Adenosquamous,Carboplatin+Paclitaxel,Platinum-doublet,44,line-only,0
+2,2,Adenosquamous,Carboplatin+Pemetrexed,Platinum-doublet,15,line-only,0
+2,2,Adenosquamous,Docetaxel,Single-agent-chemo,19,line-only,0
+2,2,Adenosquamous,Erlotinib,EGFR-TKI,13,line-only,0
+2,2,Adenosquamous,Nivolumab,Immunotherapy,31,line-only,0
+2,2,Adenosquamous,Paclitaxel,Single-agent-chemo,52,line-only,0
+2,2,Adenosquamous,Pemetrexed,Single-agent-chemo,13,line-only,0
+3,2,Adenocarcinoma,Carboplatin+Paclitaxel,Platinum-doublet,22,line+histology,0
+3,2,Adenocarcinoma,Carboplatin+Pemetrexed,Platinum-doublet,15,line+histology,0
+3,2,Adenocarcinoma,Docetaxel,Single-agent-chemo,15,line+histology,0
+3,2,Adenocarcinoma,Erlotinib,EGFR-TKI,13,line+histology,0
+3,2,Adenocarcinoma,Nivolumab,Immunotherapy,14,line+histology,0
+3,2,Adenocarcinoma,Paclitaxel,Single-agent-chemo,23,line+histology,0
+3,3,Adenocarcinoma,Docetaxel,Single-agent-chemo,17,line-only,0
+3,3,Adenocarcinoma,Erlotinib,EGFR-TKI,10,line-only,0
+3,3,Adenocarcinoma,Nivolumab,Immunotherapy,14,line-only,0
+3,4,Adenocarcinoma,Nivolumab,Immunotherapy,8,line-only-exploratory,1
+3,4,Adenocarcinoma,Paclitaxel,Single-agent-chemo,6,line-only-exploratory,1
+3,4,Adenocarcinoma,Vinorelbine,Single-agent-chemo,5,line-only-exploratory,1
+3,2,Squamous,Carboplatin+Paclitaxel,Platinum-doublet,14,line+histology,0
+3,2,Squamous,Nivolumab,Immunotherapy,11,line+histology,0
+3,2,Squamous,Paclitaxel,Single-agent-chemo,28,line+histology,0
+3,3,Squamous,Docetaxel,Single-agent-chemo,17,line-only,0
+3,3,Squamous,Erlotinib,EGFR-TKI,10,line-only,0
+3,3,Squamous,Nivolumab,Immunotherapy,14,line-only,0
+3,4,Squamous,Nivolumab,Immunotherapy,8,line-only-exploratory,1
+3,4,Squamous,Paclitaxel,Single-agent-chemo,6,line-only-exploratory,1
+3,4,Squamous,Vinorelbine,Single-agent-chemo,5,line-only-exploratory,1
+3,2,NOS/Undifferentiated,Carboplatin+Paclitaxel,Platinum-doublet,37,line-only,0
+3,2,NOS/Undifferentiated,Carboplatin+Pemetrexed,Platinum-doublet,15,line-only,0
+3,2,NOS/Undifferentiated,Docetaxel,Single-agent-chemo,21,line-only,0
+3,2,NOS/Undifferentiated,Erlotinib,EGFR-TKI,14,line-only,0
+3,2,NOS/Undifferentiated,Gefitinib,EGFR-TKI,10,line-only,0
+3,2,NOS/Undifferentiated,Nivolumab,Immunotherapy,30,line-only,0
+3,2,NOS/Undifferentiated,Paclitaxel,Single-agent-chemo,57,line-only,0
+3,2,NOS/Undifferentiated,Pemetrexed,Single-agent-chemo,11,line-only,0
+3,2,Large cell carcinoma,Carboplatin+Paclitaxel,Platinum-doublet,37,line-only,0
+3,2,Large cell carcinoma,Carboplatin+Pemetrexed,Platinum-doublet,15,line-only,0
+3,2,Large cell carcinoma,Docetaxel,Single-agent-chemo,21,line-only,0
+3,2,Large cell carcinoma,Erlotinib,EGFR-TKI,14,line-only,0
+3,2,Large cell carcinoma,Gefitinib,EGFR-TKI,10,line-only,0
+3,2,Large cell carcinoma,Nivolumab,Immunotherapy,30,line-only,0
+3,2,Large cell carcinoma,Paclitaxel,Single-agent-chemo,57,line-only,0
+3,2,Large cell carcinoma,Pemetrexed,Single-agent-chemo,11,line-only,0
+3,2,Sarcomatoid,Carboplatin+Paclitaxel,Platinum-doublet,37,line-only,0
+3,2,Sarcomatoid,Carboplatin+Pemetrexed,Platinum-doublet,15,line-only,0
+3,2,Sarcomatoid,Docetaxel,Single-agent-chemo,21,line-only,0
+3,2,Sarcomatoid,Erlotinib,EGFR-TKI,14,line-only,0
+3,2,Sarcomatoid,Gefitinib,EGFR-TKI,10,line-only,0
+3,2,Sarcomatoid,Nivolumab,Immunotherapy,30,line-only,0
+3,2,Sarcomatoid,Paclitaxel,Single-agent-chemo,57,line-only,0
+3,2,Sarcomatoid,Pemetrexed,Single-agent-chemo,11,line-only,0
+3,3,Sarcomatoid,Docetaxel,Single-agent-chemo,17,line-only,0
+3,3,Sarcomatoid,Erlotinib,EGFR-TKI,10,line-only,0
+3,3,Sarcomatoid,Nivolumab,Immunotherapy,14,line-only,0
+3,3,Large cell carcinoma,Docetaxel,Single-agent-chemo,17,line-only,0
+3,3,Large cell carcinoma,Erlotinib,EGFR-TKI,10,line-only,0
+3,3,Large cell carcinoma,Nivolumab,Immunotherapy,14,line-only,0
+4,2,Large cell carcinoma,Carboplatin+Paclitaxel,Platinum-doublet,38,line-only,0
+4,2,Large cell carcinoma,Carboplatin+Pemetrexed,Platinum-doublet,16,line-only,0
+4,2,Large cell carcinoma,Docetaxel,Single-agent-chemo,19,line-only,0
+4,2,Large cell carcinoma,Erlotinib,EGFR-TKI,15,line-only,0
+4,2,Large cell carcinoma,Nivolumab,Immunotherapy,27,line-only,0
+4,2,Large cell carcinoma,Paclitaxel,Single-agent-chemo,56,line-only,0
+4,2,Large cell carcinoma,Pemetrexed,Single-agent-chemo,15,line-only,0
+4,2,Squamous,Carboplatin+Paclitaxel,Platinum-doublet,13,line+histology,0
+4,2,Squamous,Nivolumab,Immunotherapy,10,line+histology,0
+4,2,Squamous,Paclitaxel,Single-agent-chemo,25,line+histology,0
+4,2,Adenocarcinoma,Carboplatin+Paclitaxel,Platinum-doublet,22,line+histology,0
+4,2,Adenocarcinoma,Carboplatin+Pemetrexed,Platinum-doublet,16,line+histology,0
+4,2,Adenocarcinoma,Docetaxel,Single-agent-chemo,14,line+histology,0
+4,2,Adenocarcinoma,Erlotinib,EGFR-TKI,14,line+histology,0
+4,2,Adenocarcinoma,Nivolumab,Immunotherapy,13,line+histology,0
+4,2,Adenocarcinoma,Paclitaxel,Single-agent-chemo,23,line+histology,0
+4,2,Adenocarcinoma,Pemetrexed,Single-agent-chemo,12,line+histology,0
+4,3,Adenocarcinoma,Afatinib,EGFR-TKI,10,line-only,0
+4,3,Adenocarcinoma,Docetaxel,Single-agent-chemo,18,line-only,0
+4,3,Adenocarcinoma,Nivolumab,Immunotherapy,14,line-only,0
+4,4,Adenocarcinoma,Carboplatin+Pemetrexed,Platinum-doublet,6,line-only-exploratory,1
+4,4,Adenocarcinoma,Nivolumab,Immunotherapy,5,line-only-exploratory,1
+4,4,Adenocarcinoma,Paclitaxel,Single-agent-chemo,5,line-only-exploratory,1
+4,4,Adenocarcinoma,Vinorelbine,Single-agent-chemo,7,line-only-exploratory,1
+4,3,Squamous,Afatinib,EGFR-TKI,10,line-only,0
+4,3,Squamous,Docetaxel,Single-agent-chemo,18,line-only,0
+4,3,Squamous,Nivolumab,Immunotherapy,14,line-only,0
+4,4,Squamous,Carboplatin+Pemetrexed,Platinum-doublet,6,line-only-exploratory,1
+4,4,Squamous,Nivolumab,Immunotherapy,5,line-only-exploratory,1
+4,4,Squamous,Paclitaxel,Single-agent-chemo,5,line-only-exploratory,1
+4,4,Squamous,Vinorelbine,Single-agent-chemo,7,line-only-exploratory,1
+4,2,NOS/Undifferentiated,Carboplatin+Paclitaxel,Platinum-doublet,38,line-only,0
+4,2,NOS/Undifferentiated,Carboplatin+Pemetrexed,Platinum-doublet,16,line-only,0
+4,2,NOS/Undifferentiated,Docetaxel,Single-agent-chemo,19,line-only,0
+4,2,NOS/Undifferentiated,Erlotinib,EGFR-TKI,15,line-only,0
+4,2,NOS/Undifferentiated,Nivolumab,Immunotherapy,27,line-only,0
+4,2,NOS/Undifferentiated,Paclitaxel,Single-agent-chemo,56,line-only,0
+4,2,NOS/Undifferentiated,Pemetrexed,Single-agent-chemo,15,line-only,0
