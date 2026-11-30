@@ -61,8 +61,6 @@ import xai
 from mA_09_explain import eligibility_reasons
 
 APP_NAME = "DrugNexus"
-DISCLAIMER = ("PRIVACY-PRESERVING DRUG PREDICTION -- research demo, not for clinical use. "
-              "Rankings reflect registry associations, not treatment effects.")
 DRUG_PREFIX = "cand_drug__"
 IO_DRUGS = {"Pembrolizumab", "Nivolumab", "Atezolizumab", "Durvalumab (MEDI4736)", "Ipilimumab"}
 PLATINUM = {"Carboplatin", "Cisplatin"}
@@ -223,7 +221,6 @@ def main():
 
     st.title(APP_NAME)
     st.markdown("**Explainable next-line regimen recommendations for non-small-cell lung cancer**")
-    st.warning(DISCLAIMER)
 
     with st.sidebar:
         st.subheader("Data root")
@@ -372,9 +369,8 @@ def main():
     st.dataframe(pd.DataFrame([{
         "#": i, "regimen": r["regimen"], "class": r["cls"],
         "predicted response": f"{r['prob']:.0%}",
-        "flagged DDIs": len(r["flags"]),
         "registry use (response)": f"{r['reg_n']} ({r['reg_rr']:.0%})" if r["reg_n"] else "-",
-        "main reason": chat.one_line_reason(r)} for i, r in enumerate(ranked[:top_n], 1)]),
+        } for i, r in enumerate(ranked[:top_n], 1)]),
         hide_index=True, width="stretch")
 
     for i, r in enumerate(ranked[:top_n], 1):
