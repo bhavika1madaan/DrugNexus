@@ -36,8 +36,8 @@ DRUG_PREFIX = xai.DRUG_PREFIX
 ABSENT = "__absent_drugs__"
 
 # Features that differ between candidate regimens for the SAME patient. Only
-# these can explain why one regimen ranks above another; patient-level features
-# shift every candidate equally.
+# these change between regimens by construction; with the tree model a patient
+# factor can also contribute differently per regimen (see app's #1 vs #2 view).
 def is_regimen_specific(raw_feature: str) -> bool:
     return raw_feature == ABSENT or raw_feature.startswith((DRUG_PREFIX, "candidate_", "int_"))
 
@@ -187,12 +187,13 @@ decision-support tool that ranks next-line regimens for non-small-cell lung canc
 
 How the model works: Stage 1 applies hard eligibility rules (EGFR-TKIs only for EGFR-positive patients \
 who have not progressed on a TKI; ALK inhibitors likewise; previously failed regimens removed). Stage 2 \
-is a federated logistic regression trained across 5 hospital clients on a registry of past decisions; it \
-predicts the chance of objective response. Stage 3 flags drug-drug interactions (DrugBank-recorded, or \
-predicted from the interaction network) between the regimen and the patient's prior or current drugs, and \
-subtracts a penalty. Explanations are exact SHAP values in log-odds: positive raises the predicted \
-response. Patient-level factors shift every regimen equally, so they never explain why one regimen ranks \
-above another; only regimen-specific factors and the interaction penalty do.
+is a federated gradient-boosted tree model (XGBoost) trained across 5 hospital clients on a registry of \
+past decisions; it predicts the chance of objective response. Stage 3 flags drug-drug interactions \
+(DrugBank-recorded, or predicted from the interaction network) between the regimen and the patient's prior \
+or current drugs, and subtracts a penalty. Explanations are exact TreeSHAP values in log-odds: positive \
+raises the predicted response. Regimen-specific factors and the interaction penalty are the main reasons \
+one regimen ranks above another; because the model is a tree ensemble, a patient factor can also count \
+more for one regimen than another.
 
 Rules for your answers:
 - Each question comes with VERIFIED FACTS computed exactly by DrugNexus for that question. Base your \
@@ -474,7 +475,8 @@ def answer_offline(question: str, case: dict) -> str:
                  "- Factors that differ (positive favours the first):"]
         lines += [f"  - {r.feature} ({r.value_A or '-'} vs {r.value_B or '-'}): {r.difference:+.2f}"
                   for r in cmp.itertuples()]
-        lines.append("Patient factors are identical for both, so they cancel out.")
+        lines.append("Patient factors are identical for both; any that appear above are weighed differently "
+                     "by the model for these two regimens.")
         return "\n".join(lines)
 
     if any(w in q for w in ["interact", "ddi", "toxic", "side effect", "safe"]):

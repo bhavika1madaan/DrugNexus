@@ -15,32 +15,31 @@ GROQ_MODEL to choose the Groq model.
 
 WHAT THIS RUNS
 --------------
-The app runs the SAME code as mA_08_recommendation_v4.py. Nothing is
-re-implemented here:
+The app runs the SAME code as mA_08_recommendation_v5.py (v4 for the shared
+pipeline pieces). Nothing is re-implemented here:
 
   Stage 1 (symbolic)  v3.hard_eligible(): EGFR-TKIs only for EGFR-positive patients
                       not progressed on a TKI; ALK inhibitors likewise. Candidate
-                      library = regimens given >= 5 times in the registry (v4 fix).
+                      library = regimens given >= 5 times in the registry.
                       Optional app-level exclusion of exact regimens that already failed.
-  Stage 2 (efficacy)  v4 federated logistic model: FedAvg across the K=5
-                      patient-disjoint clients, L2 chosen by inner patient-grouped CV,
-                      patient x regimen-class interactions. The deployment model is
-                      fit on ALL labelled decision points (v4.fit_full). Model
-                      evaluation metrics are deliberately not shown in the app.
+  Stage 2 (efficacy)  v5 federated XGBoost (bagging): each of the K=5 patient-disjoint
+                      hospitals fits its own booster on local rows; the global model
+                      averages their margins weighted by hospital size. Hyper-parameters
+                      chosen by inner patient-grouped CV; patient x regimen-class
+                      interaction features. The deployment model is fit on ALL labelled
+                      decision points (v5.fit_full). Model evaluation metrics are
+                      deliberately not shown in the app.
   Stage 3 (safety)    v4.ddi_flags(): DrugBank-observed interactions, plus pairs
-                      predicted by Adamic-Adar at the threshold calibrated to 90%
+                      predicted by Adamic-Adar at the threshold calibrated to 80%
                       held-out precision. Checked against prior-line drugs AND any
                       current medications entered. Binary penalty:
                       final = efficacy - beta * [any flagged pair].
 
-Explanations (xai.py) are exact SHAP values for the linear Stage-2 model. They
-describe what the model does, not causal or clinical effects.
+Explanations (xai.TreeExplainer) are exact TreeSHAP values of the federated XGBoost
+model. They describe what the model does, not causal or clinical effects.
 
-Changes from the previous app (kept as app_v1_logreg.py): v4 model instead of a
-live sklearn LogisticRegression; patient history inputs the v4 model needs;
-validated Stage-3 scorer; DDI interaction types are no longer shown, because the
-old app filled in missing "other/unknown" types with a hash-chosen category,
-i.e. invented them.
+Run with ./run_app.sh (sets up the OpenMP runtime xgboost needs on macOS).
+Previous apps: app_v4_fedlr.py (v4 federated logistic model), app_v1_logreg.py.
 """
 from __future__ import annotations
 
@@ -56,6 +55,7 @@ import streamlit as st
 
 import mA_08_recommendation_v3 as v3
 import mA_08_recommendation_v4 as v4
+import mA_08_recommendation_v5 as v5
 import explain_chat as chat
 import xai
 from mA_09_explain import eligibility_reasons
@@ -81,18 +81,21 @@ def load_data(root: str):
     return dp
 
 
-@st.cache_resource(show_spinner="Training the v4 federated efficacy model (FedAvg over 5 clients)...")
+@st.cache_resource(show_spinner="Training the federated XGBoost efficacy model (5 hospitals, ~15 s)...")
 def load_model(root: str):
     dp = load_data(root)
     v3.CLIENT_K_GLOBAL = 5
-    m = v4.fit_full(dp, root, v4.CFG)
-    ex = xai.LinearExplainer(m["pre"], m["feature_cols"], m["w"], m["b"], background=m["Xtr"])
+    m = v5.fit_full(dp, root)
+    ex = xai.TreeExplainer(m["pre"], m["feature_cols"], m["model"]["boosters"], m["model"]["w"], background=m["Xtr"])
     return m, ex, ex.global_importance(m["Xtr"])
+
+
+STAGE3_PRECISION = 0.80   # held-out precision target (threshold ~4.00; recall 0.51 vs 0.28 at 0.90)
 
 
 @st.cache_resource(show_spinner="Calibrating the Stage-3 DDI scorer...")
 def load_stage3(root: str):
-    return v4.build_stage3(root)
+    return v4.build_stage3(root, target=STAGE3_PRECISION)
 
 
 @st.cache_data
@@ -150,8 +153,8 @@ def make_patient(dp: pd.DataFrame, ctx: dict) -> pd.Series:
     return row
 
 
-def score(model: dict, ex: "xai.LinearExplainer", patient: pd.Series, regimens) -> tuple[pd.DataFrame, np.ndarray]:
-    X = v4.candidate_frame(patient, regimens, model["keep"], v4.CFG["interactions"])
+def score(model: dict, ex: "xai.TreeExplainer", patient: pd.Series, regimens) -> tuple[pd.DataFrame, np.ndarray]:
+    X = v4.candidate_frame(patient, regimens, model["keep"], True)
     return X, xai.sigmoid(ex.logit(ex.transform(X)))
 
 
@@ -191,15 +194,16 @@ def show_explanation(exp: "xai.Explanation"):
     with st.expander("All factors (table)"):
         st.dataframe(exp.table[["feature", "value", "contribution"]].style.format({"contribution": "{:+.3f}"}),
                      hide_index=True, width="stretch")
-    st.caption(f"Exact SHAP for a linear model: base {exp.base_logit:+.3f} + sum of contributions "
+    st.caption(f"Exact TreeSHAP for the federated XGBoost model: base {exp.base_logit:+.3f} + sum of contributions "
                f"= {exp.logit:+.3f} log-odds -> p = {exp.prob:.3f}. Additivity error "
                f"{exp.additivity_error:.1e}. These describe what the model does, not causal effects.")
 
 
 RELIABILITY = ("DrugNexus ranks regimens from associations in an observational registry (not randomised "
                "trials), so it cannot show that a regimen causes a better response. Its predictions separate "
-               "likely responders only modestly, and much of that comes from patient characteristics rather "
-               "than from the choice of drug. Treat the ranking as weak decision support and a prompt for "
+               "likely responders moderately well, but much of that comes from patient characteristics rather "
+               "than from the choice of drug; in cross-validation the regimen actually given lands in the top 5 "
+               "about 1.7 times as often as by chance. Treat the ranking as decision support and a prompt for "
                "discussion, not a treatment instruction.")
 
 
@@ -254,15 +258,16 @@ def main():
                        ".streamlit/secrets.toml and restart to enable Groq.")
 
     with st.expander("Explainable AI -- what has the efficacy model learned overall?"):
-        st.markdown("**Global importance**: average size of each factor's SHAP contribution across all "
-                    "training decision points (log-odds). Patient-level factors shift every candidate "
-                    "for a patient equally, so they change the predicted *level* but not the *ranking*; "
-                    "regimen-level factors and interactions are what reorder candidates.")
+        st.markdown("**Global importance**: average size of each factor's TreeSHAP contribution across all "
+                    "training decision points (log-odds). Patient-level factors mostly set the predicted "
+                    "*level*; regimen-level factors and interactions reorder candidates. Because the model "
+                    "is a tree ensemble, a patient factor can also matter more for some regimens than others.")
         st.altair_chart(contribution_chart(global_imp.head(12).assign(value=""), value_col="mean_abs_shap",
                                            k=12, legend=False, x_title="Mean |SHAP| (log-odds)"),
                         width="stretch")
-        st.markdown("**Regimen class effect**: shift in predicted response for each class relative to the "
-                    "average, all else equal (log-odds).")
+        st.markdown("**Regimen class effect**: average TreeSHAP contribution of the regimen class among "
+                    "training decision points given that class (log-odds). With trees this varies by patient; "
+                    "the chart shows the mean.")
         eff = explainer.category_effects("candidate_regimen_class").rename(
             columns={"category": "feature", "log_odds_shift": "contribution"}).assign(value="")
         st.altair_chart(contribution_chart(eff, k=len(eff)), width="stretch")
@@ -352,7 +357,7 @@ def main():
                          reg_n=int(stats.n.get(r.exact, 0)), reg_rr=float(stats.rr.get(r.exact, np.nan))))
     ranked = sorted(rows, key=lambda r: r["final"], reverse=True)
     eff_rank = {r["regimen"]: k for k, r in enumerate(sorted(rows, key=lambda r: r["prob"], reverse=True), 1)}
-    # Every eligible regimen gets its rank and exact explanation (linear model: ~ms each), so the
+    # Every eligible regimen gets its rank and exact explanation (TreeSHAP: a few ms each), so the
     # chatbot can answer about any of them, not only the ones shown.
     for k, r in enumerate(ranked, 1):
         r["rank"] = k
@@ -406,8 +411,8 @@ def main():
             st.markdown(f"Score gap = {a['final'] - b['final']:+.3f} = efficacy gap {a['prob'] - b['prob']:+.3f} "
                         f"- safety-penalty gap {beta * (a['risk'] - b['risk']):+.3f}.  \n"
                         f"Efficacy factors (#1 minus #2, log-odds; they sum exactly to the logit difference "
-                        f"{ea.logit - eb.logit:+.3f}). Patient factors cancel out; only regimen-level "
-                        f"factors can appear here:")
+                        f"{ea.logit - eb.logit:+.3f}). Mostly regimen-level factors; a patient factor can "
+                        f"appear when the trees weigh it differently for the two regimens:")
             cmp = xai.compare(ea, eb, k=8)
             st.altair_chart(contribution_chart(cmp.rename(columns={"difference": "contribution"}).assign(value=""),
                                                k=8, label_up="favours #1", label_down="favours #2"),
