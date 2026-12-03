@@ -44,6 +44,7 @@ Previous apps: app_v4_fedlr.py (v4 federated logistic model), app_v1_logreg.py.
 from __future__ import annotations
 
 import argparse
+import json
 import os
 import sys
 from pathlib import Path
@@ -57,6 +58,7 @@ import mA_08_recommendation_v3 as v3
 import mA_08_recommendation_v4 as v4
 import mA_08_recommendation_v5 as v5
 import explain_chat as chat
+import kg_viz
 import xai
 from mA_09_explain import eligibility_reasons
 
@@ -88,6 +90,34 @@ def load_model(root: str):
     m = v5.fit_full(dp, root)
     ex = xai.TreeExplainer(m["pre"], m["feature_cols"], m["model"]["boosters"], m["model"]["w"], background=m["Xtr"])
     return m, ex, ex.global_importance(m["Xtr"])
+
+
+@st.cache_data(show_spinner=False)
+def kg_drugs(root: str) -> dict:
+    """Drug display name -> knowledge-graph entity ID."""
+    _, et, names, _ = kg_viz.load_kg(root)
+    return dict(sorted((names.get(e, e), e) for e, t in et.items() if t == "Drug"))
+
+
+@st.cache_data(show_spinner="Building the knowledge-graph view...")
+def kg_html(root: str, view: str, focus: str | None) -> str:
+    title = "Drug interaction network" if view == "ddi" else "Full knowledge graph"
+    return kg_viz.graph_html(kg_viz.build_graph(root, view), height=620, focus=focus, title=title)
+
+
+@st.cache_data(show_spinner=False)
+def ddi_train_pairs(root: str) -> set:
+    """The DDI pairs the Stage-3 Adamic-Adar scorer is built on (to show why a pair was predicted)."""
+    return v4.load_ddi_pairs(root)[0]
+
+
+@st.cache_data(show_spinner="Highlighting this patient in the knowledge graph...")
+def kg_case_html(root: str, view: str, focus: str | None, case_json: str) -> str:
+    c = json.loads(case_json)
+    title = ("Drug interaction network" if view == "ddi" else "Full knowledge graph") + " -- this patient"
+    data = kg_viz.with_case(kg_viz.build_graph(root, view), kg_drugs(root), c["recs"], c["prior"],
+                            c["current"], ddi_train_pairs(root))
+    return kg_viz.graph_html(data, height=620, focus=focus, title=title)
 
 
 STAGE3_PRECISION = 0.80   # held-out precision target (threshold ~4.00; recall 0.51 vs 0.28 at 0.90)
@@ -273,6 +303,34 @@ def main():
         st.altair_chart(contribution_chart(eff, k=len(eff)), width="stretch")
         st.caption("Registry associations (who received what, and how they did), not treatment effects.")
 
+    # ---------------------------------------------------------------- knowledge graph
+    st.header("Knowledge graph")
+    st.caption("DrugNexus is built on a knowledge graph that links registry patients, their treatment "
+               "decisions, the drugs in each regimen, clinical attributes and known drug-drug interactions "
+               "from DrugBank. The drug interaction network is the layer the safety check uses; the full "
+               "graph shows everything the pipeline was built from. Patients and treatment decisions are "
+               "shown as anonymous points.")
+    g1, g2 = st.columns([2, 1])
+    view_label = g1.radio("View", ["Drug interaction network", "Full knowledge graph"], horizontal=True)
+    drug_ids = kg_drugs(root)
+    focus_name = g2.selectbox("Focus on a drug", ["(none)"] + list(drug_ids))
+    view = "ddi" if view_label.startswith("Drug") else "full"
+    focus_id = drug_ids.get(focus_name)
+    kg_frame = st.empty()
+
+    def show_kg(case: dict | None = None):
+        """Generic graph before ranking; after ranking, the same graph with this patient's case.
+        The HTML is generated entirely by kg_viz from our own files + the bundled library."""
+        with kg_frame.container():
+            if case is None:
+                st.iframe(kg_html(root, view, focus_id), height=640)
+            else:
+                st.caption("Highlighted: the drugs in the top recommendations (labelled with their rank), "
+                           "the patient's prior and current drugs, every interaction the safety check "
+                           "flagged, and, for predicted interactions, the shared neighbour drugs that "
+                           "produced the prediction. Click a row in the side panel to zoom to it.")
+                st.iframe(kg_case_html(root, view, focus_id, json.dumps(case, sort_keys=True)), height=640)
+
     # ---------------------------------------------------------------- inputs
     def opts(c):
         return sorted(dp[c].dropna().unique().tolist())
@@ -319,6 +377,7 @@ def main():
     if st.button("Rank next-line regimens", type="primary"):
         st.session_state["ranked"] = True
     if not st.session_state.get("ranked"):
+        show_kg()
         return
 
     ctx = dict(stage_initial=stage_initial, histology=histology, egfr_status=egfr_status,
@@ -339,6 +398,7 @@ def main():
         (eligible if ok else excluded).append(r if ok else {"regimen": r.exact, "class": r.regimen_class,
                                                             "reason": "; ".join(reasons)})
     if not eligible:
+        show_kg()
         st.info("No eligible regimens for this patient under the hard rules.")
         return
 
@@ -365,7 +425,13 @@ def main():
         if k <= max(top_n, 2):   # the rest are explained on demand by the chatbot
             chat.ensure_explained(r, explainer)
 
+    show_kg({"recs": [{"rank": r["rank"], "regimen": r["regimen"], "drugs": r["drugs"],
+                       "flags": [{k: (None if k == "score" and pd.isna(v) else v) for k, v in f.items()}
+                                 for f in r["flags"]]} for r in ranked[:top_n]],
+             "prior": sorted(prior_drugs), "current": sorted(current_meds)})
+
     st.header("3. Ranked recommendations")
+    st.caption("The knowledge graph above now highlights this patient's case.")
     n_flag = sum(r["risk"] > 0 for r in rows)
     st.caption(f"{len(rows)} eligible regimens ({len(excluded)} excluded by rules); {n_flag} have at least one "
                f"flagged interaction. Showing top {min(top_n, len(ranked))}.")
