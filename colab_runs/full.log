@@ -1,0 +1,2 @@
+BEST=d256_lr1e-3_g6 dim=256 lr=1e-3 gamma=6
+FULL_DONE

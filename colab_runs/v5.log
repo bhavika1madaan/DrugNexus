@@ -1,0 +1,61 @@
+device=cuda models=fedlr,fedxgb_bag,fedxgb_cyc,fedmlp seeds=[17, 29, 41] targets=[0.9, 0.85, 0.8]
+  fedlr seed=17 fold=0 hp=0.001 rows=17099 (38.3s)
+  fedlr seed=17 fold=1 hp=0.001 rows=16803 (36.9s)
+  fedlr seed=17 fold=2 hp=0.001 rows=16686 (36.5s)
+  fedlr seed=17 fold=3 hp=0.001 rows=17197 (36.0s)
+  fedlr seed=17 fold=4 hp=0.001 rows=16906 (36.2s)
+  fedlr seed=29 fold=0 hp=0.001 rows=16725 (36.1s)
+  fedlr seed=29 fold=1 hp=0.001 rows=17277 (34.1s)
+  fedlr seed=29 fold=2 hp=0.001 rows=17634 (37.4s)
+  fedlr seed=29 fold=3 hp=0.001 rows=16635 (36.1s)
+  fedlr seed=29 fold=4 hp=0.001 rows=16453 (34.5s)
+  fedlr seed=41 fold=0 hp=0.001 rows=17359 (36.5s)
+  fedlr seed=41 fold=1 hp=0.001 rows=17244 (36.9s)
+  fedlr seed=41 fold=2 hp=0.01 rows=16872 (35.4s)
+  fedlr seed=41 fold=3 hp=0.001 rows=17213 (37.1s)
+  fedlr seed=41 fold=4 hp=0.001 rows=17263 (37.1s)
+Stage-3 DDI scorer: Adamic-Adar | held-out pair AUROC=0.944 | threshold=4.9429 | held-out precision=0.903 recall=0.283 (n_flagged=31) | target_met=True
+Stage-3 DDI scorer: Adamic-Adar | held-out pair AUROC=0.944 | threshold=4.8248 | held-out precision=0.865 recall=0.323 (n_flagged=37) | target_met=True
+Stage-3 DDI scorer: Adamic-Adar | held-out pair AUROC=0.944 | threshold=4.0017 | held-out precision=0.806 recall=0.505 (n_flagged=62) | target_met=True
+== fedlr done in 603.8s
+  fedxgb_bag seed=17 fold=0 hp={'max_depth': 4, 'eta': 0.03, 'n_rounds': 200} rows=17099 (58.0s)
+  fedxgb_bag seed=17 fold=1 hp={'max_depth': 4, 'eta': 0.03, 'n_rounds': 200} rows=16803 (45.3s)
+  fedxgb_bag seed=17 fold=2 hp={'max_depth': 4, 'eta': 0.03, 'n_rounds': 200} rows=16686 (55.0s)
+  fedxgb_bag seed=17 fold=3 hp={'max_depth': 4, 'eta': 0.03, 'n_rounds': 200} rows=17197 (56.5s)
+  fedxgb_bag seed=17 fold=4 hp={'max_depth': 4, 'eta': 0.03, 'n_rounds': 200} rows=16906 (57.9s)
+  fedxgb_bag seed=29 fold=0 hp={'max_depth': 4, 'eta': 0.03, 'n_rounds': 200} rows=16725 (59.6s)
+  fedxgb_bag seed=29 fold=1 hp={'max_depth': 4, 'eta': 0.03, 'n_rounds': 200} rows=17277 (60.5s)
+  fedxgb_bag seed=29 fold=2 hp={'max_depth': 4, 'eta': 0.03, 'n_rounds': 200} rows=17634 (56.0s)
+  fedxgb_bag seed=29 fold=3 hp={'max_depth': 4, 'eta': 0.03, 'n_rounds': 200} rows=16635 (54.3s)
+  fedxgb_bag seed=29 fold=4 hp={'max_depth': 4, 'eta': 0.03, 'n_rounds': 200} rows=16453 (56.5s)
+  fedxgb_bag seed=41 fold=0 hp={'max_depth': 4, 'eta': 0.03, 'n_rounds': 200} rows=17359 (59.2s)
+  fedxgb_bag seed=41 fold=1 hp={'max_depth': 4, 'eta': 0.03, 'n_rounds': 200} rows=17244 (61.1s)
+  fedxgb_bag seed=41 fold=2 hp={'max_depth': 4, 'eta': 0.03, 'n_rounds': 200} rows=16872 (55.9s)
+  fedxgb_bag seed=41 fold=3 hp={'max_depth': 4, 'eta': 0.03, 'n_rounds': 200} rows=17213 (53.5s)
+  fedxgb_bag seed=41 fold=4 hp={'max_depth': 4, 'eta': 0.03, 'n_rounds': 200} rows=17263 (62.5s)
+Stage-3 DDI scorer: Adamic-Adar | held-out pair AUROC=0.944 | threshold=4.9429 | held-out precision=0.903 recall=0.283 (n_flagged=31) | target_met=True
+Stage-3 DDI scorer: Adamic-Adar | held-out pair AUROC=0.944 | threshold=4.8248 | held-out precision=0.865 recall=0.323 (n_flagged=37) | target_met=True
+Stage-3 DDI scorer: Adamic-Adar | held-out pair AUROC=0.944 | threshold=4.0017 | held-out precision=0.806 recall=0.505 (n_flagged=62) | target_met=True
+== fedxgb_bag done in 913.2s
+  fedxgb_cyc seed=17 fold=0 hp={'max_depth': 4, 'eta': 0.03, 'n_rounds': 200} rows=17099 (52.2s)
+  fedxgb_cyc seed=17 fold=1 hp={'max_depth': 4, 'eta': 0.03, 'n_rounds': 200} rows=16803 (46.7s)
+  fedxgb_cyc seed=17 fold=2 hp={'max_depth': 4, 'eta': 0.03, 'n_rounds': 200} rows=16686 (52.8s)
+  fedxgb_cyc seed=17 fold=3 hp={'max_depth': 4, 'eta': 0.03, 'n_rounds': 200} rows=17197 (50.8s)
+  fedxgb_cyc seed=17 fold=4 hp={'max_depth': 4, 'eta': 0.03, 'n_rounds': 200} rows=16906 (46.9s)
+  fedxgb_cyc seed=29 fold=0 hp={'max_depth': 4, 'eta': 0.03, 'n_rounds': 200} rows=16725 (60.9s)
+  fedxgb_cyc seed=29 fold=1 hp={'max_depth': 4, 'eta': 0.03, 'n_rounds': 200} rows=17277 (123.1s)
+  fedxgb_cyc seed=29 fold=2 hp={'max_depth': 4, 'eta': 0.03, 'n_rounds': 200} rows=17634 (123.7s)
+  fedxgb_cyc seed=29 fold=3 hp={'max_depth': 4, 'eta': 0.03, 'n_rounds': 200} rows=16635 (121.3s)
+  fedxgb_cyc seed=29 fold=4 hp={'max_depth': 4, 'eta': 0.03, 'n_rounds': 200} rows=16453 (104.8s)
+  fedxgb_cyc seed=41 fold=0 hp={'max_depth': 4, 'eta': 0.03, 'n_rounds': 200} rows=17359 (105.3s)
+  fedxgb_cyc seed=41 fold=1 hp={'max_depth': 4, 'eta': 0.03, 'n_rounds': 200} rows=17244 (113.4s)
+  fedxgb_cyc seed=41 fold=2 hp={'max_depth': 4, 'eta': 0.03, 'n_rounds': 200} rows=16872 (109.7s)
+  fedxgb_cyc seed=41 fold=3 hp={'max_depth': 4, 'eta': 0.03, 'n_rounds': 200} rows=17213 (109.2s)
+  fedxgb_cyc seed=41 fold=4 hp={'max_depth': 4, 'eta': 0.03, 'n_rounds': 200} rows=17263 (107.8s)
+Stage-3 DDI scorer: Adamic-Adar | held-out pair AUROC=0.944 | threshold=4.9429 | held-out precision=0.903 recall=0.283 (n_flagged=31) | target_met=True
+Stage-3 DDI scorer: Adamic-Adar | held-out pair AUROC=0.944 | threshold=4.8248 | held-out precision=0.865 recall=0.323 (n_flagged=37) | target_met=True
+Stage-3 DDI scorer: Adamic-Adar | held-out pair AUROC=0.944 | threshold=4.0017 | held-out precision=0.806 recall=0.505 (n_flagged=62) | target_met=True
+== fedxgb_cyc done in 1447.3s
+  fedmlp seed=17 fold=0 hp={'hidden': 128, 'wd': 0.01, 'dropout': 0.5} rows=17099 (217.3s)
+  fedmlp seed=17 fold=1 hp={'hidden': 128, 'wd': 0.01, 'dropout': 0.5} rows=16803 (227.0s)
+  fedmlp seed=17 fold=2 hp={'hidden': 128, 'wd': 0.01, 'dropout': 0.5} rows=16686 (208.7s)

@@ -372,3 +372,70 @@ def what_if(predict_fn: Callable[[dict], float], ctx: dict,
                          "changed_to": _fmt_value(v), "new_prob": p, "change": p - base})
     out = pd.DataFrame(rows, columns=["feature", "current", "changed_to", "new_prob", "change"])
     return out.reindex(out.change.abs().sort_values(ascending=False).index).reset_index(drop=True)
+
+
+# ============================================================================
+# Tree-ensemble wrapper (v5 federated XGBoost)
+# ============================================================================
+class TreeExplainer(LinearExplainer):
+    """Exact TreeSHAP explainer for (preprocessor -> XGBoost margin) models.
+
+    Same interface as LinearExplainer, so app.py, explain_chat.py and the
+    compare / what-if helpers work unchanged. `boosters` and `weights` describe
+    the federated model: the global margin is sum_i weights[i] * margin_i(x)
+    (bagging = client-size-weighted average of per-hospital boosters). TreeSHAP
+    is linear in the margin, so the model's exact SHAP values are the same
+    weighted sum of each booster's exact TreeSHAP values (xgboost pred_contribs).
+    Unlike the linear case, a feature's contribution can depend on the patient's
+    other features (the trees model interactions).
+    """
+
+    def __init__(self, pre, feature_cols, boosters, weights, background):
+        import xgboost as xgb
+        self._xgb = xgb
+        self.pre, self.feature_cols = pre, list(feature_cols)
+        self.boosters, self.weights = list(boosters), np.asarray(weights, dtype=float)
+        self.background = background
+        self.cmap = column_map(pre)
+        d = len(self.cmap)
+        self.sources = np.array([s for s, _ in self.cmap], dtype=object)
+        self.groups = list(dict.fromkeys(self.sources.tolist()))
+        gi = {g: i for i, g in enumerate(self.groups)}
+        self.G = np.zeros((d, len(self.groups)))
+        for j, s in enumerate(self.sources):
+            self.G[j, gi[s]] = 1.0
+        bg = to_dense(background)[:1]
+        contrib = self._contribs(bg)
+        if contrib.shape[1] != d + 1:
+            raise ValueError(f"Column map ({d}) and model width ({contrib.shape[1] - 1}) disagree")
+        self.base_logit = float(contrib[0, -1])       # expected margin (constant bias column)
+        self.w = None                                 # no linear weights for trees
+
+    def _contribs(self, Xt):
+        dm = self._xgb.DMatrix(np.atleast_2d(np.asarray(Xt, dtype=np.float32)))
+        return sum(w * b.predict(dm, pred_contribs=True) for w, b in zip(self.weights, self.boosters))
+
+    def logit(self, Xt):
+        dm = self._xgb.DMatrix(np.atleast_2d(np.asarray(Xt, dtype=np.float32)))
+        return sum(w * b.predict(dm, output_margin=True) for w, b in zip(self.weights, self.boosters))
+
+    def column_shap(self, Xt):
+        return self._contribs(Xt)[:, :-1]
+
+    def additivity_error(self, Xt):
+        c = self._contribs(Xt)
+        return float(np.max(np.abs(c.sum(axis=1) - self.logit(Xt))))
+
+    def category_effects(self, raw_feature: str) -> pd.DataFrame:
+        """Average TreeSHAP contribution of `raw_feature` among background rows in each
+        category (log-odds). With trees the effect varies by patient; this is the mean."""
+        Xb = to_dense(self.background)
+        phi = self.feature_shap(Xb)[raw_feature].to_numpy() if raw_feature in self.groups else None
+        cats = [(j, c) for j, (s, c) in enumerate(self.cmap) if s == raw_feature and c is not None]
+        rows = []
+        for j, c in cats:
+            on = Xb[:, j] > 0.5
+            if phi is not None and on.any():
+                rows.append((c, float(phi[on].mean())))
+        return pd.DataFrame(rows, columns=["category", "log_odds_shift"]).sort_values(
+            "log_odds_shift", ascending=False).reset_index(drop=True)

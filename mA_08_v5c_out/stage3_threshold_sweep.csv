@@ -1,0 +1,4 @@
+model,ddi_scorer,ddi_heldout_auroc,ddi_n_heldout_pos,ddi_n_neg,ddi_precision_target,ddi_min_flagged,ddi_target_met,ddi_threshold,ddi_heldout_precision,ddi_heldout_recall,ddi_n_flagged
+fedmlp,adamic_adar_train_graph,0.9436026936026936,99,588,0.9,20,True,4.942894844477141,0.9032258064516129,0.2828282828282828,31
+fedmlp,adamic_adar_train_graph,0.9436026936026936,99,588,0.85,20,True,4.824819748888099,0.8648648648648649,0.32323232323232326,37
+fedmlp,adamic_adar_train_graph,0.9436026936026936,99,588,0.8,20,True,4.001705472329125,0.8064516129032258,0.5050505050505051,62

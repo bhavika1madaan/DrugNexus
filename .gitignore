@@ -25,3 +25,8 @@ mA_09_out/xai_eligibility_trace.csv
 mA_09_out/xai_local_explanations.csv
 mA_09_v4_out/xai_eligibility_trace.csv
 mA_09_v4_out/xai_local_explanations.csv
+
+# v5 per-candidate rankings (70-85 MB each). Recreate with mA_08_recommendation_v5.py.
+mA_08_v5b_out/rankings_*.csv
+mA_08_v5c_out/rankings_*.csv
+mA_08_v5_out/rankings_*.csv
