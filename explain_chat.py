@@ -447,7 +447,7 @@ def answer_offline(question: str, case: dict) -> str:
         return f"Across all registry decisions, the factors the model relies on most are:\n{case['global']}"
     if not drugs and not ranked_refs and any(w in q for w in ["top 5", "top five", "list", "summar",
                                                               "all recommend", "options"]):
-        return "\n".join(f"{i}. **{r['regimen']}** -- predicted response {r['prob']:.0%}, "
+        return "\n".join(f"{i}. **{r['regimen']}** - predicted response {r['prob']:.0%}, "
                          f"{len(r['flags'])} flagged DDI(s); {one_line_reason(r)}."
                          for i, r in enumerate(top, 1))
 

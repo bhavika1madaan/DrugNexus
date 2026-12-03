@@ -114,7 +114,7 @@ def ddi_train_pairs(root: str) -> set:
 @st.cache_data(show_spinner="Highlighting this patient in the knowledge graph...")
 def kg_case_html(root: str, view: str, focus: str | None, case_json: str) -> str:
     c = json.loads(case_json)
-    title = ("Drug interaction network" if view == "ddi" else "Full knowledge graph") + " -- this patient"
+    title = ("Drug interaction network" if view == "ddi" else "Full knowledge graph") + " - this patient"
     data = kg_viz.with_case(kg_viz.build_graph(root, view), kg_drugs(root), c["recs"], c["prior"],
                             c["current"], ddi_train_pairs(root))
     return kg_viz.graph_html(data, height=620, focus=focus, title=title)
@@ -284,10 +284,10 @@ def main():
                                  "outputs; no names or IDs) to the Groq API. Off = built-in assistant that "
                                  "answers from the model's data only.")
         if not has_groq:
-            st.caption("No Groq API key found -- using the built-in assistant. Add GROQ_API_KEY to "
+            st.caption("No Groq API key found - using the built-in assistant. Add GROQ_API_KEY to "
                        ".streamlit/secrets.toml and restart to enable Groq.")
 
-    with st.expander("Explainable AI -- what has the efficacy model learned overall?"):
+    with st.expander("Explainable AI - what has the efficacy model learned overall?"):
         st.markdown("**Global importance**: average size of each factor's TreeSHAP contribution across all "
                     "training decision points (log-odds). Patient-level factors mostly set the predicted "
                     "*level*; regimen-level factors and interactions reorder candidates. Because the model "
@@ -316,7 +316,9 @@ def main():
     focus_name = g2.selectbox("Focus on a drug", ["(none)"] + list(drug_ids))
     view = "ddi" if view_label.startswith("Drug") else "full"
     focus_id = drug_ids.get(focus_name)
-    kg_frame = st.empty()
+    # A plain container (not st.empty, which blanks its content at the start of every rerun): the
+    # iframe is re-sent with identical HTML on ordinary reruns, so the browser keeps it as it is.
+    kg_frame = st.container()
 
     def show_kg(case: dict | None = None):
         """Generic graph before ranking; after ranking, the same graph with this patient's case.
@@ -338,8 +340,11 @@ def main():
     def default(c):
         return opts(c).index(dp[c].mode().iloc[0])
 
-    st.header("1. Patient")
-    c1, c2, c3 = st.columns(3)
+    # The inputs are one form: editing them does not rerun the app (no fade, no recomputation);
+    # everything below updates together when "Rank next-line regimens" is clicked.
+    form = st.form("case_form", border=False)
+    form.header("1. Patient")
+    c1, c2, c3 = form.columns(3)
     with c1:
         stage_initial = st.selectbox("Stage at diagnosis", opts("stage_initial"), index=default("stage_initial"))
         histology = st.selectbox("Histology", opts("histology"), index=default("histology"))
@@ -352,11 +357,11 @@ def main():
         smoking = st.selectbox("Smoking history", opts("smoking"), index=default("smoking"))
         comorbidity_any = st.selectbox("Any comorbidity", opts("comorbidity_any"), index=default("comorbidity_any"))
         pdl1_known = st.checkbox("PD-L1 known", value=False)
-        pdl1_value = st.number_input("PD-L1 (%)", 0.0, 100.0, 1.0, disabled=not pdl1_known)
+        pdl1_value = st.number_input("PD-L1 (%)", 0.0, 100.0, 1.0, help="Used only when 'PD-L1 known' is ticked.")
 
-    st.header("2. Treatment history")
+    form.header("2. Treatment history")
     all_drugs = sorted(c[len(DRUG_PREFIX):] for c in dp.columns if c.startswith(DRUG_PREFIX))
-    c4, c5 = st.columns(2)
+    c4, c5 = form.columns(2)
     with c4:
         n_prior_lines = st.selectbox("Number of prior lines", [1, 2, 3],
                                      help="This decision is line (prior lines + 1); the registry covers lines 2-4.")
@@ -367,14 +372,17 @@ def main():
     with c5:
         prior_best = st.checkbox("Any prior line achieved a response (complete or partial)")
         prior_prog = st.checkbox("Progressed on any prior line", value=True)
-        egfr_prog = st.checkbox("Progressed on an EGFR-TKI", disabled=not (set(prior_drugs) & v3.EGFR_TKIS))
-        alk_prog = st.checkbox("Progressed on an ALK inhibitor", disabled=not (set(prior_drugs) & v3.ALK_INHIBITORS))
+        # Always clickable inside the form; make_patient() ignores them unless such a drug was given.
+        egfr_prog = st.checkbox("Progressed on an EGFR-TKI",
+                                help="Applies only if an EGFR-TKI is among the prior-line drugs.")
+        alk_prog = st.checkbox("Progressed on an ALK inhibitor",
+                               help="Applies only if an ALK inhibitor is among the prior-line drugs.")
         failed_exact = set(st.multiselect("Exact regimens already given and failed (excluded)",
                                           sorted(model["catalog"])))
     ddi_names = sorted({n for p in s3["observed"] for n in p})
-    current_meds = st.multiselect("Current medications (also checked for interactions)", ddi_names)
+    current_meds = form.multiselect("Current medications (also checked for interactions)", ddi_names)
 
-    if st.button("Rank next-line regimens", type="primary"):
+    if form.form_submit_button("Rank next-line regimens", type="primary"):
         st.session_state["ranked"] = True
     if not st.session_state.get("ranked"):
         show_kg()
@@ -436,7 +444,7 @@ def main():
     st.caption(f"{len(rows)} eligible regimens ({len(excluded)} excluded by rules); {n_flag} have at least one "
                f"flagged interaction. Showing top {min(top_n, len(ranked))}.")
 
-    st.subheader(f"Clinical summary -- top {min(top_n, len(ranked))}")
+    st.subheader(f"Clinical summary - top {min(top_n, len(ranked))}")
     st.dataframe(pd.DataFrame([{
         "#": i, "regimen": r["regimen"], "class": r["cls"],
         "predicted response": f"{r['prob']:.0%}",
@@ -447,7 +455,7 @@ def main():
     for i, r in enumerate(ranked[:top_n], 1):
         with st.container(border=True):
             cA, cB, cC, cD = st.columns([3, 1, 1, 1])
-            cA.markdown(f"**#{i}. {r['regimen']}**  \n*{r['cls']}* -- {', '.join(r['drugs'])}")
+            cA.markdown(f"**#{i}. {r['regimen']}**  \n*{r['cls']}* - {', '.join(r['drugs'])}")
             cB.metric("Predicted response", f"{r['prob']:.0%}")
             cC.metric("Flagged DDIs", len(r["flags"]))
             cD.metric("Efficacy-only rank", eff_rank[r["regimen"]])
@@ -460,13 +468,13 @@ def main():
             st.caption(f"final_score = {r['prob']:.3f} - {beta} x {int(r['risk'])} = {r['final']:.3f}  |  "
                        f"given {r['support']} times in the registry")
             st.markdown(chat.clinician_rationale(r, i, len(rows), beta))
-            with st.expander("Why this recommendation? -- full SHAP breakdown (explainable AI)"):
+            with st.expander("Why this recommendation? - full SHAP breakdown (explainable AI)"):
                 st.markdown(
-                    f"**Stage 1 -- eligibility:** passed the hard rules (marker match; no progression on "
+                    f"**Stage 1 - eligibility:** passed the hard rules (marker match; no progression on "
                     f"the same targeted class; not a failed regimen).  \n"
-                    f"**Stage 3 -- safety:** {len(r['flags'])} flagged interaction(s) -> penalty "
+                    f"**Stage 3 - safety:** {len(r['flags'])} flagged interaction(s) -> penalty "
                     f"{beta * r['risk']:.2f}.  \n"
-                    f"**Stage 2 -- efficacy:** the factors behind the {r['prob']:.0%} below.")
+                    f"**Stage 2 - efficacy:** the factors behind the {r['prob']:.0%} below.")
                 show_explanation(r["explanation"])
 
     # ---- Contrastive explanation: why #1 beats #2 -----------------------------
@@ -533,30 +541,37 @@ def main():
     st.caption(("Answers by Groq AI, grounded in this case's model outputs. " if use_llm else
                 "Answers by the built-in assistant from this case's model outputs. ") +
                "The chat resets when the patient inputs change. Not medical advice.")
-    if not st.session_state["chat"]:
-        with st.chat_message("assistant"):
-            st.markdown(chat.HELP)
-    for m in st.session_state["chat"]:
-        with st.chat_message(m["role"]):
-            st.markdown(m["content"])
-    question = st.chat_input("Ask why a drug was recommended, compare options, check interactions...")
+    msgs = st.container()   # the conversation sits above the inline chat box
+    with msgs:
+        if not st.session_state["chat"]:
+            with st.chat_message("assistant"):
+                st.markdown(chat.HELP)
+        for m in st.session_state["chat"]:
+            with st.chat_message(m["role"]):
+                st.markdown(m["content"])
+    # Inside a container the chat box is drawn inline, not pinned to the window bottom. A pinned chat
+    # input puts Streamlit in chat mode, which auto-scrolls the page to the bottom after every run
+    # (the jump to this section after "Rank next-line regimens").
+    with st.container():
+        question = st.chat_input("Ask why a drug was recommended, compare options, check interactions...")
     if question:
-        with st.chat_message("user"):
-            st.markdown(question)
-        with st.chat_message("assistant"):
-            answer = None
-            if use_llm:
-                try:
-                    answer = st.write_stream(chat.stream_groq(question, st.session_state["chat"], case,
-                                                              groq_key, groq_model))
-                except Exception as e:  # API/network problems -> fall back, but say so
-                    reason = ("the API key was rejected -- check GROQ_API_KEY"
-                              if type(e).__name__ == "AuthenticationError" else type(e).__name__)
-                    st.warning(f"Groq AI unavailable ({reason}); answering with the built-in assistant.")
-                    answer = None
-            if answer is None:
-                answer = chat.answer_offline(question, case)
-                st.markdown(answer)
+        with msgs:
+            with st.chat_message("user"):
+                st.markdown(question)
+            with st.chat_message("assistant"):
+                answer = None
+                if use_llm:
+                    try:
+                        answer = st.write_stream(chat.stream_groq(question, st.session_state["chat"], case,
+                                                                  groq_key, groq_model))
+                    except Exception as e:  # API/network problems -> fall back, but say so
+                        reason = ("the API key was rejected - check GROQ_API_KEY"
+                                  if type(e).__name__ == "AuthenticationError" else type(e).__name__)
+                        st.warning(f"Groq AI unavailable ({reason}); answering with the built-in assistant.")
+                        answer = None
+                if answer is None:
+                    answer = chat.answer_offline(question, case)
+                    st.markdown(answer)
         st.session_state["chat"] += [{"role": "user", "content": question},
                                      {"role": "assistant", "content": answer}]
 
